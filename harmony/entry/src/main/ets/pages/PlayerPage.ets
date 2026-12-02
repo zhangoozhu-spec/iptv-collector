@@ -19,8 +19,16 @@ export struct PlayerPage {
   @State showSources: boolean = false;
   @State isLandscape: boolean = false;
   @State muted: boolean = false;
+  @State showChannels: boolean = false;
+  @State brightness: number = 0.5;
+  @State volume: number = 1.0;
+  @State hudText: string = '';
+  @State hudVisible: boolean = false;
 
   private player: media.AVPlayer | null = null;
+  private startBrightness: number = 0.5;
+  private startVolume: number = 1.0;
+  private hudTimer: number = -1;
   private xController: XComponentController = new XComponentController();
   private surfaceId: string = '';
   private autoFailCount: number = 0;
@@ -52,6 +60,53 @@ export struct PlayerPage {
 
   private leave(): void {
     this.pathStack.pop();
+  }
+
+  private setBrightness(value: number): void {
+    const next: number = Math.max(0.1, Math.min(1, value));
+    this.brightness = next;
+    if (this.win !== null) {
+      this.win.setWindowBrightness(next).catch((err: BusinessError) => {
+        console.info('set brightness ignored');
+      });
+    }
+    this.showHud(`亮度 ${Math.round(next * 100)}%`);
+  }
+
+  private setVolume(value: number): void {
+    const next: number = Math.max(0, Math.min(1, value));
+    this.volume = next;
+    this.muted = next === 0;
+    if (this.player !== null) {
+      this.player.setVolume(next).catch((err: BusinessError) => {
+        console.info('set volume ignored');
+      });
+    }
+    this.showHud(`音量 ${Math.round(next * 100)}%`);
+  }
+
+  private showHud(text: string): void {
+    this.hudText = text;
+    this.hudVisible = true;
+    if (this.hudTimer >= 0) {
+      clearTimeout(this.hudTimer);
+    }
+    this.hudTimer = setTimeout(() => {
+      this.hudVisible = false;
+    }, 1200);
+  }
+
+  private switchToChannel(target: Channel): void {
+    if (target.id === this.channel.id) {
+      this.showChannels = false;
+      return;
+    }
+    this.channel = target;
+    this.sourceIndex = 0;
+    this.autoFailCount = 0;
+    this.switching = false;
+    this.showChannels = false;
+    this.playCurrent();
   }
 
   private async enterFullscreen(): Promise<void> {
@@ -741,6 +796,84 @@ export struct PlayerPage {
     .height('100%')
   }
 
+  @Builder
+  channelOverlay() {
+    Stack({ alignContent: Alignment.Start }) {
+      Column()
+        .width('100%')
+        .height('100%')
+        .backgroundColor('#B3000000')
+        .onClick(() => {
+          this.showChannels = false;
+        })
+
+      Column() {
+        Row() {
+          Text('选择频道')
+            .fontSize(16)
+            .fontWeight(FontWeight.Medium)
+            .fontColor(Theme.TEXT)
+          Blank()
+          Text('关闭')
+            .fontSize(11)
+            .fontColor(Theme.TEXT_SUB)
+            .onClick(() => {
+              this.showChannels = false;
+            })
+        }
+        .width('100%')
+
+        List({ space: 6 }) {
+          ForEach(AppStore.getInstance().channels, (item: Channel) => {
+            ListItem() {
+              Row() {
+                Column() {
+                  Text(item.name)
+                    .fontSize(13)
+                    .fontColor(item.id === this.channel.id ? Theme.ACCENT : Theme.TEXT)
+                    .maxLines(1)
+                    .textOverflow({ overflow: TextOverflow.Ellipsis })
+                  Text(`${RegionUtil.label(item.region)} · ${item.sources.length} 线路`)
+                    .fontSize(9)
+                    .fontColor(Theme.TEXT_DIM)
+                    .margin({ top: 3 })
+                }
+                .layoutWeight(1)
+                .alignItems(HorizontalAlign.Start)
+
+                if (item.id === this.channel.id) {
+                  Text('播放中')
+                    .fontSize(9)
+                    .fontColor(Theme.ACCENT_2)
+                }
+              }
+              .width('100%')
+              .padding(10)
+              .backgroundColor(item.id === this.channel.id ? '#1A5B7CFA' : Theme.BG_2)
+              .borderRadius(10)
+              .onClick(() => {
+                this.switchToChannel(item);
+              })
+            }
+          }, (item: Channel) => item.id)
+        }
+        .height(380)
+        .width('100%')
+        .scrollBar(BarState.Off)
+        .margin({ top: 12 })
+      }
+      .width('88%')
+      .constraintSize({ maxHeight: '80%' })
+      .padding(16)
+      .backgroundColor(Theme.SURFACE)
+      .borderRadius(20)
+      .border({ width: 1, color: Theme.BORDER })
+      .margin({ left: 16 })
+    }
+    .width('100%')
+    .height('100%')
+  }
+
   build() {
     NavDestination() {
       Stack({ alignContent: Alignment.Center }) {
@@ -761,6 +894,41 @@ export struct PlayerPage {
             });
           })
 
+        Row() {
+          Column()
+            .layoutWeight(1)
+            .height('100%')
+            .gesture(
+              GestureGroup(GestureMode.Exclusive,
+                TapGesture({ count: 1 })
+                  .onAction(() => {
+                    this.showChannels = true;
+                  }),
+                PanGesture({ direction: PanDirection.Vertical })
+                  .onActionStart(() => {
+                    this.startBrightness = this.brightness;
+                  })
+                  .onActionUpdate((event: GestureEvent) => {
+                    this.setBrightness(this.startBrightness - event.offsetY / 400);
+                  })
+              )
+            )
+          Column()
+            .layoutWeight(1)
+            .height('100%')
+            .gesture(
+              PanGesture({ direction: PanDirection.Vertical })
+                .onActionStart(() => {
+                  this.startVolume = this.volume;
+                })
+                .onActionUpdate((event: GestureEvent) => {
+                  this.setVolume(this.startVolume - event.offsetY / 400);
+                })
+            )
+        }
+        .width('100%')
+        .height('100%')
+
         Column() {
           this.topBar()
           Blank()
@@ -780,6 +948,20 @@ export struct PlayerPage {
         if (this.showSources) {
           this.sourceOverlay()
         }
+
+        if (this.showChannels) {
+          this.channelOverlay()
+        }
+
+        if (this.hudVisible) {
+          Text(this.hudText)
+            .fontSize(13)
+            .fontColor('#FFFFFF')
+            .padding({ left: 16, right: 16, top: 9, bottom: 9 })
+            .backgroundColor('#CC0B1222')
+            .borderRadius(10)
+            .border({ width: 1, color: Theme.BORDER })
+        }
       }
       .width('100%')
       .height('100%')
@@ -788,6 +970,10 @@ export struct PlayerPage {
     .hideTitleBar(true)
     .backgroundColor(Color.Black)
     .onBackPressed(() => {
+      if (this.showChannels) {
+        this.showChannels = false;
+        return true;
+      }
       if (this.showSources) {
         this.showSources = false;
         return true;

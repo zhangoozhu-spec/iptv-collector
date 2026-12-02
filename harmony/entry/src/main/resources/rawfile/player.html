@@ -79,6 +79,12 @@
         } catch (e) {}
       };
 
+      window.setVolume = function (v) {
+        try {
+          video.volume = Math.max(0, Math.min(1, v));
+        } catch (e) {}
+      };
+
       video.addEventListener('error', function () {
         post('error:video');
       });
