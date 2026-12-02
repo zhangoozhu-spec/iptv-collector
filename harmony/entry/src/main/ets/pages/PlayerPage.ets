@@ -20,7 +20,7 @@ export struct PlayerPage {
   @State isLandscape: boolean = false;
   @State muted: boolean = false;
   @State showChannels: boolean = false;
-  @State brightness: number = 0.5;
+  @State screenBrightness: number = 0.5;
   @State volume: number = 1.0;
   @State hudText: string = '';
   @State hudVisible: boolean = false;
@@ -64,7 +64,7 @@ export struct PlayerPage {
 
   private setBrightness(value: number): void {
     const next: number = Math.max(0.1, Math.min(1, value));
-    this.brightness = next;
+    this.screenBrightness = next;
     if (this.win !== null) {
       this.win.setWindowBrightness(next).catch((err: BusinessError) => {
         console.info('set brightness ignored');
@@ -78,9 +78,7 @@ export struct PlayerPage {
     this.volume = next;
     this.muted = next === 0;
     if (this.player !== null) {
-      this.player.setVolume(next).catch((err: BusinessError) => {
-        console.info('set volume ignored');
-      });
+      this.player.setVolume(next);
     }
     this.showHud(`音量 ${Math.round(next * 100)}%`);
   }
@@ -906,7 +904,7 @@ export struct PlayerPage {
                   }),
                 PanGesture({ direction: PanDirection.Vertical })
                   .onActionStart(() => {
-                    this.startBrightness = this.brightness;
+                    this.startBrightness = this.screenBrightness;
                   })
                   .onActionUpdate((event: GestureEvent) => {
                     this.setBrightness(this.startBrightness - event.offsetY / 400);

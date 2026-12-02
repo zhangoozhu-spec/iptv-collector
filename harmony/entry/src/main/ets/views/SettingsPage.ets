@@ -243,6 +243,7 @@ export struct SettingsPage {
               .padding(10)
               .backgroundColor(Theme.BG_2)
               .borderRadius(10)
+          }
 
           Row({ space: 10 }) {
             Row() {

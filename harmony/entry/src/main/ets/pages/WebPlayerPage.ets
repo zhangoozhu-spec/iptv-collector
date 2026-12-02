@@ -27,7 +27,7 @@ export struct WebPlayerPage {
   @State showSources: boolean = false;
   @State proxyReady: boolean = false;
   @State showChannels: boolean = false;
-  @State brightness: number = 0.5;
+  @State screenBrightness: number = 0.5;
   @State volume: number = 1.0;
   @State hudText: string = '';
   @State hudVisible: boolean = false;
@@ -142,7 +142,7 @@ export struct WebPlayerPage {
 
   private setBrightness(value: number): void {
     const next: number = Math.max(0.1, Math.min(1, value));
-    this.brightness = next;
+    this.screenBrightness = next;
     if (this.win !== null) {
       this.win.setWindowBrightness(next).catch((err: BusinessError) => {
         console.info('set brightness ignored');
@@ -667,7 +667,7 @@ export struct WebPlayerPage {
                   }),
                 PanGesture({ direction: PanDirection.Vertical })
                   .onActionStart(() => {
-                    this.startBrightness = this.brightness;
+                    this.startBrightness = this.screenBrightness;
                   })
                   .onActionUpdate((event: GestureEvent) => {
                     this.setBrightness(this.startBrightness - event.offsetY / 400);
