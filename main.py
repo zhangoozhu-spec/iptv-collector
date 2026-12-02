@@ -148,6 +148,14 @@ def main(argv=None) -> int:
             max_sources=output_cfg.get("max_sources_per_channel", 3),
         )
 
+    allowed_regions = output_cfg.get("regions") or list(REGIONS)
+    if allowed_regions:
+        region_channels = {
+            region: channels
+            for region, channels in region_channels.items()
+            if region in allowed_regions
+        }
+
     output_dir = args.output_dir or output_cfg.get("dir", "output")
     formats = output_cfg.get("formats") or ["m3u", "txt", "json"]
     meta = {

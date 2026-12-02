@@ -1,0 +1,46 @@
+name: IPTV Full Scan
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-full-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run full scan
+        env:
+          IPTV_PROXY: ${{ secrets.IPTV_PROXY }}
+        run: python main.py --output-dir data/full
+
+      - name: Commit results
+        run: |
+          git config user.name "iptv-bot"
+          git config user.email "iptv-bot@users.noreply.github.com"
+          git add -A data/full data/health.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "chore(iptv): full scan $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push || (git pull --rebase --autostash && git push)

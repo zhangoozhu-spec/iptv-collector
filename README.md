@@ -43,6 +43,24 @@ python main.py --proxy http://127.0.0.1:7890   # 走 VPN / 代理访问境外源
 
 `data/health.json` 是健康库：记录每条线路的成功/失败次数、最后可用时间；连续失败 `max_fail` 次的线路标记退役，输出只保留本轮实测可用线路，新通过的源自动加入。
 
+## 定时任务与订阅地址
+
+仓库内置两个 GitHub Actions 定时任务：
+
+| workflow | 频率 | 产物 |
+| --- | --- | --- |
+| `HKMO Live Scan` | 每 8 小时 | `data/hkmo.m3u`（港澳台专门巡检，含全网发现与保活库） |
+| `IPTV Full Scan` | 每 6 小时 | `data/full/domestic.m3u`、`data/full/overseas.m3u`、`data/full/other.m3u` |
+
+订阅直链（把 `<user>/<repo>` 换成你的仓库）：
+
+- 国内：`https://raw.githubusercontent.com/<user>/<repo>/main/data/full/domestic.m3u`
+- 国外：`https://raw.githubusercontent.com/<user>/<repo>/main/data/full/overseas.m3u`
+- 其他：`https://raw.githubusercontent.com/<user>/<repo>/main/data/full/other.m3u`
+- 港澳台：`https://raw.githubusercontent.com/<user>/<repo>/main/data/hkmo.m3u`
+
+`output.regions` 决定主工具生成哪些地区文件；默认不生成港澳台，交给专门的港澳台巡检维护，避免两套结果互相覆盖。
+
 ## 代理 / VPN
 
 - 系统全局 VPN（TUN 模式）会自然生效；若使用本地代理端口，填 `proxy` 或运行时加 `--proxy`。

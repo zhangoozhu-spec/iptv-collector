@@ -44,7 +44,7 @@ subscriptions:
   - name: chinaiptv-global
     url: https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/Global.m3u8
     region: overseas
-    enabled: false
+    enabled: true
   - name: chinaiptv-hongkong
     url: https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/HongKong.m3u8
     region: hkmo
@@ -81,6 +81,7 @@ output:
   formats: [m3u, txt, json]
   max_sources_per_channel: 3
   include_all: false
+  regions: [domestic, overseas, other]
 
 filters:
   block_keywords: []
