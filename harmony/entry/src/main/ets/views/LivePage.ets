@@ -20,11 +20,16 @@ export struct LivePage {
   @State filteredCount: number = 0;
   onOpenPlayer: (channel: Channel, index: number) => void = () => {};
   onGoSubscription: () => void = () => {};
+  onGoLive: () => void = () => {};
+  mode: string = 'live';
 
   private store: AppStore = AppStore.getInstance();
   private dataSource: ChannelDataSource = new ChannelDataSource();
 
   aboutToAppear(): void {
+    if (this.mode === 'aggregate') {
+      this.activeRegion = 'all';
+    }
     this.reload();
   }
 
@@ -70,7 +75,7 @@ export struct LivePage {
     if (this.lastError.length > 0) {
       return this.lastError;
     }
-    return '检查订阅源状态后点击刷新，首次启动会自动拉取默认源';
+    return '请先在订阅页添加合法的 m3u / m3u8 订阅地址';
   }
 
   private emptyAction(): string {
@@ -98,26 +103,54 @@ export struct LivePage {
 
   @Builder
   regionFilters() {
-    Row({ space: 8 }) {
-      ForEach(REGION_FILTERS, (option: RegionOption) => {
-        Text(option.label)
+    if (this.mode === 'aggregate') {
+      Row() {
+        Text('全部频道')
           .fontSize(12)
-          .fontWeight(this.activeRegion === option.key ? FontWeight.Medium : FontWeight.Regular)
-          .fontColor(this.activeRegion === option.key ? '#FFFFFF' : Theme.TEXT_SUB)
+          .fontWeight(FontWeight.Medium)
+          .fontColor('#FFFFFF')
           .padding({ left: 14, right: 14, top: 7, bottom: 7 })
-          .backgroundColor(this.activeRegion === option.key ? Theme.ACCENT : Theme.SURFACE)
+          .backgroundColor(Theme.ACCENT)
           .borderRadius(18)
-          .border({
-            width: 1,
-            color: this.activeRegion === option.key ? Theme.ACCENT : Theme.BORDER
-          })
-          .onClick(() => {
-            this.activeRegion = option.key;
-            this.reload();
-          })
-      }, (option: RegionOption) => option.key)
+        Blank()
+        Row() {
+          AppIcon({ icon: $r('app.media.ic_live'), iconSize: 14, color: '#FFFFFF' })
+          Text('直播')
+            .fontSize(12)
+            .fontWeight(FontWeight.Medium)
+            .fontColor('#FFFFFF')
+            .margin({ left: 5 })
+        }
+        .padding({ left: 14, right: 14, top: 8, bottom: 8 })
+        .backgroundColor(Theme.ACCENT)
+        .borderRadius(18)
+        .onClick(() => {
+          this.onGoLive();
+        })
+      }
+      .width('100%')
+    } else {
+      Row({ space: 8 }) {
+        ForEach(REGION_FILTERS, (option: RegionOption) => {
+          Text(option.label)
+            .fontSize(12)
+            .fontWeight(this.activeRegion === option.key ? FontWeight.Medium : FontWeight.Regular)
+            .fontColor(this.activeRegion === option.key ? '#FFFFFF' : Theme.TEXT_SUB)
+            .padding({ left: 14, right: 14, top: 7, bottom: 7 })
+            .backgroundColor(this.activeRegion === option.key ? Theme.ACCENT : Theme.SURFACE)
+            .borderRadius(18)
+            .border({
+              width: 1,
+              color: this.activeRegion === option.key ? Theme.ACCENT : Theme.BORDER
+            })
+            .onClick(() => {
+              this.activeRegion = option.key;
+              this.reload();
+            })
+        }, (option: RegionOption) => option.key)
+      }
+      .width('100%')
     }
-    .width('100%')
   }
 
   @Builder
@@ -270,7 +303,7 @@ export struct LivePage {
       }
 
       Row() {
-        Text('频道')
+        Text(this.mode === 'aggregate' ? '聚合频道' : '直播频道')
           .fontSize(15)
           .fontWeight(FontWeight.Medium)
           .fontColor(Theme.TEXT)

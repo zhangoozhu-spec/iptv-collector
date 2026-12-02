@@ -4,7 +4,6 @@ import { AppStore } from '../model/AppStore';
 import { Channel, PlayerParams } from '../model/Models';
 import { BottomNav } from '../components/BottomNav';
 import { TopBar } from '../components/TopBar';
-import { FavoritesPage } from '../views/FavoritesPage';
 import { LivePage } from '../views/LivePage';
 import { SettingsPage } from '../views/SettingsPage';
 import { SubscriptionsPage } from '../views/SubscriptionsPage';
@@ -59,10 +58,10 @@ struct Index {
 
   private tabTitle(): string {
     if (this.currentTab === 0) {
-      return '直播';
+      return '首页';
     }
     if (this.currentTab === 1) {
-      return '收藏';
+      return '直播';
     }
     if (this.currentTab === 2) {
       return '订阅';
@@ -75,15 +74,15 @@ struct Index {
       return '';
     }
     if (this.currentTab === 0) {
-      return `${this.store.channels.length} 个频道 · ${this.refreshMessage}`;
+      return `${this.store.channels.length} 个聚合频道 · ${this.refreshMessage}`;
     }
     if (this.currentTab === 1) {
-      return `${this.store.favorites.length} 个收藏 · 本机保存`;
+      return `${this.store.channels.length} 个直播频道 · 按地区浏览`;
     }
     if (this.currentTab === 2) {
-      return `${this.store.subscriptions.length} 个订阅源 · 支持 App 内代理拉取`;
+      return `${this.store.subscriptions.length} 个订阅源 · 手动导入`;
     }
-    return '代理能力、数据管理与应用信息';
+    return '数据管理与应用信息';
   }
 
   @Builder
@@ -117,20 +116,25 @@ struct Index {
         Stack() {
           if (this.currentTab === 0) {
             LivePage({
+              mode: 'aggregate',
               onOpenPlayer: (channel: Channel, index: number) => {
                 this.openPlayer(channel, index);
               },
               onGoSubscription: () => {
                 this.currentTab = 2;
+              },
+              onGoLive: () => {
+                this.currentTab = 1;
               }
             })
           } else if (this.currentTab === 1) {
-            FavoritesPage({
+            LivePage({
+              mode: 'live',
               onOpenPlayer: (channel: Channel, index: number) => {
                 this.openPlayer(channel, index);
               },
-              onGoLive: () => {
-                this.currentTab = 0;
+              onGoSubscription: () => {
+                this.currentTab = 2;
               }
             })
           } else if (this.currentTab === 2) {

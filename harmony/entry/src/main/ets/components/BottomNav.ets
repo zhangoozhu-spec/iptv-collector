@@ -10,16 +10,16 @@ export struct BottomNav {
     Row() {
       NavItem({
         selected: this.current === 0,
-        label: '直播',
-        icon: $r('app.media.ic_live'),
+        label: '首页',
+        icon: $r('app.media.ic_tv'),
         onTap: () => {
           this.onChange(0);
         }
       })
       NavItem({
         selected: this.current === 1,
-        label: '收藏',
-        icon: $r('app.media.ic_star'),
+        label: '直播',
+        icon: $r('app.media.ic_live'),
         onTap: () => {
           this.onChange(1);
         }
