@@ -203,7 +203,7 @@ export struct SettingsPage {
             .fontSize(10)
             .fontColor(Theme.TEXT_DIM)
             .margin({ top: 4 })
-          Text('订阅、代理、收藏、播放记录保存在本机 preferences')
+          Text('订阅、收藏、播放记录保存在本机 preferences')
             .fontSize(10)
             .fontColor(Theme.TEXT_DIM)
             .margin({ top: 4 })
