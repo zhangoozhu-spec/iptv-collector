@@ -8,27 +8,36 @@ export class ProxyManager {
       await ProxyManager.clear();
       return;
     }
-    await new Promise<void>((resolve: () => void, reject: (reason: Error) => void) => {
-      const config: webview.ProxyConfig = new webview.ProxyConfig();
-      config.insertProxyRule('http', proxy.host, proxy.port, proxy.username, proxy.password);
-      config.insertProxyRule('https', proxy.host, proxy.port, proxy.username, proxy.password);
-      config.insertBypassRule('127.0.0.1');
-      config.insertBypassRule('localhost');
-      webview.ProxyController.applyProxyOverride(config, (err: BusinessError) => {
-        if (err && err.code !== 0) {
-          reject(new Error(`应用网页代理失败：${err.message}`));
-          return;
-        }
+    const auth: string = proxy.username.length > 0
+      ? `${encodeURIComponent(proxy.username)}:${encodeURIComponent(proxy.password)}@`
+      : '';
+    const proxyUrl: string = `http://${auth}${proxy.host}:${proxy.port}`;
+    await new Promise<void>((resolve: () => void) => {
+      try {
+        const config: webview.ProxyConfig = new webview.ProxyConfig();
+        config.insertProxyRule(proxyUrl, webview.ProxySchemeFilter.MATCH_ALL_SCHEMES);
+        config.insertBypassRule('127.0.0.1');
+        config.insertBypassRule('localhost');
+        webview.ProxyController.applyProxyOverride(config, () => {
+          resolve();
+        });
+      } catch (error) {
+        console.error(`apply web proxy failed: ${(error as BusinessError).message}`);
         resolve();
-      });
+      }
     });
   }
 
   static async clear(): Promise<void> {
     await new Promise<void>((resolve: () => void) => {
-      webview.ProxyController.removeProxyOverride((err: BusinessError) => {
+      try {
+        webview.ProxyController.removeProxyOverride(() => {
+          resolve();
+        });
+      } catch (error) {
+        console.error(`remove web proxy failed: ${(error as BusinessError).message}`);
         resolve();
-      });
+      }
     });
   }
 }

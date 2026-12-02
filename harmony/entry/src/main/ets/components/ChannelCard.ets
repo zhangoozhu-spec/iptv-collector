@@ -8,6 +8,7 @@ import { RegionChip } from './RegionChip';
 export struct ChannelCard {
   @ObjectLink channel: Channel;
   @State logoFailed: boolean = false;
+  private suppressPlay: boolean = false;
   onPlay: (channel: Channel) => void = () => {};
 
   build() {
@@ -65,8 +66,8 @@ export struct ChannelCard {
         .borderRadius(14)
         .justifyContent(FlexAlign.Center)
         .backgroundColor('#14FFFFFF')
-        .onClick((event: ClickEvent) => {
-          event.stopPropagation();
+        .onClick(() => {
+          this.suppressPlay = true;
           AppStore.getInstance().toggleFavorite(this.channel);
         })
       }
@@ -102,6 +103,10 @@ export struct ChannelCard {
     .borderRadius(16)
     .border({ width: 1, color: Theme.BORDER })
     .onClick(() => {
+      if (this.suppressPlay) {
+        this.suppressPlay = false;
+        return;
+      }
       this.onPlay(this.channel);
     })
   }

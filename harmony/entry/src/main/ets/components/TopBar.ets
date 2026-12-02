@@ -9,7 +9,7 @@ export struct TopBar {
   onRefresh: () => void = () => {};
 
   build() {
-    Stack({ alignContent: Alignment.CenterStart }) {
+    Stack({ alignContent: Alignment.Start }) {
       Column()
         .width('100%')
         .height('100%')
@@ -86,7 +86,7 @@ export struct TopBar {
             .fontWeight(FontWeight.Bold)
             .fontColor(Theme.TEXT)
           Blank()
-          Text('API 12')
+          Text('API 20')
             .fontSize(10)
             .fontColor(Theme.ACCENT_2)
             .padding({ left: 8, right: 8, top: 4, bottom: 4 })

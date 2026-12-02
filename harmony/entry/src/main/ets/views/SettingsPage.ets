@@ -134,7 +134,7 @@ export struct SettingsPage {
             }
             .layoutWeight(1)
 
-            Switch({ type: SwitchType.Switch, isOn: this.proxyEnabled })
+            Toggle({ type: ToggleType.Switch, isOn: this.proxyEnabled })
               .selectedColor(Theme.ACCENT)
               .onChange((isOn: boolean) => {
                 this.proxyEnabled = isOn;

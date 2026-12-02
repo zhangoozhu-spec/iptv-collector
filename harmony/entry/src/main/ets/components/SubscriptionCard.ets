@@ -36,7 +36,7 @@ export struct SubscriptionCard {
         .layoutWeight(1)
         .alignItems(HorizontalAlign.Start)
 
-        Switch({ type: SwitchType.Switch, isOn: this.sub.enabled })
+        Toggle({ type: ToggleType.Switch, isOn: this.sub.enabled })
           .selectedColor(Theme.ACCENT)
           .onChange((isOn: boolean) => {
             this.onToggle(this.sub, isOn);
