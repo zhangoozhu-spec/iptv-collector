@@ -1,0 +1,5856 @@
+{
+  "generated_at": "2026-12-02T07:02:28",
+  "channel_count": 335,
+  "stream_count": 470,
+  "channels": [
+    {
+      "name": "CCTV-4K HD (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/fxusYlX.png",
+      "tvg_id": "CCTV4K.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
+          "latency_ms": 146,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV+ 1 (600p) [Not 24/7]",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/U8d4Is6.png",
+      "tvg_id": "CCTVPlus1.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
+          "latency_ms": 750,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV+ 2 (600p) [Not 24/7]",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/qSg862A.png",
+      "tvg_id": "CCTVPlus2.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
+          "latency_ms": 671,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV1",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png",
+      "tvg_id": "CCTV1.cn@SD",
+      "tvg_name": "CCTV1",
+      "streams": [
+        {
+          "url": "http://69.30.245.50/live/cctv1.m3u8",
+          "latency_ms": 76,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+          "latency_ms": 157,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://58.57.40.22:9901/tsfile/live/0001_1.m3u8",
+          "latency_ms": 1539,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV10",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png",
+      "tvg_id": "CCTV10.cn@SD",
+      "tvg_name": "CCTV10",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+          "latency_ms": 153,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 394,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://101.66.198.250:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 404,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV11",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
+      "tvg_id": "CCTV11.cn@SD",
+      "tvg_name": "CCTV11",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009",
+          "latency_ms": 139,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://173.208.234.146/live/cctv11.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-11戏曲",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV11",
+      "streams": [
+        {
+          "url": "http://113.25.252.226:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 621,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV12",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png",
+      "tvg_id": "CCTV12.cn@SD",
+      "tvg_name": "CCTV12",
+      "streams": [
+        {
+          "url": "http://173.208.234.146/live/cctv12.m3u8",
+          "latency_ms": 142,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv12hd.m3u8",
+          "latency_ms": 155,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV13",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png",
+      "tvg_id": "CCTV13.cn@SD",
+      "tvg_name": "CCTV13",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
+          "latency_ms": 142,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 347,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-13新闻",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV13",
+      "streams": [
+        {
+          "url": "http://113.25.252.226:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 617,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV14",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png",
+      "tvg_id": "CCTV14.cn@HD",
+      "tvg_name": "CCTV14",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv14hd.m3u8",
+          "latency_ms": 155,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://58.57.40.22:9901/tsfile/live/1014_1.m3u8",
+          "latency_ms": 486,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-15 (720p)",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
+      "tvg_id": "CCTV15.cn@SD",
+      "tvg_name": "CCTV15",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 347,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 377,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV16",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png",
+      "tvg_id": "CCTV16.cn@HD",
+      "tvg_name": "CCTV16",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+          "latency_ms": 71,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+          "latency_ms": 140,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://183.11.239.36:808/hls/169/index.m3u8",
+          "latency_ms": 450,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-17 (1080p)",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png",
+      "tvg_id": "CCTV17.cn@HD",
+      "tvg_name": "CCTV17",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+          "latency_ms": 153,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 434,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8",
+          "latency_ms": 605,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-2",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV2",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://173.208.212.130:8181/1080p/cctv2.m3u8",
+          "latency_ms": 151,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-3",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png",
+      "tvg_id": "CCTV3.cn@SD",
+      "tvg_name": "CCTV3",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+          "latency_ms": 152,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 359,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://124.228.160.3:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 476,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV4",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV4",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+          "latency_ms": 144,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 344,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 346,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-5",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV5",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009",
+          "latency_ms": 151,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://183.11.239.36:808/hls/93/index.m3u8",
+          "latency_ms": 430,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000064.m3u8",
+          "latency_ms": 451,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV5+",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV5",
+      "streams": [
+        {
+          "url": "http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8",
+          "latency_ms": 343,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://110.72.84.64:808/hls/14/index.m3u8",
+          "latency_ms": 389,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+          "latency_ms": 467,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV6",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png",
+      "tvg_id": "CCTV6.cn@HD",
+      "tvg_name": "CCTV6",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://104.152.209.49:8181/720p/cctv6.m3u8",
+          "latency_ms": 217,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 369,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV7",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
+      "tvg_id": "CCTV7.cn@SD",
+      "tvg_name": "CCTV7",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+          "latency_ms": 146,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        },
+        {
+          "url": "http://107.150.60.122/live/cctv7hd.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://173.208.234.146/live/cctv7.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-7国防军事",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV7",
+      "streams": [
+        {
+          "url": "http://113.25.252.226:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 1616,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV8",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png",
+      "tvg_id": "CCTV8.cn@SD",
+      "tvg_name": "CCTV8",
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/cctv8hd.m3u8",
+          "latency_ms": 146,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv8k.m3u8",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV9",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV9",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+          "latency_ms": 152,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 372,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 406,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-9纪录",
+      "category": "央视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
+      "tvg_id": "",
+      "tvg_name": "CCTV9",
+      "streams": [
+        {
+          "url": "http://113.25.252.226:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 2492,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Billiards (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/WK3keM9.png",
+      "tvg_id": "CCTVBilliards.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
+          "latency_ms": 808,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Culture of Quality SD (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/Paig8gG.png",
+      "tvg_id": "CCTVCultureofQuality.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
+          "latency_ms": 143,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Golf & Tennis (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/iqJJTmH.png",
+      "tvg_id": "CCTVGolfTennis.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+          "latency_ms": 788,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Health (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/AzpRtCz.png",
+      "tvg_id": "CCTVHealth.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+          "latency_ms": 796,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Nostalgia Theater (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/TVs9PBc.png",
+      "tvg_id": "CCTVNostalgiaTheater.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+          "latency_ms": 804,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Storm Football (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/Fy6HkX0.png",
+      "tvg_id": "CCTVStormFootball.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+          "latency_ms": 839,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Storm Music (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/IiiRmrf.png",
+      "tvg_id": "CCTVStormMusic.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+          "latency_ms": 803,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Storm Theater (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/rEttkKm.png",
+      "tvg_id": "CCTVStormTheater.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
+          "latency_ms": 826,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-The First Theater (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/eFxD3hq.png",
+      "tvg_id": "CCTVTheFirstTheater.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+          "latency_ms": 859,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Weapon & Technology (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/QlF96eS.png",
+      "tvg_id": "CCTVWeaponTechnology.cn@HD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+          "latency_ms": 799,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-Women's Fashion SD (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/FVbP0aP.png",
+      "tvg_id": "CCTVWomensFashion.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+          "latency_ms": 782,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "CCTV-World Geography SD (1080p)",
+      "category": "央视频道",
+      "logo": "https://i.imgur.com/V2ncOXi.png",
+      "tvg_id": "CCTVWorldGeography.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
+          "latency_ms": 808,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "三沙卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/三沙卫视.png",
+      "tvg_id": "",
+      "tvg_name": "三沙卫视",
+      "streams": [
+        {
+          "url": "http://107.150.60.122/live/ssws.m3u8",
+          "latency_ms": 154,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "东南卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东南卫视.png",
+      "tvg_id": "",
+      "tvg_name": "东南卫视",
+      "streams": [
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 344,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://115.57.90.137:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 349,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://61.138.99.166:10080/hls/88/index.m3u8",
+          "latency_ms": 416,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "东方卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png",
+      "tvg_id": "",
+      "tvg_name": "东方卫视",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub",
+          "latency_ms": 158,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "https://epg.pw/stream/6aec3ea636542c53729b5c9dd290864ab04d4a69d2b9cb7864a9898779915898.m3u8",
+          "latency_ms": 209,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 398,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "云南卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/云南卫视.png",
+      "tvg_id": "",
+      "tvg_name": "云南卫视",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/ynwshd.m3u8?auth=testpub",
+          "latency_ms": 143,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://198.204.228.26/live/ynwshd.m3u8",
+          "latency_ms": 145,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://107.150.60.122/live/ynwshd.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "兵团卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/兵团卫视.png",
+      "tvg_id": "",
+      "tvg_name": "兵团卫视",
+      "streams": [
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 346,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://61.138.99.166:10080/hls/89/index.m3u8",
+          "latency_ms": 371,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 390,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "内蒙古卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/内蒙古卫视.png",
+      "tvg_id": "",
+      "tvg_name": "内蒙古卫视",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://198.204.228.26/live/nmgws.m3u8",
+          "latency_ms": 154,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+          "latency_ms": 901,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "北京卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png",
+      "tvg_id": "",
+      "tvg_name": "北京卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 335,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://118.193.115.2:9901/tsfile/live/0122_1.m3u8?key=txiptv",
+          "latency_ms": 456,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://36.136.38.87:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 459,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "吉林卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/吉林卫视.png",
+      "tvg_id": "",
+      "tvg_name": "吉林卫视",
+      "streams": [
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 344,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 344,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.198.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 352,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "四川卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/四川卫视.png",
+      "tvg_id": "",
+      "tvg_name": "四川卫视",
+      "streams": [
+        {
+          "url": "http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 387,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 427,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 455,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "天津卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/天津卫视.png",
+      "tvg_id": "",
+      "tvg_name": "天津卫视",
+      "streams": [
+        {
+          "url": "http://110.72.84.64:808/hls/20/index.m3u8",
+          "latency_ms": 371,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 384,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 409,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "宁夏卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/宁夏卫视.png",
+      "tvg_id": "",
+      "tvg_name": "宁夏卫视",
+      "streams": [
+        {
+          "url": "http://107.150.60.122/live/nxws.m3u8",
+          "latency_ms": 154,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 325,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 351,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "安徽卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/安徽卫视.png",
+      "tvg_id": "",
+      "tvg_name": "安徽卫视",
+      "streams": [
+        {
+          "url": "http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 368,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 373,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://49.87.154.246:85/tsfile/live/0130_1.m3u8?key=txiptv",
+          "latency_ms": 456,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "山东卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/山东卫视.png",
+      "tvg_id": "",
+      "tvg_name": "山东卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 340,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.194.217:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 652,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub",
+          "latency_ms": 793,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "山西卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/山西卫视.png",
+      "tvg_id": "",
+      "tvg_name": "山西卫视",
+      "streams": [
+        {
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
+          "latency_ms": 232,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.199.139:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 382,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.194.217:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 419,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "广东卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/广东卫视.png",
+      "tvg_id": "",
+      "tvg_name": "广东卫视",
+      "streams": [
+        {
+          "url": "http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 408,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://60.187.246.34:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 426,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.194.217:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 604,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "广西卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/广西卫视.png",
+      "tvg_id": "",
+      "tvg_name": "广西卫视",
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/gxwshd.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://107.150.60.122/live/gxwshd.m3u8",
+          "latency_ms": 157,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 349,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "延边卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/延边卫视.png",
+      "tvg_id": "",
+      "tvg_name": "延边卫视",
+      "streams": [
+        {
+          "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+          "latency_ms": 2328,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+          "latency_ms": 2449,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+          "latency_ms": 3497,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "新疆卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/新疆卫视.png",
+      "tvg_id": "",
+      "tvg_name": "新疆卫视",
+      "streams": [
+        {
+          "url": "http://107.150.60.122/live/xjws.m3u8",
+          "latency_ms": 155,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://115.57.90.137:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 351,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://222.71.55.147:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 415,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "江苏卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/江苏卫视.png",
+      "tvg_id": "",
+      "tvg_name": "江苏卫视",
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/jswshd.m3u8",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 341,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 363,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "江西卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/江西卫视.png",
+      "tvg_id": "",
+      "tvg_name": "江西卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 363,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 399,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://sagrad.org:8181/3m1080p/jxws.m3u8",
+          "latency_ms": 614,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "河北卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北卫视.png",
+      "tvg_id": "",
+      "tvg_name": "河北卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 333,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 356,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 393,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "河南卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/河南卫视.png",
+      "tvg_id": "",
+      "tvg_name": "河南卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 338,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.194.217:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 375,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 430,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "浙江卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png",
+      "tvg_id": "",
+      "tvg_name": "浙江卫视",
+      "streams": [
+        {
+          "url": "http://198.204.228.26/live/zjwshd.m3u8",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+          "latency_ms": 280,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 345,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "海南卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/海南卫视.png",
+      "tvg_id": "",
+      "tvg_name": "海南卫视",
+      "streams": [
+        {
+          "url": "http://110.72.84.64:808/hls/1/index.m3u8",
+          "latency_ms": 378,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://61.138.99.166:10080/hls/99/index.m3u8",
+          "latency_ms": 384,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "深圳卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/深圳卫视.png",
+      "tvg_id": "",
+      "tvg_name": "深圳卫视",
+      "streams": [
+        {
+          "url": "http://204.12.221.218:8181/3m1080p/szwshd.m3u8",
+          "latency_ms": 151,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 331,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 441,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "湖北卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖北卫视.png",
+      "tvg_id": "",
+      "tvg_name": "湖北卫视",
+      "streams": [
+        {
+          "url": "http://107.150.60.122/live/hbwshd.m3u8",
+          "latency_ms": 146,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://192.151.150.154/live/hbwshd.m3u8",
+          "latency_ms": 146,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 333,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "湖南卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png",
+      "tvg_id": "",
+      "tvg_name": "湖南卫视",
+      "streams": [
+        {
+          "url": "http://173.208.234.146/live/hnws.m3u8",
+          "latency_ms": 151,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://204.12.221.218:8181/3m1080p/hnws.m3u8",
+          "latency_ms": 153,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://173.208.212.130:8181/720p/hnws.m3u8",
+          "latency_ms": 155,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "甘肃卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/甘肃卫视.png",
+      "tvg_id": "",
+      "tvg_name": "甘肃卫视",
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/gswshd.m3u8",
+          "latency_ms": 145,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 348,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 451,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "西藏卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/西藏卫视.png",
+      "tvg_id": "",
+      "tvg_name": "西藏卫视",
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub",
+          "latency_ms": 144,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://192.151.150.154/live/xzws.m3u8",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://107.150.60.122/live/xzws.m3u8",
+          "latency_ms": 150,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "贵州卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/贵州卫视.png",
+      "tvg_id": "",
+      "tvg_name": "贵州卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 337,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.194.217:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 430,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8",
+          "latency_ms": 470,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "辽宁卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/辽宁卫视.png",
+      "tvg_id": "",
+      "tvg_name": "辽宁卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 341,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 346,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://115.57.90.137:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 381,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "重庆卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/重庆卫视.png",
+      "tvg_id": "",
+      "tvg_name": "重庆卫视",
+      "streams": [
+        {
+          "url": "http://61.138.99.166:10080/hls/87/index.m3u8",
+          "latency_ms": 380,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 380,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://110.72.84.64:808/hls/33/index.m3u8",
+          "latency_ms": 383,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "陕西卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/陕西卫视.png",
+      "tvg_id": "",
+      "tvg_name": "陕西卫视",
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/snwshd.m3u8",
+          "latency_ms": 146,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://198.204.228.26/live/snwshd.m3u8",
+          "latency_ms": 148,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub",
+          "latency_ms": 149,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "青海卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/青海卫视.png",
+      "tvg_id": "",
+      "tvg_name": "青海卫视",
+      "streams": [
+        {
+          "url": "http://198.204.228.26/live/qhws.m3u8",
+          "latency_ms": 147,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 344,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://121.19.134.70:808/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 357,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "黑龙江卫视",
+      "category": "卫视频道",
+      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/黑龙江卫视.png",
+      "tvg_id": "",
+      "tvg_name": "黑龙江卫视",
+      "streams": [
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 336,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 345,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 355,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        }
+      ]
+    },
+    {
+      "name": "北京影视",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=353&token=20230326xflvzc",
+          "latency_ms": 2536,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "北京文艺",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=351&token=20230326xflvzc",
+          "latency_ms": 2850,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "北京新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=359&token=20230326xflvzc",
+          "latency_ms": 2825,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "北京科教",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=352&token=20230326xflvzc",
+          "latency_ms": 3060,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "北京财经",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=354&token=20230326xflvzc",
+          "latency_ms": 3092,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林东丰综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/df/sd/live.m3u8",
+          "latency_ms": 736,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林东辽综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/dl/sd/live.m3u8",
+          "latency_ms": 1096,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林桦甸综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream10.jlntv.cn/huadian/sd/live.m3u8",
+          "latency_ms": 2482,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林永吉综合频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream10.jlntv.cn/yongji/sd/live.m3u8",
+          "latency_ms": 1743,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林江源综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8",
+          "latency_ms": 547,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林 汪清综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
+          "latency_ms": 1730,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林白山公共",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/baishan2/playlist.m3u8",
+          "latency_ms": 692,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林辉南新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8",
+          "latency_ms": 947,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林 通化县综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8",
+          "latency_ms": 739,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林长白山电视台",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/cbstv/sd/live.m3u8",
+          "latency_ms": 1715,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林 靖宇综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/jytv/sd/live.m3u8",
+          "latency_ms": 1578,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "吉林 龙井综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/ljtv/sd/live.m3u8",
+          "latency_ms": 796,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川巴中综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ocj2.kksmg.com/ocj1/ocj1.m3u8",
+          "latency_ms": 2310,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川松潘新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
+          "latency_ms": 916,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川武胜综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live2.gatv.com.cn:86/live/WS.m3u8",
+          "latency_ms": 874,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川汶川新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8",
+          "latency_ms": 926,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川科教",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
+          "latency_ms": 708,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川营山电视台",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
+          "latency_ms": 2118,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "四川黑水新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.schstv.com:90/live/xwzh.m3u8",
+          "latency_ms": 719,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽固镇影视",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://www.guzhenm.com:7004/hls/hd-live.m3u8",
+          "latency_ms": 519,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽固镇新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
+          "latency_ms": 621,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽安徽公共",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=582&token=20230218htjgzi",
+          "latency_ms": 4497,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽安徽农业",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=583&token=20230218htjgzi",
+          "latency_ms": 4304,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽安徽国际",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=586&token=20230218htjgzi",
+          "latency_ms": 4427,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽安徽影视",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=584&token=20230218htjgzi",
+          "latency_ms": 4298,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽安徽经济",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=581&token=20230218htjgzi",
+          "latency_ms": 4347,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽安徽综艺",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=585&token=20230218htjgzi",
+          "latency_ms": 4286,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽淮南公共",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=588&token=20230218htjgzi",
+          "latency_ms": 3973,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "安徽淮南新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=587&token=20230218htjgzi",
+          "latency_ms": 3606,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "广东体育",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://183.11.239.36:808/hls/2/index.m3u8",
+          "latency_ms": 452,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "广州南国都市频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7",
+          "latency_ms": 943,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "广州电视台新闻频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230",
+          "latency_ms": 1077,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "广州电视台综合频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86",
+          "latency_ms": 1033,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏句容党建频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8",
+          "latency_ms": 2899,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏句容影视",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8",
+          "latency_ms": 2887,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏句容新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8",
+          "latency_ms": 2922,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏句容生活",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8",
+          "latency_ms": 2981,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏新沂新闻频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.xysrmt.cn/xwzh/sd/live.m3u8",
+          "latency_ms": 855,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏新沂生活频道",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.xysrmt.cn/shpd/sd/live.m3u8",
+          "latency_ms": 959,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江苏靖江新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8",
+          "latency_ms": 2938,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河北荆门公共",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.jmtv.com.cn/ngpd/sd/live.m3u8",
+          "latency_ms": 485,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河北荆门教育",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.jmtv.com.cn/ggsh/sd/live.m3u8",
+          "latency_ms": 484,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河北荆门新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+          "latency_ms": 509,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河北衡山",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8",
+          "latency_ms": 869,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河南鹤岗新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8",
+          "latency_ms": 807,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江休闲台",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
+          "latency_ms": 482,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江国际",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "latency_ms": 801,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江宁波余姚生活",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+          "latency_ms": 439,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江少儿",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+          "latency_ms": 582,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江教科影院",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+          "latency_ms": 629,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江数码时代",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+          "latency_ms": 610,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江文成二套",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8",
+          "latency_ms": 1550,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "latency_ms": 697,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江杭州余杭平安",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8",
+          "latency_ms": 1056,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江杭州萧山综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8",
+          "latency_ms": 1061,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江民生",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
+          "latency_ms": 793,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+          "latency_ms": 918,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江经济生活",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/1099.m3u8",
+          "latency_ms": 1091,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江舟山嵊泗综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+          "latency_ms": 556,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江衢州龙游综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
+          "latency_ms": 695,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江诸暨新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+          "latency_ms": 455,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江金华东阳影视",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8",
+          "latency_ms": 96,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江金华东阳综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8",
+          "latency_ms": 671,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "浙江钱江",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+          "latency_ms": 441,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+          "latency_ms": 579,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "湖北江夏新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8",
+          "latency_ms": 1482,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建云霄综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
+          "latency_ms": 833,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州少儿",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "latency_ms": 484,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "latency_ms": 502,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州生活",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=422&token=20230218htjgzi",
+          "latency_ms": 1153,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://api2.52tb.xyz/info?id=421&token=20230218htjgzi",
+          "latency_ms": 1067,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辽宁之声",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxlnzhgb/playlist.m3u8",
+          "latency_ms": 1765,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辽宁乡村广播",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxlnxcgb/playlist.m3u8",
+          "latency_ms": 1279,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辽宁交通广播",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxlnjtgb/playlist.m3u8",
+          "latency_ms": 1354,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辽宁教育青少",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8",
+          "latency_ms": 448,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辽宁经典广播",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxlnwygb/playlist.m3u8",
+          "latency_ms": 1327,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辽宁经济广播",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxlnjjtb/playlist.m3u8",
+          "latency_ms": 2305,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "重庆万载综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8",
+          "latency_ms": 1056,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://ls.qingting.fm/live/273.m3u8",
+          "latency_ms": 1190,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "重庆汽摩",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000168.m3u8",
+          "latency_ms": 449,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "黑龙江哈尔滨娱乐",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/ylpd/sd/live.m3u8",
+          "latency_ms": 416,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "黑龙江哈尔滨影视",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8",
+          "latency_ms": 393,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "黑龙江哈尔滨新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8",
+          "latency_ms": 426,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "黑龙江哈尔滨生活",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8",
+          "latency_ms": 446,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "Chifeng Comprehensive News Chanel",
+      "category": "国际频道",
+      "logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg",
+      "tvg_id": "ChifengComprehensiveNewsChanel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+          "latency_ms": 776,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Chuxiong News Channel [Not 24/7]",
+      "category": "国际频道",
+      "logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",
+      "tvg_id": "ChuxiongNewsChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+          "latency_ms": 1402,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Dongguan Comprehensive News Channel",
+      "category": "国际频道",
+      "logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg",
+      "tvg_id": "DongguanComprehensiveNewsChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+          "latency_ms": 1587,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Harbin Comprehensive News Channel",
+      "category": "国际频道",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "tvg_id": "HarbinComprehensiveNewsChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+          "latency_ms": 913,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Jingmen Comprehensive News Channel",
+      "category": "国际频道",
+      "logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg",
+      "tvg_id": "JingmenComprehensiveNewsChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+          "latency_ms": 1998,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Lanzhou Comprehensive News Channel",
+      "category": "国际频道",
+      "logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662",
+      "tvg_id": "LanzhouComprehensiveNewsChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+          "latency_ms": 5464,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Zhejiang International Channel",
+      "category": "国际频道",
+      "logo": "https://i.imgur.com/XOL1Hph.png",
+      "tvg_id": "ZhejiangInternationalChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+          "latency_ms": 1364,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "4K南国都市频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
+          "latency_ms": 1252,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "七台河新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+          "latency_ms": 1471,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "万荣综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://60.222.246.220:19433/hls1.m3u8",
+          "latency_ms": 601,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "三台电视一套",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://125.65.94.91:12351/live",
+          "latency_ms": 504,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "上虞文化",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?",
+          "latency_ms": 494,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "上虞文化影院",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
+          "latency_ms": 490,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+          "latency_ms": 491,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "上虞新商都",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed",
+          "latency_ms": 1030,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+          "latency_ms": 2078,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "上虞新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+          "latency_ms": 844,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+          "latency_ms": 926,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "上虞综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?",
+          "latency_ms": 1835,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "东丰综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/df/sd/live.m3u8?zjild",
+          "latency_ms": 1120,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "中国蓝新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+          "latency_ms": 620,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "之江纪录",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+          "latency_ms": 651,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "乐至综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://175.155.106.72:89/live1/live1.m3u8",
+          "latency_ms": 391,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://175.155.106.72:89/live1/live1.m3u8?zsicd",
+          "latency_ms": 410,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "九台综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild",
+          "latency_ms": 1408,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8",
+          "latency_ms": 1767,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "云和新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+          "latency_ms": 1129,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "云霄综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
+          "latency_ms": 753,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "五师双河影视",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8",
+          "latency_ms": 967,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "五师双河综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
+          "latency_ms": 758,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "亳州农村",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
+          "latency_ms": 2096,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "亳州新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
+          "latency_ms": 1547,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "余姚姚江文化",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed",
+          "latency_ms": 1127,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "余姚新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "latency_ms": 453,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+          "latency_ms": 494,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "latency_ms": 1374,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "余杭未来E",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
+          "latency_ms": 520,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "余杭未来E频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8",
+          "latency_ms": 516,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "余杭综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
+          "latency_ms": 1117,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "余杭综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+          "latency_ms": 533,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "六师五家渠综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8",
+          "latency_ms": 3613,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "兰溪新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?",
+          "latency_ms": 687,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "兰溪新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+          "latency_ms": 539,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
+          "latency_ms": 1928,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "兵团五师双河新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
+          "latency_ms": 2382,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "南宁都市生活",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://hls.nntv.cn/nnlive/WLSH_24.m3u8",
+          "latency_ms": 1090,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "双辽综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
+          "latency_ms": 1614,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8",
+          "latency_ms": 1934,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "双阳综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild",
+          "latency_ms": 787,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8",
+          "latency_ms": 806,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "古县综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8",
+          "latency_ms": 1459,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
+          "latency_ms": 1754,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "句容影院频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8?zjiangsd",
+          "latency_ms": 741,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "句容新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8?zjiangsd",
+          "latency_ms": 733,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "句容生活频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?zjiangsd",
+          "latency_ms": 932,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨娱乐",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild",
+          "latency_ms": 433,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨影",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild",
+          "latency_ms": 480,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild",
+          "latency_ms": 480,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨生活",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild",
+          "latency_ms": 447,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨资讯",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.hrbtv.net/zxpd/sd/live.m3u8",
+          "latency_ms": 502,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨都市资讯",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
+          "latency_ms": 895,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "固镇新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd",
+          "latency_ms": 545,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "奎屯哈萨克语",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://218.84.12.186:8002/hls/main/playlist.m3u8",
+          "latency_ms": 566,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "奎屯汉语综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8",
+          "latency_ms": 585,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "嵊州新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?",
+          "latency_ms": 487,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "嵊州新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+          "latency_ms": 461,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "平湖新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?",
+          "latency_ms": 3448,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "平湖新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed",
+          "latency_ms": 3375,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
+          "latency_ms": 3398,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "平湖民生",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?",
+          "latency_ms": 3523,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "平湖民生休闲",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed",
+          "latency_ms": 4153,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
+          "latency_ms": 4516,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "广安公共",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
+          "latency_ms": 1961,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "广安综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live1.gatv.com.cn:85/live/XWZH.m3u8",
+          "latency_ms": 1607,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "庆元综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
+          "latency_ms": 1419,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "开化公园",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?",
+          "latency_ms": 1608,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "开化国家公园",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+          "latency_ms": 1319,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "开化新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?",
+          "latency_ms": 504,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "开化新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8",
+          "latency_ms": 1129,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "德惠综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
+          "latency_ms": 1209,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8?zjild",
+          "latency_ms": 1214,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "敦化一套",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8",
+          "latency_ms": 919,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild",
+          "latency_ms": 926,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "文成综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
+          "latency_ms": 1518,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "新昌休闲影视",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+          "latency_ms": 2507,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "新昌新闻綜合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+          "latency_ms": 3647,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "无锡移动电视",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8",
+          "latency_ms": 981,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "晋城公共",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.jinnews.com.cn/ggpd/sd/live.m3u8",
+          "latency_ms": 998,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "晋城新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.jinnews.com.cn/xwzh/sd/live.m3u8",
+          "latency_ms": 983,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "普陀新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?",
+          "latency_ms": 4079,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "普陀新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed",
+          "latency_ms": 2833,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
+          "latency_ms": 2910,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "朝阳新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8",
+          "latency_ms": 454,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "来宾综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
+          "latency_ms": 957,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "松原公共",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/sytv2/sd/live.m3u8",
+          "latency_ms": 844,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "松潘新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
+          "latency_ms": 763,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "松阳综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
+          "latency_ms": 714,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "枣强综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8",
+          "latency_ms": 1712,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "柳河综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8",
+          "latency_ms": 944,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild",
+          "latency_ms": 1958,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "桦甸综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild",
+          "latency_ms": 1016,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "武义新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
+          "latency_ms": 3257,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
+          "latency_ms": 3285,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "武胜综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live2.gatv.com.cn:86/live/WS.m3u8?zsicd",
+          "latency_ms": 1503,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "武进新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://live.wjyanghu.com/live/CH1.m3u8",
+          "latency_ms": 965,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "武进新闻频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd",
+          "latency_ms": 1024,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "武进生活频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd",
+          "latency_ms": 986,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "毕节-七星关电视台",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://live.us.sinaimg.cn/001LSU8Gjx07KMe2Cb6L070d010007wB0k01.m3u8",
+          "latency_ms": 1442,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "永嘉新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
+          "latency_ms": 2086,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江夏",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubdhttp://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8",
+          "latency_ms": 1787,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江夏新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd",
+          "latency_ms": 717,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江津新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://222.179.155.21:1935/ch1.m3u8",
+          "latency_ms": 2028,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江津新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://222.179.155.21:1935/ch1.m3u8?zzhongqd",
+          "latency_ms": 3238,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "江津经济生活",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://222.179.155.21:1935/ch0.m3u8",
+          "latency_ms": 508,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "汪清综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild",
+          "latency_ms": 861,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "汶川新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
+          "latency_ms": 635,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "泸州公共",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8",
+          "latency_ms": 2450,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "泸州新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8",
+          "latency_ms": 2188,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "泸州科教",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8",
+          "latency_ms": 2324,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "洞头综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
+          "latency_ms": 2175,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "洞头综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+          "latency_ms": 1798,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "津南一套",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
+          "latency_ms": 2376,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒1",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv01/index.m3u8",
+          "latency_ms": 1407,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒2",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv02/index.m3u8",
+          "latency_ms": 1449,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒3",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv03/index.m3u8",
+          "latency_ms": 1376,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒4",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv04/index.m3u8",
+          "latency_ms": 1344,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "湖州长兴综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXchangxing1/720p.m3u8",
+          "latency_ms": 506,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "珲春新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild",
+          "latency_ms": 812,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "珲春综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/hctv/sd/live.m3u8",
+          "latency_ms": 1029,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "璧山综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://222.179.42.129:8181/hls1.m3u8",
+          "latency_ms": 1512,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "田电视台",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8",
+          "latency_ms": 1249,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "白山公共",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild",
+          "latency_ms": 1819,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "磐石综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8",
+          "latency_ms": 1547,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福海汉语综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://222.81.86.42:8060/hls/ch3/ch3.m3u8",
+          "latency_ms": 2430,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福海维语综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://222.81.86.42:8060/hls/ch4/ch4.m3u8",
+          "latency_ms": 592,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "缙云综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
+          "latency_ms": 1135,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "舒兰新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8",
+          "latency_ms": 716,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild",
+          "latency_ms": 1406,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "苍南新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?",
+          "latency_ms": 1131,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "苍南新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
+          "latency_ms": 2690,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "荆门",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd",
+          "latency_ms": 452,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "荣昌综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://183.64.181.25:40023/rongchang01.m3u8",
+          "latency_ms": 2112,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd",
+          "latency_ms": 2294,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "菏泽新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500k/tzwj_video.m3u8",
+          "latency_ms": 613,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8?shandd",
+          "latency_ms": 1648,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "营山电视台",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
+          "latency_ms": 1881,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "萧山新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?",
+          "latency_ms": 2722,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "萧山新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+          "latency_ms": 2656,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+          "latency_ms": 2698,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "萧山生活频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
+          "latency_ms": 2689,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+          "latency_ms": 2749,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "衢江新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?",
+          "latency_ms": 1249,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "衢江新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8",
+          "latency_ms": 1230,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "诸暨新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+          "latency_ms": 1989,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "象山新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?",
+          "latency_ms": 3057,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "象山新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
+          "latency_ms": 2710,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "辉南新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild",
+          "latency_ms": 693,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "通化县综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild",
+          "latency_ms": 721,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "遂昌综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
+          "latency_ms": 3545,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "金川乡村",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd",
+          "latency_ms": 861,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8",
+          "latency_ms": 1210,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "金川新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://139.203.180.9:90/live/zhxw.m3u8",
+          "latency_ms": 772,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
+          "latency_ms": 815,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8",
+          "latency_ms": 868,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "金鹰纪实",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://58.57.40.22:9901/tsfile/live/1070_1.m3u8",
+          "latency_ms": 2272,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "镇江二套社会民生",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
+          "latency_ms": 891,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "镇江新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://zjtv-wshls.homecdn.com/live/2aa50.m3u8",
+          "latency_ms": 752,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+          "latency_ms": 889,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "长白山电视台",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild",
+          "latency_ms": 2075,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "闻喜综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8",
+          "latency_ms": 982,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
+          "latency_ms": 1265,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "闻喜综合频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.flv",
+          "latency_ms": 1227,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "阳曲综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd",
+          "latency_ms": 1365,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8",
+          "latency_ms": 2424,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "青田电视",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed",
+          "latency_ms": 2781,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "靖宇综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild",
+          "latency_ms": 892,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "龙井综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild",
+          "latency_ms": 846,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "龙泉新闻",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?",
+          "latency_ms": 4217,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "龙泉新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8",
+          "latency_ms": 3114,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "龙游新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
+          "latency_ms": 4850,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "龙游生活娱乐",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
+          "latency_ms": 3068,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "ABN China (720p)",
+      "category": "Religious",
+      "logo": "https://i.imgur.com/zagVLQH.png",
+      "tvg_id": "ABNChina.us@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
+          "latency_ms": 182,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Ando TV (1080p)",
+      "category": "Religious",
+      "logo": "https://i.imgur.com/EpTsFVu.png",
+      "tvg_id": "AndoTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+          "latency_ms": 1361,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Angel TV Chinese (720p)",
+      "category": "Religious",
+      "logo": "https://i.imgur.com/qKLEGU7.png",
+      "tvg_id": "AngelTV.in@Chinese",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8",
+          "latency_ms": 1147,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Anhui TV (1080p)",
+      "category": "Undefined",
+      "logo": "https://i.imgur.com/gDn101f.png",
+      "tvg_id": "AnhuiTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+          "latency_ms": 726,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Bread TV (720p)",
+      "category": "Undefined",
+      "logo": "https://bread-tv.com/uploads/allimg/241202/9_1836542371.png",
+      "tvg_id": "BreadTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
+          "latency_ms": 789,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Chaozhou Public Channel",
+      "category": "General",
+      "logo": "https://i.imgur.com/8YIrgB7.png",
+      "tvg_id": "ChaozhouPublicChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+          "latency_ms": 444,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Guangdong Satellite TV",
+      "category": "Undefined",
+      "logo": "https://parco-zh.github.io/demo/guangdong.jpg",
+      "tvg_id": "GuangdongSatelliteTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
+          "latency_ms": 174,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Guangxi Variety & Travel Channel",
+      "category": "General;Travel",
+      "logo": "https://www.tvchinese.net/uploads/tv/gxzypd.jpg",
+      "tvg_id": "GuangxiVarietyTravelChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "latency_ms": 462,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Guangzhou TV",
+      "category": "General",
+      "logo": "https://i.imgur.com/ff3KQXp.png",
+      "tvg_id": "GuangzhouTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+          "latency_ms": 1276,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Harbin Movie Channel",
+      "category": "Movies",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "tvg_id": "HarbinMovieChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+          "latency_ms": 896,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Hebei TV (2160p)",
+      "category": "General",
+      "logo": "https://i.imgur.com/Z5Ppzbi.png",
+      "tvg_id": "HebeiTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+          "latency_ms": 730,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Hunan Economy Channel",
+      "category": "General",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
+      "tvg_id": "HunanEconomyChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+          "latency_ms": 824,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Hunan TV (2160p)",
+      "category": "Undefined",
+      "logo": "https://parco-zh.github.io/demo/HNWS.png",
+      "tvg_id": "HunanTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+          "latency_ms": 1228,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Kangba TV",
+      "category": "General",
+      "logo": "https://www.tvchinese.net/uploads/tv/kangbatv.jpg",
+      "tvg_id": "KangbaTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+          "latency_ms": 476,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Lanzhou Culture & Tourism Channel",
+      "category": "Culture",
+      "logo": "https://www.tvchinese.net/uploads/tv/lanzhou.jpg",
+      "tvg_id": "LanzhouCultureTourismChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+          "latency_ms": 5343,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Nei Monggol TV (960p)",
+      "category": "Undefined",
+      "logo": "https://i.imgur.com/WeugJBE.png",
+      "tvg_id": "NeiMonggolTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
+          "latency_ms": 1740,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "QTV-2",
+      "category": "Lifestyle",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv2.jpg",
+      "tvg_id": "QTV2.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+          "latency_ms": 1004,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "QTV-5",
+      "category": "General",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv5.jpg",
+      "tvg_id": "QTV5.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
+          "latency_ms": 961,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Siping TV",
+      "category": "General",
+      "logo": "https://www.tvchinese.net/uploads/tv/sptv1.jpg",
+      "tvg_id": "SipingTV.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+          "latency_ms": 776,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "TV BRICS Chinese (1080p)",
+      "category": "General",
+      "logo": "https://i.imgur.com/896132Z.png",
+      "tvg_id": "TVBRICSChinese.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
+          "latency_ms": 1087,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "VoA TV China (1080p)",
+      "category": "Undefined",
+      "logo": "https://i.imgur.com/XCTZkoq.png",
+      "tvg_id": "VoATVChina.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
+          "latency_ms": 284,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Xinjiang TV 8",
+      "category": "Undefined",
+      "logo": "https://i.imgur.com/JJw1Ndc.png",
+      "tvg_id": "XinjiangTV8.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "latency_ms": 1602,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Xizang TV Chinese",
+      "category": "Undefined",
+      "logo": "https://i.imgur.com/V0v3ST5.png",
+      "tvg_id": "XizangTVChinese.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
+          "latency_ms": 1123,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Xizang TV Tibetan",
+      "category": "Undefined",
+      "logo": "https://i.imgur.com/NtvfnVV.png",
+      "tvg_id": "XizangTVTibetan.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
+          "latency_ms": 2646,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+      "category": "General",
+      "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+      "tvg_id": "YanbianCineseComprehensiveChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+          "latency_ms": 1434,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "subscriptions": [
+      "best-fan-cn-cctv",
+      "best-fan-cn-province",
+      "iptv-org-cn",
+      "imdazui-cn",
+      "imdazui-gangtai",
+      "imdazui-overseas",
+      "chinaiptv-global"
+    ],
+    "probe": "http",
+    "proxy": false,
+    "region": "domestic"
+  }
+}
