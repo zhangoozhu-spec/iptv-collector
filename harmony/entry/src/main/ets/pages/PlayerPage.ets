@@ -265,6 +265,35 @@ export struct PlayerPage {
     }
   }
 
+  private switchChannel(step: number): void {
+    const list: Channel[] = AppStore.getInstance().channels;
+    if (list.length <= 1) {
+      promptAction.showToast({ message: '没有其他频道' });
+      return;
+    }
+    let index: number = -1;
+    for (let i = 0; i < list.length; i++) {
+      if (list[i].id === this.channel.id) {
+        index = i;
+        break;
+      }
+    }
+    if (index < 0) {
+      index = 0;
+    }
+    const nextIndex: number = (index + step + list.length) % list.length;
+    const target: Channel = list[nextIndex];
+    if (target.id === this.channel.id) {
+      return;
+    }
+    this.channel = target;
+    this.sourceIndex = 0;
+    this.autoFailCount = 0;
+    this.switching = false;
+    this.showSources = false;
+    this.playCurrent();
+  }
+
   private async switchSource(index: number, auto: boolean): Promise<void> {
     if (index < 0 || index >= this.channel.sources.length) {
       return;
@@ -485,19 +514,38 @@ export struct PlayerPage {
       .width('100%')
 
       Row() {
-        Text('播放代理：未走 App 内代理')
+        Text('◀ 上一台')
           .fontSize(9)
-          .fontColor(Theme.WARN)
+          .fontColor('#FFFFFF')
+          .padding({ left: 9, right: 9, top: 6, bottom: 6 })
+          .backgroundColor('#4D000000')
+          .borderRadius(8)
+          .onClick(() => {
+            this.switchChannel(-1);
+          })
+        Text('下一台 ▶')
+          .fontSize(9)
+          .fontColor('#FFFFFF')
+          .padding({ left: 9, right: 9, top: 6, bottom: 6 })
+          .backgroundColor('#4D000000')
+          .borderRadius(8)
+          .margin({ left: 8 })
+          .onClick(() => {
+            this.switchChannel(1);
+          })
+        Blank()
+        Text('网页代理')
+          .fontSize(9)
+          .fontColor(Theme.ACCENT_2)
+          .padding({ left: 9, right: 9, top: 6, bottom: 6 })
+          .backgroundColor('#1A33D6C4')
+          .borderRadius(8)
           .onClick(() => {
             this.pathStack.pushPath({
               name: 'webplayer',
               param: new PlayerParams(this.channel, this.sourceIndex)
             });
           })
-        Blank()
-        Text(`${this.channel.sources.length} 条线路 · 自动容灾`)
-          .fontSize(9)
-          .fontColor('#99FFFFFF')
       }
       .width('100%')
       .margin({ top: 10 })

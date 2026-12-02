@@ -20,6 +20,7 @@ export struct SettingsPage {
   @State proxyUser: string = '';
   @State proxyPass: string = '';
   @State testing: boolean = false;
+  @State proxyHelpExpanded: boolean = false;
 
   private store: AppStore = AppStore.getInstance();
 
@@ -205,13 +206,43 @@ export struct SettingsPage {
           }
           .width('100%')
 
-          Text('限制：API 12 的 @ohos.net.http HttpProxy 仅支持 host/port/exclusionList，username/' +
-            'password 字段从 API 22 才提供。本工程会尽力附加 Proxy-Authorization 头，HTTPS CONNECT 场景不保证生效。')
+          Text('限制：@ohos.net.http 的 HttpProxy 在 API 20 仍不支持 username/password（API 22 起提供）；' +
+            '网页内核代理认证取决于 ProxyConfig 对 URL 凭据的支持。')
             .fontSize(9)
             .fontColor(Theme.TEXT_DIM)
             .width('100%')
             .margin({ top: 10 })
             .lineHeight(14)
+
+          Row() {
+            Text('代理使用帮助')
+              .fontSize(11)
+              .fontColor(Theme.ACCENT)
+            Blank()
+            Text(this.proxyHelpExpanded ? '收起' : '展开')
+              .fontSize(10)
+              .fontColor(Theme.TEXT_SUB)
+          }
+          .width('100%')
+          .margin({ top: 12 })
+          .onClick(() => {
+            this.proxyHelpExpanded = !this.proxyHelpExpanded;
+          })
+
+          if (this.proxyHelpExpanded) {
+            Text('1. 手机已开启全局 VPN / TUN：所有 App 流量（含播放）自动走 VPN，App 内代理可以关闭，避免双重代理变慢。\n' +
+              '2. 手机只开了系统 HTTP 代理（非全局）：部分 App 不走系统代理，此时需要在 App 内填同一代理的 host/端口。\n' +
+              '3. App 内代理作用范围：订阅刷新 + 网页播放内核；原生播放内核依赖系统 VPN。\n' +
+              '4. raw.githubusercontent.com 在国内可能被墙，填代理后订阅刷新更稳定。\n' +
+              '5. 代理认证支持有限，优先使用免认证代理或全局 VPN。')
+              .fontSize(10)
+              .fontColor(Theme.TEXT_SUB)
+              .lineHeight(17)
+              .width('100%')
+              .margin({ top: 8 })
+              .padding(10)
+              .backgroundColor(Theme.BG_2)
+              .borderRadius(10)
 
           Row({ space: 10 }) {
             Row() {

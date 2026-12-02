@@ -128,6 +128,39 @@ export struct WebPlayerPage {
     this.startPlay();
   }
 
+  private switchChannel(step: number): void {
+    const list: Channel[] = AppStore.getInstance().channels;
+    if (list.length <= 1) {
+      promptAction.showToast({ message: '没有其他频道' });
+      return;
+    }
+    let index: number = -1;
+    for (let i = 0; i < list.length; i++) {
+      if (list[i].id === this.channel.id) {
+        index = i;
+        break;
+      }
+    }
+    if (index < 0) {
+      index = 0;
+    }
+    const nextIndex: number = (index + step + list.length) % list.length;
+    const target: Channel = list[nextIndex];
+    if (target.id === this.channel.id) {
+      return;
+    }
+    this.controller.runJavaScript('window.stopPlay && window.stopPlay()').catch((err: BusinessError) => {
+      console.info('stop web player ignored');
+    });
+    this.channel = target;
+    this.sourceIndex = 0;
+    this.autoFail = 0;
+    this.showSources = false;
+    this.phase = 'loading';
+    this.errorText = '';
+    this.startPlay();
+  }
+
   private switchSource(index: number): void {
     if (index < 0 || index >= this.channel.sources.length) {
       return;
@@ -262,13 +295,32 @@ export struct WebPlayerPage {
       .width('100%')
 
       Row() {
+        Text('◀ 上一台')
+          .fontSize(9)
+          .fontColor('#FFFFFF')
+          .padding({ left: 9, right: 9, top: 6, bottom: 6 })
+          .backgroundColor('#4D000000')
+          .borderRadius(8)
+          .onClick(() => {
+            this.switchChannel(-1);
+          })
+        Text('下一台 ▶')
+          .fontSize(9)
+          .fontColor('#FFFFFF')
+          .padding({ left: 9, right: 9, top: 6, bottom: 6 })
+          .backgroundColor('#4D000000')
+          .borderRadius(8)
+          .margin({ left: 8 })
+          .onClick(() => {
+            this.switchChannel(1);
+          })
         Text(this.proxyLabel())
           .fontSize(9)
           .fontColor(this.store.proxy.enabled ? Theme.ACCENT_2 : Theme.WARN)
-        Blank()
-        Text('hls.js · 自动容灾')
-          .fontSize(9)
-          .fontColor('#99FFFFFF')
+          .layoutWeight(1)
+          .textAlign(TextAlign.End)
+          .maxLines(1)
+          .textOverflow({ overflow: TextOverflow.Ellipsis })
       }
       .width('100%')
       .margin({ top: 10 })
