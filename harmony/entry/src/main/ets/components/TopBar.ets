@@ -66,7 +66,7 @@ export struct TopBar {
                 .height(18)
                 .color(Theme.ACCENT_2)
             } else {
-              AppIcon({ icon: $r('app.media.ic_refresh'), size: 18, color: Theme.TEXT })
+              AppIcon({ icon: $r('app.media.ic_refresh'), iconSize: 18, color: Theme.TEXT })
             }
           }
           .width(38)

@@ -10,7 +10,7 @@ export struct SectionHeader {
   build() {
     Row() {
       Column() {
-        AppIcon({ icon: this.icon, size: 18, color: Theme.ACCENT })
+        AppIcon({ icon: this.icon, iconSize: 18, color: Theme.ACCENT })
       }
       .width(36)
       .height(36)

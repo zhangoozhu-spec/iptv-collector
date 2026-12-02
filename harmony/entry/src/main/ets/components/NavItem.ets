@@ -20,7 +20,7 @@ export struct NavItem {
         }
         AppIcon({
           icon: this.icon,
-          size: 21,
+          iconSize: 21,
           color: this.selected ? Theme.ACCENT : Theme.TEXT_DIM
         })
       }

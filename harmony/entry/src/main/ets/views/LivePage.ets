@@ -196,7 +196,7 @@ export struct LivePage {
     Column() {
       Column() {
         Row() {
-          AppIcon({ icon: $r('app.media.ic_search'), size: 17, color: Theme.TEXT_SUB })
+          AppIcon({ icon: $r('app.media.ic_search'), iconSize: 17, color: Theme.TEXT_SUB })
           TextInput({ placeholder: '搜索频道或分组', text: this.keyword })
             .layoutWeight(1)
             .height(40)
@@ -254,7 +254,7 @@ export struct LivePage {
 
       if (this.lastError.length > 0 && !this.refreshing) {
         Row() {
-          AppIcon({ icon: $r('app.media.ic_warning'), size: 14, color: Theme.WARN })
+          AppIcon({ icon: $r('app.media.ic_warning'), iconSize: 14, color: Theme.WARN })
           Text(this.lastError)
             .fontSize(10)
             .fontColor(Theme.WARN)
@@ -280,7 +280,7 @@ export struct LivePage {
           .margin({ left: 6 })
         Blank()
         Row() {
-          AppIcon({ icon: $r('app.media.ic_refresh'), size: 13, color: Theme.ACCENT })
+          AppIcon({ icon: $r('app.media.ic_refresh'), iconSize: 13, color: Theme.ACCENT })
           Text('刷新')
             .fontSize(11)
             .fontColor(Theme.ACCENT)

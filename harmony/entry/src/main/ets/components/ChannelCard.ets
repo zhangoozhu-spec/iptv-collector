@@ -56,7 +56,7 @@ export struct ChannelCard {
         Row() {
           AppIcon({
             icon: $r('app.media.ic_star'),
-            size: 15,
+            iconSize: 15,
             color: this.channel.isFavorite ? Theme.GOLD : Theme.TEXT_DIM
           })
         }
@@ -84,7 +84,7 @@ export struct ChannelCard {
           .margin({ left: 8 })
         Blank()
         Row() {
-          AppIcon({ icon: $r('app.media.ic_play'), size: 11, color: '#FFFFFF' })
+          AppIcon({ icon: $r('app.media.ic_play'), iconSize: 11, color: '#FFFFFF' })
         }
         .width(24)
         .height(24)

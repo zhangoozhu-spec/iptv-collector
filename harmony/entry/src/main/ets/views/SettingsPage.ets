@@ -112,7 +112,7 @@ export struct SettingsPage {
           .alignItems(HorizontalAlign.Start)
           Blank()
           Row() {
-            AppIcon({ icon: $r('app.media.ic_settings'), size: 16, color: Theme.TEXT_SUB })
+            AppIcon({ icon: $r('app.media.ic_settings'), iconSize: 16, color: Theme.TEXT_SUB })
           }
           .width(36)
           .height(36)
@@ -221,7 +221,7 @@ export struct SettingsPage {
                   .height(14)
                   .color(Theme.ACCENT)
               } else {
-                AppIcon({ icon: $r('app.media.ic_refresh'), size: 13, color: Theme.ACCENT })
+                AppIcon({ icon: $r('app.media.ic_refresh'), iconSize: 13, color: Theme.ACCENT })
               }
               Text(this.testing ? '测试中' : '测试连通')
                 .fontSize(12)

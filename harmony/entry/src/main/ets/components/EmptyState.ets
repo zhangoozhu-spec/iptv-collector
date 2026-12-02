@@ -12,7 +12,7 @@ export struct EmptyState {
   build() {
     Column() {
       Column() {
-        AppIcon({ icon: this.icon, size: 34, color: Theme.TEXT_SUB })
+        AppIcon({ icon: this.icon, iconSize: 34, color: Theme.TEXT_SUB })
       }
       .width(72)
       .height(72)

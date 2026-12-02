@@ -69,7 +69,7 @@ export struct SubscriptionCard {
 
       if (this.sub.errorMessage.length > 0) {
         Row() {
-          AppIcon({ icon: $r('app.media.ic_warning'), size: 13, color: Theme.DANGER })
+          AppIcon({ icon: $r('app.media.ic_warning'), iconSize: 13, color: Theme.DANGER })
           Text(this.sub.errorMessage)
             .fontSize(10)
             .fontColor(Theme.DANGER)
@@ -86,7 +86,7 @@ export struct SubscriptionCard {
 
       Row() {
         Row() {
-          AppIcon({ icon: $r('app.media.ic_refresh'), size: 13, color: Theme.ACCENT })
+          AppIcon({ icon: $r('app.media.ic_refresh'), iconSize: 13, color: Theme.ACCENT })
           Text('刷新')
             .fontSize(11)
             .fontColor(Theme.ACCENT)
@@ -100,7 +100,7 @@ export struct SubscriptionCard {
         })
 
         Row() {
-          AppIcon({ icon: $r('app.media.ic_delete'), size: 13, color: Theme.DANGER })
+          AppIcon({ icon: $r('app.media.ic_delete'), iconSize: 13, color: Theme.DANGER })
           Text('删除')
             .fontSize(11)
             .fontColor(Theme.DANGER)

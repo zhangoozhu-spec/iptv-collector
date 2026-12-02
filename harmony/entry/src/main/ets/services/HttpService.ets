@@ -27,7 +27,7 @@ export class HttpService {
       connectTimeout: timeout,
       readTimeout: timeout,
       maxLimit: 20 * 1024 * 1024,
-      header: this.buildHeaders(proxy)
+      header: HttpService.buildHeaders(proxy)
     };
     if (proxy.enabled) {
       if (proxy.host.length === 0 || proxy.port <= 0) {
@@ -48,7 +48,7 @@ export class HttpService {
   static async fetchText(url: string, proxy: ProxySettings): Promise<string> {
     const request: http.HttpRequest = http.createHttp();
     try {
-      const options: http.HttpRequestOptions = this.buildOptions(proxy, http.RequestMethod.GET, 25000);
+      const options: http.HttpRequestOptions = HttpService.buildOptions(proxy, http.RequestMethod.GET, 25000);
       const response: http.HttpResponse = await request.request(url, options);
       if (response.responseCode < 200 || response.responseCode >= 300) {
         throw new Error(`HTTP ${response.responseCode}`);
@@ -58,7 +58,7 @@ export class HttpService {
       }
       return JSON.stringify(response.result);
     } catch (err) {
-      throw new Error(this.errorText(err as Object));
+      throw new Error(HttpService.errorText(err as Object));
     } finally {
       request.destroy();
     }
@@ -67,11 +67,11 @@ export class HttpService {
   static async probe(url: string, proxy: ProxySettings): Promise<number> {
     const request: http.HttpRequest = http.createHttp();
     try {
-      const options: http.HttpRequestOptions = this.buildOptions(proxy, http.RequestMethod.HEAD, 12000);
+      const options: http.HttpRequestOptions = HttpService.buildOptions(proxy, http.RequestMethod.HEAD, 12000);
       const response: http.HttpResponse = await request.request(url, options);
       return response.responseCode;
     } catch (err) {
-      throw new Error(this.errorText(err as Object));
+      throw new Error(HttpService.errorText(err as Object));
     } finally {
       request.destroy();
     }
@@ -80,7 +80,7 @@ export class HttpService {
   static errorText(err: Object): string {
     const be: BusinessError = err as BusinessError;
     if (typeof be.code === 'number') {
-      return this.describeCode(be.code);
+      return HttpService.describeCode(be.code);
     }
     const error: Error = err as Error;
     if (error.message !== undefined && error.message.length > 0) {

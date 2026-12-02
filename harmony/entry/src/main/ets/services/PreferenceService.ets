@@ -7,17 +7,17 @@ export class PreferenceService {
   private static store: preferences.Preferences | null = null;
 
   static async init(context: common.UIAbilityContext): Promise<void> {
-    if (this.store !== null) {
+    if (PreferenceService.store !== null) {
       return;
     }
-    this.store = await preferences.getPreferences(context, PREFERENCE_NAME);
+    PreferenceService.store = await preferences.getPreferences(context, PREFERENCE_NAME);
   }
 
   static async getString(key: string, defValue: string): Promise<string> {
-    if (this.store === null) {
+    if (PreferenceService.store === null) {
       return defValue;
     }
-    const value: preferences.ValueType = await this.store.get(key, defValue);
+    const value: preferences.ValueType = await PreferenceService.store.get(key, defValue);
     if (typeof value === 'string') {
       return value;
     }
@@ -25,12 +25,12 @@ export class PreferenceService {
   }
 
   static async putString(key: string, value: string): Promise<void> {
-    if (this.store === null) {
+    if (PreferenceService.store === null) {
       return;
     }
     try {
-      await this.store.put(key, value);
-      await this.store.flush();
+      await PreferenceService.store.put(key, value);
+      await PreferenceService.store.flush();
     } catch (err) {
       console.error(`persist preference failed: ${(err as Error).message}`);
     }

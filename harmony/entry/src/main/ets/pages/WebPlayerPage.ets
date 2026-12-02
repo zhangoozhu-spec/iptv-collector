@@ -162,7 +162,7 @@ export struct WebPlayerPage {
   topBar() {
     Row() {
       Row() {
-        AppIcon({ icon: $r('app.media.ic_back'), size: 20, color: '#FFFFFF' })
+        AppIcon({ icon: $r('app.media.ic_back'), iconSize: 20, color: '#FFFFFF' })
       }
       .width(40)
       .height(40)
@@ -231,7 +231,7 @@ export struct WebPlayerPage {
           .layoutWeight(1)
 
         Row() {
-          AppIcon({ icon: $r('app.media.ic_source'), size: 16, color: '#FFFFFF' })
+          AppIcon({ icon: $r('app.media.ic_source'), iconSize: 16, color: '#FFFFFF' })
           Text('换线')
             .fontSize(10)
             .fontColor('#FFFFFF')
@@ -245,7 +245,7 @@ export struct WebPlayerPage {
         })
 
         Row() {
-          AppIcon({ icon: $r('app.media.ic_back'), size: 14, color: '#FFFFFF' })
+          AppIcon({ icon: $r('app.media.ic_back'), iconSize: 14, color: '#FFFFFF' })
           Text('原生')
             .fontSize(10)
             .fontColor('#FFFFFF')
@@ -304,7 +304,7 @@ export struct WebPlayerPage {
   @Builder
   errorOverlay() {
     Column() {
-      AppIcon({ icon: $r('app.media.ic_warning'), size: 30, color: Theme.DANGER })
+      AppIcon({ icon: $r('app.media.ic_warning'), iconSize: 30, color: Theme.DANGER })
       Text('网页播放失败')
         .fontSize(16)
         .fontWeight(FontWeight.Medium)

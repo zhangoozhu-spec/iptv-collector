@@ -217,7 +217,7 @@ export struct SubscriptionsPage {
           .alignItems(HorizontalAlign.Start)
           Blank()
           Row() {
-            AppIcon({ icon: $r('app.media.ic_add'), size: 14, color: '#FFFFFF' })
+            AppIcon({ icon: $r('app.media.ic_add'), iconSize: 14, color: '#FFFFFF' })
             Text('添加')
               .fontSize(12)
               .fontColor('#FFFFFF')
@@ -241,7 +241,7 @@ export struct SubscriptionsPage {
             .textOverflow({ overflow: TextOverflow.Ellipsis })
           Blank()
           Row() {
-            AppIcon({ icon: $r('app.media.ic_refresh'), size: 13, color: Theme.ACCENT })
+            AppIcon({ icon: $r('app.media.ic_refresh'), iconSize: 13, color: Theme.ACCENT })
             Text('全部刷新')
               .fontSize(11)
               .fontColor(Theme.ACCENT)
@@ -294,7 +294,7 @@ export struct SubscriptionsPage {
         }
 
         Row() {
-          AppIcon({ icon: $r('app.media.ic_warning'), size: 13, color: Theme.WARN })
+          AppIcon({ icon: $r('app.media.ic_warning'), iconSize: 13, color: Theme.WARN })
           Text('视频播放不走 App 内代理，详见设置页说明')
             .fontSize(10)
             .fontColor(Theme.TEXT_SUB)

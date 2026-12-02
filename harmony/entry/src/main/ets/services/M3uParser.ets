@@ -22,7 +22,7 @@ export class M3uParser {
         continue;
       }
       if (line.startsWith('#EXTINF')) {
-        info = this.parseExtInf(line);
+        info = M3uParser.parseExtInf(line);
         hasInfo = true;
         continue;
       }
@@ -33,8 +33,8 @@ export class M3uParser {
         continue;
       }
       const rawUrl: string = line.split('|')[0].trim();
-      const url: string = this.resolveUrl(rawUrl, subscription.url);
-      if (!this.isHttpUrl(url)) {
+      const url: string = M3uParser.resolveUrl(rawUrl, subscription.url);
+      if (!M3uParser.isHttpUrl(url)) {
         hasInfo = false;
         continue;
       }

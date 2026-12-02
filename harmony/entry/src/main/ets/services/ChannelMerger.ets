@@ -30,8 +30,8 @@ export class ChannelMerger {
       result.push(channel);
     });
     result.sort((left: Channel, right: Channel) => {
-      const leftOrder: number = this.regionOrder(left.region);
-      const rightOrder: number = this.regionOrder(right.region);
+      const leftOrder: number = ChannelMerger.regionOrder(left.region);
+      const rightOrder: number = ChannelMerger.regionOrder(right.region);
       if (leftOrder !== rightOrder) {
         return leftOrder - rightOrder;
       }

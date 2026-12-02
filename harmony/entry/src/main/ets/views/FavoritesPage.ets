@@ -38,7 +38,7 @@ export struct FavoritesPage {
         .alignItems(HorizontalAlign.Start)
         Blank()
         Row() {
-          AppIcon({ icon: $r('app.media.ic_star'), size: 14, color: Theme.GOLD })
+          AppIcon({ icon: $r('app.media.ic_star'), iconSize: 14, color: Theme.GOLD })
           Text(`${this.favoriteCount}`)
             .fontSize(12)
             .fontColor(Theme.GOLD)
