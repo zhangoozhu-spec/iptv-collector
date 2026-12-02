@@ -105,7 +105,7 @@ export struct SettingsPage {
               .fontSize(18)
               .fontWeight(FontWeight.Bold)
               .fontColor(Theme.TEXT)
-            Text('代理、数据与播放能力说明')
+            Text('数据与播放说明')
               .fontSize(11)
               .fontColor(Theme.TEXT_SUB)
               .margin({ top: 3 })
@@ -123,227 +123,6 @@ export struct SettingsPage {
         }
         .width('100%')
         .padding({ left: 16, right: 16, top: 8, bottom: 10 })
-
-        Column() {
-          Row() {
-            Column() {
-              SectionHeader({
-                icon: $r('app.media.ic_settings'),
-                title: 'HTTP / HTTPS 代理',
-                subtitle: '仅用于订阅拉取，配置持久化在本机'
-              })
-            }
-            .layoutWeight(1)
-
-            Toggle({ type: ToggleType.Switch, isOn: this.proxyEnabled })
-              .selectedColor(Theme.ACCENT)
-              .onChange((isOn: boolean) => {
-                this.proxyEnabled = isOn;
-              })
-          }
-          .width('100%')
-
-          Row() {
-            Text(this.proxyEnabled ? '已开启 · 订阅请求走代理' : '已关闭 · 订阅不走 App 内代理')
-              .fontSize(10)
-              .fontColor(this.proxyEnabled ? Theme.ACCENT_2 : Theme.TEXT_DIM)
-            Blank()
-          }
-          .width('100%')
-          .margin({ top: 8 })
-
-          SettingInput({
-            label: '代理 Host',
-            placeholder: '127.0.0.1',
-            value: this.proxyHost,
-            disabled: !this.proxyEnabled,
-            isPassword: false,
-            onChange: (value: string) => {
-              this.proxyHost = value;
-            }
-          })
-
-          SettingInput({
-            label: '代理端口',
-            placeholder: '7890',
-            value: this.proxyPort,
-            disabled: !this.proxyEnabled,
-            isPassword: false,
-            onChange: (value: string) => {
-              this.proxyPort = value;
-            }
-          })
-
-          Row() {
-            Column() {
-              SettingInput({
-                label: '用户名（可选）',
-                placeholder: '代理认证用户名',
-                value: this.proxyUser,
-                disabled: !this.proxyEnabled,
-                isPassword: false,
-                onChange: (value: string) => {
-                  this.proxyUser = value;
-                }
-              })
-            }
-            .layoutWeight(1)
-
-            Column() {
-              SettingInput({
-                label: '密码（可选）',
-                placeholder: '代理认证密码',
-                value: this.proxyPass,
-                disabled: !this.proxyEnabled,
-                isPassword: true,
-                onChange: (value: string) => {
-                  this.proxyPass = value;
-                }
-              })
-            }
-            .layoutWeight(1)
-            .margin({ left: 10 })
-          }
-          .width('100%')
-
-          Text('限制：@ohos.net.http 的 HttpProxy 在 API 20 仍不支持 username/password（API 22 起提供）；' +
-            '网页内核代理认证取决于 ProxyConfig 对 URL 凭据的支持。')
-            .fontSize(9)
-            .fontColor(Theme.TEXT_DIM)
-            .width('100%')
-            .margin({ top: 10 })
-            .lineHeight(14)
-
-          Row() {
-            Text('代理使用帮助')
-              .fontSize(11)
-              .fontColor(Theme.ACCENT)
-            Blank()
-            Text(this.proxyHelpExpanded ? '收起' : '展开')
-              .fontSize(10)
-              .fontColor(Theme.TEXT_SUB)
-          }
-          .width('100%')
-          .margin({ top: 12 })
-          .onClick(() => {
-            this.proxyHelpExpanded = !this.proxyHelpExpanded;
-          })
-
-          if (this.proxyHelpExpanded) {
-            Text('1. 手机已开启全局 VPN / TUN：所有 App 流量（含播放）自动走 VPN，App 内代理可以关闭，避免双重代理变慢。\n' +
-              '2. 手机只开了系统 HTTP 代理（非全局）：部分 App 不走系统代理，此时需要在 App 内填同一代理的 host/端口。\n' +
-              '3. App 内代理作用范围：订阅刷新 + 网页播放内核；原生播放内核依赖系统 VPN。\n' +
-              '4. raw.githubusercontent.com 在国内可能被墙，填代理后订阅刷新更稳定。\n' +
-              '5. 代理认证支持有限，优先使用免认证代理或全局 VPN。')
-              .fontSize(10)
-              .fontColor(Theme.TEXT_SUB)
-              .lineHeight(17)
-              .width('100%')
-              .margin({ top: 8 })
-              .padding(10)
-              .backgroundColor(Theme.BG_2)
-              .borderRadius(10)
-          }
-
-          Row({ space: 10 }) {
-            Row() {
-              if (this.testing) {
-                LoadingProgress()
-                  .width(14)
-                  .height(14)
-                  .color(Theme.ACCENT)
-              } else {
-                AppIcon({ icon: $r('app.media.ic_refresh'), iconSize: 13, color: Theme.ACCENT })
-              }
-              Text(this.testing ? '测试中' : '测试连通')
-                .fontSize(12)
-                .fontColor(Theme.ACCENT)
-                .margin({ left: 5 })
-            }
-            .layoutWeight(1)
-            .height(40)
-            .justifyContent(FlexAlign.Center)
-            .backgroundColor('#1A5B7CFA')
-            .borderRadius(10)
-            .onClick(() => {
-              this.testProxy();
-            })
-
-            Text('保存代理')
-              .fontSize(12)
-              .fontWeight(FontWeight.Medium)
-              .fontColor('#FFFFFF')
-              .layoutWeight(1)
-              .height(40)
-              .textAlign(TextAlign.Center)
-              .backgroundColor(Theme.ACCENT)
-              .borderRadius(10)
-              .onClick(() => {
-                this.saveProxy();
-              })
-          }
-          .width('100%')
-          .margin({ top: 14 })
-        }
-        .width('100%')
-        .padding(14)
-        .backgroundColor(Theme.SURFACE)
-        .borderRadius(16)
-        .border({ width: 1, color: Theme.BORDER })
-        .margin({ left: 16, right: 16 })
-
-        Column() {
-          SectionHeader({
-            icon: $r('app.media.ic_warning'),
-            title: '播放代理能力边界',
-            subtitle: 'AVPlayer 不走 App 内代理，必须知悉'
-          })
-
-          Row() {
-            Text('订阅拉取')
-              .fontSize(11)
-              .fontColor(Theme.TEXT)
-            Blank()
-            Text('App 内代理已支持')
-              .fontSize(10)
-              .fontColor(Theme.ACCENT_2)
-              .padding({ left: 8, right: 8, top: 3, bottom: 3 })
-              .backgroundColor('#1A33D6C4')
-              .borderRadius(6)
-          }
-          .width('100%')
-          .margin({ top: 12 })
-
-          Row() {
-            Text('视频播放')
-              .fontSize(11)
-              .fontColor(Theme.TEXT)
-            Blank()
-            Text('依赖系统 VPN / 代理')
-              .fontSize(10)
-              .fontColor(Theme.WARN)
-              .padding({ left: 8, right: 8, top: 3, bottom: 3 })
-              .backgroundColor('#18FFB84D')
-              .borderRadius(6)
-          }
-          .width('100%')
-          .margin({ top: 8 })
-
-          Text('AVPlayer（API 12）公开接口只提供 url / fdSrc / MediaSource 请求头 / PlaybackStrategy，未提供代理配置。' +
-            '因此视频播放无法使用本 App 的代理配置，需要系统级 VPN/代理。' +
-            '本工程未实现本地 TCP 转发，理由与风险见 README。')
-            .fontSize(10)
-            .fontColor(Theme.TEXT_SUB)
-            .width('100%')
-            .margin({ top: 12 })
-            .lineHeight(16)
-        }
-        .width('100%')
-        .padding(14)
-        .backgroundColor(Theme.SURFACE)
-        .borderRadius(16)
-        .border({ width: 1, color: '#33FFB84D' })
-        .margin({ left: 16, right: 16, top: 12 })
 
         Column() {
           SectionHeader({
@@ -420,7 +199,7 @@ export struct SettingsPage {
           Text('云栖直播 · HarmonyOS NEXT')
             .fontSize(11)
             .fontColor(Theme.TEXT_SUB)
-          Text('Stage 模型 · ArkTS · API 12 · 纯原生无三方依赖')
+          Text('Stage 模型 · ArkTS · API 20 · 纯原生无三方依赖')
             .fontSize(10)
             .fontColor(Theme.TEXT_DIM)
             .margin({ top: 4 })
@@ -428,7 +207,7 @@ export struct SettingsPage {
             .fontSize(10)
             .fontColor(Theme.TEXT_DIM)
             .margin({ top: 4 })
-          Text('默认订阅：国内 / 港澳台 / 国外三个 GitHub 源')
+          Text('首次启动无内置订阅，请在订阅页手动添加合法 m3u 地址')
             .fontSize(9)
             .fontColor(Theme.TEXT_DIM)
             .margin({ top: 4 })

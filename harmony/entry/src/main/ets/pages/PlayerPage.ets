@@ -587,7 +587,7 @@ export struct PlayerPage {
             this.switchChannel(1);
           })
         Blank()
-        Text('网页代理')
+        Text('网页播放')
           .fontSize(9)
           .fontColor(Theme.ACCENT_2)
           .padding({ left: 9, right: 9, top: 6, bottom: 6 })

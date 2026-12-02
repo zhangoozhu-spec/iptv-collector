@@ -253,21 +253,5 @@ export class FormatUtil {
 }
 
 export function createDefaultSubscriptions(): Subscription[] {
-  const domestic: Subscription = new Subscription(
-    'sub-domestic', '国内高清源',
-    'https://raw.githubusercontent.com/zhangoozhu-spec/iptv-collector/main/data/full/domestic.m3u',
-    Region.DOMESTIC, true);
-  const overseas: Subscription = new Subscription(
-    'sub-overseas', '国外频道源',
-    'https://raw.githubusercontent.com/zhangoozhu-spec/iptv-collector/main/data/full/overseas.m3u',
-    Region.OVERSEAS, true);
-  const hkmo: Subscription = new Subscription(
-    'sub-hkmo', '港澳台精选',
-    'https://raw.githubusercontent.com/zhangoozhu-spec/iptv-collector/main/data/hkmo.m3u',
-    Region.HKMO, true);
-  const list: Subscription[] = [];
-  list.push(domestic);
-  list.push(overseas);
-  list.push(hkmo);
-  return list;
+  return [];
 }

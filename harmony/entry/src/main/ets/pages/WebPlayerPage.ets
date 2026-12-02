@@ -247,13 +247,7 @@ export struct WebPlayerPage {
   }
 
   private proxyLabel(): string {
-    if (!this.store.proxy.enabled) {
-      return '网页内核 · 未启用代理';
-    }
-    if (this.store.proxy.host.length === 0 || this.store.proxy.port <= 0) {
-      return '网页内核 · 代理配置不完整';
-    }
-    return `网页内核 · 代理 ${this.store.proxy.host}:${this.store.proxy.port}`;
+    return '网页内核 · 直连';
   }
 
   @Builder
@@ -298,7 +292,7 @@ export struct WebPlayerPage {
           .height(6)
           .borderRadius(3)
           .backgroundColor('#33D6C4')
-        Text('PROXY')
+        Text('WEB')
           .fontSize(10)
           .fontWeight(FontWeight.Bold)
           .fontColor('#FFFFFF')
