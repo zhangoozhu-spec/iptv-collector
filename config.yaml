@@ -1,0 +1,111 @@
+proxy: ""
+
+subscriptions:
+  - name: best-fan-cn-cctv
+    url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8
+    region: domestic
+    enabled: true
+  - name: best-fan-cn-province
+    url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8
+    region: domestic
+    enabled: true
+  - name: iptv-org-cn
+    url: https://iptv-org.github.io/iptv/countries/cn.m3u
+    region: domestic
+    enabled: true
+  - name: imdazui-cn
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内电视台202509.m3u
+    region: domestic
+    enabled: true
+  - name: imdazui-gangtai
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/台湾香港澳门202506.m3u
+    region: hkmo
+    enabled: true
+  - name: imdazui-overseas
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国外电视台202409.m3u
+    region: overseas
+    enabled: true
+  - name: best-fan-cn-all
+    url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8
+    region: domestic
+    enabled: false
+  - name: imdazui-radio
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/广播电台202506.m3u
+    region: domestic
+    enabled: false
+  - name: imdazui-scenic
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/全国景区源2025.m3u
+    region: domestic
+    enabled: false
+  - name: imdazui-mobile-ipv6
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/移动IPV6IPTV直播源.m3u
+    region: domestic
+    enabled: false
+  - name: chinaiptv-global
+    url: https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/Global.m3u8
+    region: overseas
+    enabled: false
+  - name: chinaiptv-hongkong
+    url: https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/HongKong.m3u8
+    region: hkmo
+    enabled: false
+  - name: free-tv-playlist
+    url: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+    region: overseas
+    enabled: false
+  - name: 本地示例
+    url: examples/sample.m3u
+    region: domestic
+    enabled: false
+
+fetch:
+  timeout: 15
+  retries: 1
+  workers: 1
+
+probe:
+  enabled: true
+  mode: http
+  timeout: 6
+  workers: 80
+  retries: 0
+  ffprobe_path: ffprobe
+  require_video: false
+
+health:
+  path: data/health.json
+  max_fail: 3
+
+output:
+  dir: output
+  formats: [m3u, txt, json]
+  max_sources_per_channel: 3
+  include_all: false
+
+filters:
+  block_keywords: []
+  keep_categories: []
+
+category_order:
+  - 央视频道
+  - 卫视频道
+  - 地方频道
+  - 港澳台
+  - 国际频道
+  - 广播电台
+  - 其他
+  - 未分类
+
+classify_rules:
+  - category: 央视频道
+    keywords: [CCTV, 央视, 中央, CETV, 中国教育]
+  - category: 卫视频道
+    keywords: [卫视]
+  - category: 港澳台
+    keywords: [凤凰, TVB, 翡翠, 明珠, 澳亚, 香港, 澳门, 台湾, 中天, 东森, 三立, 民视, 台视, 华视, 中视]
+  - category: 地方频道
+    keywords: [北京, 上海, 天津, 重庆, 河北, 山西, 辽宁, 吉林, 黑龙江, 江苏, 浙江, 安徽, 福建, 江西, 山东, 河南, 湖北, 湖南, 广东, 广西, 海南, 四川, 贵州, 云南, 陕西, 甘肃, 青海, 内蒙古, 宁夏, 新疆, 西藏, 深圳, 杭州, 广州, 南京, 武汉, 成都]
+  - category: 广播电台
+    keywords: [广播, 电台, FM, 之声]
+  - category: 国际频道
+    keywords: [International, News, World, CNN, BBC, NHK, KBS, ARIRANG, DW, France, Al Jazeera]

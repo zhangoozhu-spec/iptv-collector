@@ -1,0 +1,111 @@
+proxy: ""
+
+sources:
+  - id: hk
+    name: 香港（iptv-org）
+    url: https://iptv-org.github.io/iptv/countries/hk.m3u
+    enabled: true
+  - id: tw
+    name: 台湾（iptv-org）
+    url: https://iptv-org.github.io/iptv/countries/tw.m3u
+    enabled: true
+  - id: mo
+    name: 澳门（iptv-org）
+    url: https://iptv-org.github.io/iptv/countries/mo.m3u
+    enabled: true
+  - id: zho
+    name: 华语频道（iptv-org）
+    url: https://iptv-org.github.io/iptv/languages/zho.m3u
+    enabled: true
+  - id: dazui-hk
+    name: 港澳台合集（Dazui）
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/台湾香港澳门202506.m3u
+    enabled: true
+  - id: dazui-cn
+    name: 国内台合集（Dazui）
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内电视台202509.m3u
+    enabled: true
+  - id: cn-ipv4
+    name: 中文 IPv4 源（BurningC4）
+    url: https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+    enabled: true
+  - id: guovin
+    name: Guovin 自动优选源（gd）
+    url: https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+    enabled: true
+  - id: fm
+    name: 中文增强源（fanmingming，IPv6）
+    url: https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
+    enabled: false
+  - id: cn
+    name: 中国大陆（iptv-org）
+    url: https://iptv-org.github.io/iptv/countries/cn.m3u
+    enabled: false
+  - id: dazui-intl
+    name: 国外电视台（Dazui）
+    url: https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国外电视台202409.m3u
+    enabled: false
+  - id: news
+    name: 全球新闻（iptv-org）
+    url: https://iptv-org.github.io/iptv/categories/news.m3u
+    enabled: false
+  - id: all
+    name: 全球全量（iptv-org）
+    url: https://iptv-org.github.io/iptv/index.m3u
+    enabled: false
+
+fetch:
+  timeout: 20
+  retries: 1
+  workers: 6
+
+filters:
+  group_re: '港澳台|港[·・.\s]*澳|港台|香港|台湾|澳门|hong\s*kong|taiwan|macau'
+  name_re: '翡翠|明珠|tvb|凤凰|无线|viutv|hoy|澳视|莲花|中天|东森|三立|民视|台视|华视|中视|tvbs|非凡|年代|八大|纬来|龙华|靖天|寰宇|香港|澳门|台湾|rthk|港台'
+
+probe:
+  timeout: 7
+  workers: 40
+  referer: true
+  range_bytes: 8192
+  shared_threshold: 4
+
+speed:
+  workers: 12
+  cap_ms: 3000
+  cap_bytes: 409600
+  min_bytes: 8192
+  retry_below_kbps: 60
+  min_kbps: 40
+
+merge:
+  max_lines: 3
+
+safety:
+  min_channels: 3
+  floor_ratio: 0.5
+
+health:
+  max_fail: 3
+
+output:
+  dir: data
+  m3u: hkmo.m3u
+  health: hkmo-health.json
+
+official_live:
+  enabled: false
+  timeout: 30
+  channels:
+    - name: 公视主频
+      url: https://www.youtube.com/@PTS_Taiwan/live
+      region: hkmo
+      enabled: false
+    - name: 公视新闻
+      url: https://www.youtube.com/@PTSNews/live
+      region: hkmo
+      enabled: false
+    - name: 香港电台
+      url: https://www.youtube.com/@RTHK_HK/live
+      region: hkmo
+      enabled: false
