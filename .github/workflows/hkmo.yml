@@ -34,6 +34,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scan_hkmo.py --config config.hkmo.yaml
 
+      - name: Merge playlists
+        run: python tools/merge_m3u.py
+
       - name: Commit results
         run: |
           git config user.name "hkmo-bot"
