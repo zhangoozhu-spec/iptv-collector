@@ -88,6 +88,24 @@ safety:
 health:
   max_fail: 3
 
+discovery:
+  iptv_org: true
+  timeout: 30
+  github:
+    enabled: false
+    per_query: 5
+    max_repos: 8
+    queries:
+      - 港澳台 直播源
+      - hong kong iptv m3u
+      - taiwan iptv m3u
+
+library:
+  path: data/hkmo-library.json
+  max_fail: 3
+  ttl_hours: 24
+  retire_days: 7
+
 output:
   dir: data
   m3u: hkmo.m3u

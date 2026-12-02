@@ -40,6 +40,27 @@ python scan_hkmo.py --proxy http://127.0.0.1:7890       # 走 VPN / 代理
 
 实测（2026-12-02，本地出口）：8 源采集 3233 条 → 港澳台候选 161 条 → 可用 10 条 → 8 个台 / 10 条线路，约 51 秒。可用率受出口线路影响明显，GitHub Actions 的海外出口结果会不同。
 
+## 全网发现与保活库
+
+### 全网发现
+
+每轮巡检除了固定源池，还会主动发现新源：
+
+- `discovery.iptv_org`（默认开启）：读取 iptv-org 官方 `channels.json` + `streams.json`，汇总香港 / 台湾 / 澳门全部公开流。
+- `discovery.github.enabled`（默认关闭）：用 GitHub 搜索关键词，抓取候选仓库里的 m3u / txt，再筛选港澳台。启用时建议提供 `GITHUB_TOKEN` 提高限额。
+
+### 保活库
+
+`data/hkmo-library.json` 是持久维护库，跨轮保存每条线路：
+
+- `first_seen` / `last_seen` / `last_ok`：发现与可用时间。
+- `ok_streak` / `fail_streak` / `retired`：连续成功/失败与退役状态。
+- `ttl_hours`（默认 24）：最近成功的线路在有效期内即使本轮未采到，也继续保留。
+- `max_fail`（默认 3）：连续失败达到阈值才退役；未达阈值仍保留作备用，避免临时抖动误删。
+- `retire_days`（默认 7）：退役记录保留天数，之后物理清理。
+
+成品列表 = 本轮实测可用 + 库中仍在有效期内的可用线路，自动去重。新发现的源通过探活后自动入库，死链自动退出输出。
+
 ## 健康跟踪
 
 `data/hkmo-health.json` 记录每条候选线路的 `status`、延迟、速率、死因，以及 `failStreak`（连续失败次数）和 `retired`（是否达到退役阈值）。成品列表只包含本轮实测可用的线路，新通过的线路自动进入，死链自动剔除。
@@ -113,6 +134,9 @@ https://raw.githubusercontent.com/<你的用户名>/<仓库名>/<分支>/data/hk
 | `proxy` | HTTP/SOCKS 代理，留空则用系统 VPN 或 `IPTV_PROXY` |
 | `official_live` | 官方 YouTube 直播动态解析（见上文） |
 | `health.max_fail` | 连续失败退役阈值（默认 3） |
+| `discovery.iptv_org` | 是否用 iptv-org 全量 API 发现港澳台新源 |
+| `discovery.github` | GitHub 搜索发现（默认关闭，可配 queries） |
+| `library.*` | 保活库路径、TTL、退役阈值 |
 | `output.dir` | 产物目录（默认 `data`） |
 
 ## 说明

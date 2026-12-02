@@ -31,6 +31,7 @@ jobs:
       - name: Run HKMO scan
         env:
           IPTV_PROXY: ${{ secrets.IPTV_PROXY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scan_hkmo.py --config config.hkmo.yaml
 
       - name: Commit results

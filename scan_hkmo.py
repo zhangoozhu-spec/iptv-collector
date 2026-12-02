@@ -1,11 +1,12 @@
 import argparse
+import os
 import sys
 import time
 from pathlib import Path
 
 import yaml
 
-from hkmo import pipeline
+from hkmo import discover, library, pipeline
 from iptv import fetcher, parser
 from iptv.models import Stream
 
@@ -93,6 +94,40 @@ def main(argv=None) -> int:
         filters.get("name_re", ""),
     )
     selected = pipeline.dedupe(selected)
+
+    discovery_cfg = config.get("discovery") or {}
+    discovered = 0
+    if discovery_cfg.get("iptv_org", False):
+        try:
+            extra = discover.discover_iptv_org(
+                timeout=int(discovery_cfg.get("timeout", 30))
+            )
+            discovered += len(extra)
+            print(f"[发现] iptv-org API: {len(extra)} 条")
+            selected.extend(extra)
+        except Exception as exc:
+            print(f"[发现] iptv-org API 失败: {exc}", file=sys.stderr)
+
+    github_cfg = discovery_cfg.get("github") or {}
+    if github_cfg.get("enabled", False):
+        try:
+            extra = discover.discover_github(
+                github_cfg.get("queries") or [],
+                token=os.environ.get("GITHUB_TOKEN"),
+                per_query=int(github_cfg.get("per_query", 5)),
+                max_repos=int(github_cfg.get("max_repos", 8)),
+                timeout=int(discovery_cfg.get("timeout", 30)),
+            )
+            extra = pipeline.select_hkmo(
+                extra, filters.get("group_re", ""), filters.get("name_re", "")
+            )
+            discovered += len(extra)
+            print(f"[发现] GitHub 搜索: {len(extra)} 条")
+            selected.extend(extra)
+        except Exception as exc:
+            print(f"[发现] GitHub 搜索失败: {exc}", file=sys.stderr)
+
+    selected = pipeline.dedupe(selected)
     if args.limit > 0:
         selected = selected[: args.limit]
 
@@ -101,7 +136,9 @@ def main(argv=None) -> int:
         selected.extend(_collect_official_live(official))
         selected = pipeline.dedupe(selected)
 
-    print(f"[筛选] 候选 {len(selected)} 条（抓取 {len(streams)} 条）")
+    print(
+        f"[筛选] 候选 {len(selected)} 条（抓取 {len(streams)} 条，发现 {discovered} 条）"
+    )
 
     if args.no_probe:
         print(f"[完成] 仅采集筛选，耗时 {time.time() - started:.1f}s")
@@ -145,13 +182,30 @@ def main(argv=None) -> int:
         )
         print(f"[判死L3] 带宽不足 {speed_hit} 条")
 
-    merge_cfg = config.get("merge") or {}
-    channels = pipeline.build_channels(
-        selected, max_lines=int(merge_cfg.get("max_lines", 3))
-    )
-
+    library_cfg = config.get("library") or {}
     output_cfg = config.get("output") or {}
     output_dir = Path(args.output_dir or output_cfg.get("dir", "data"))
+    library_path = Path(library_cfg.get("path") or (output_dir / "hkmo-library.json"))
+    lib_max_fail = int(library_cfg.get("max_fail", 3))
+    lib_ttl = float(library_cfg.get("ttl_hours", 24))
+    lib = library.load(library_path)
+    for stream in selected:
+        library.observe(lib, stream, lib_max_fail)
+    pruned = library.prune(lib, float(library_cfg.get("retire_days", 7)))
+    cached = library.rebuild_streams(lib, lib_ttl, lib_max_fail)
+    library.save(lib, library_path, lib_max_fail, lib_ttl)
+    lib_summary = lib.get("summary") or {}
+    print(
+        f"[维护库] 总 {lib_summary.get('total', 0)}，健康 {lib_summary.get('healthy', 0)}，"
+        f"退役 {lib_summary.get('retired', 0)}，清理 {pruned}，缓存可用 {len(cached)}"
+    )
+
+    merge_cfg = config.get("merge") or {}
+    merged = pipeline.dedupe([s for s in selected if s.status == "ok"] + cached)
+    channels = pipeline.build_channels(
+        merged, max_lines=int(merge_cfg.get("max_lines", 3))
+    )
+
     m3u_path = output_dir / output_cfg.get("m3u", "hkmo.m3u")
     health_path = output_dir / output_cfg.get("health", "hkmo-health.json")
 
@@ -181,6 +235,9 @@ def main(argv=None) -> int:
         "speedHit": speed_hit,
         "explained": explained,
         "elapsedMs": int((time.time() - started) * 1000),
+        "discoveredCount": discovered,
+        "cachedCount": len(cached),
+        "library": lib_summary,
         "sources": [s.get("id") or s.get("name") for s in sources],
     }
 
