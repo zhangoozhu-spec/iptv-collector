@@ -4,7 +4,7 @@ import { media } from '@kit.MediaKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { Theme } from '../common/Theme';
 import { AppStore } from '../model/AppStore';
-import { Channel, ChannelSource, RegionUtil } from '../model/Models';
+import { Channel, ChannelSource, PlayerParams, RegionUtil } from '../model/Models';
 import { AppIcon } from '../components/AppIcon';
 
 
@@ -488,6 +488,12 @@ export struct PlayerPage {
         Text('播放代理：未走 App 内代理')
           .fontSize(9)
           .fontColor(Theme.WARN)
+          .onClick(() => {
+            this.pathStack.pushPath({
+              name: 'webplayer',
+              param: new PlayerParams(this.channel, this.sourceIndex)
+            });
+          })
         Blank()
         Text(`${this.channel.sources.length} 条线路 · 自动容灾`)
           .fontSize(9)

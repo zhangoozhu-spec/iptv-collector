@@ -9,6 +9,7 @@ import { LivePage } from '../views/LivePage';
 import { SettingsPage } from '../views/SettingsPage';
 import { SubscriptionsPage } from '../views/SubscriptionsPage';
 import { PlayerPage } from './PlayerPage';
+import { WebPlayerPage } from './WebPlayerPage';
 
 @Entry
 @Component
@@ -89,6 +90,12 @@ struct Index {
   pageMap(name: string, param: Object) {
     if (name === 'player' && param !== undefined) {
       PlayerPage({
+        channel: (param as PlayerParams).channel,
+        initialSourceIndex: (param as PlayerParams).sourceIndex
+      })
+    }
+    if (name === 'webplayer' && param !== undefined) {
+      WebPlayerPage({
         channel: (param as PlayerParams).channel,
         initialSourceIndex: (param as PlayerParams).sourceIndex
       })

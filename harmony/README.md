@@ -1,6 +1,6 @@
 # 云栖直播 · HarmonyOS IPTV 播放器
 
-一个纯原生 HarmonyOS NEXT IPTV 直播播放器示例工程，面向手机 / 平板，使用 ArkTS + ArkUI、Stage 模型、entry 模块。支持多 m3u/m3u8 订阅、地区标签、聚合源、频道搜索、收藏、最近播放、AVPlayer + XComponent 播放、多线路手动切换与主线路失败自动容灾，以及订阅拉取专用 HTTP/HTTPS 代理。
+一个 HarmonyOS NEXT IPTV 直播播放器工程，面向手机 / 平板，使用 ArkTS + ArkUI、Stage 模型、entry 模块。支持多 m3u/m3u8 订阅、地区标签、聚合源、频道搜索、收藏、最近播放、AVPlayer + XComponent 原生播放、网页代理播放内核（ArkWeb + hls.js）、多线路手动切换与主线路失败自动容灾，以及订阅拉取 HTTP/HTTPS 代理。
 
 > 目标 SDK：API 12（DevEco Studio 5.0，HarmonyOS NEXT）。
 > 工程根目录：`/workspace/harmony`，不修改 `/workspace` 下现有 Python 项目。
@@ -11,8 +11,8 @@
 
 | 项目 | 版本 / 说明 |
 | --- | --- |
-| DevEco Studio | 5.0.0 Release 或 5.0.x（支持 HarmonyOS NEXT / API 12） |
-| HarmonyOS SDK | 5.0.0(12)，compileSdkVersion / compatibleSdkVersion / targetSdkVersion 均为 5.0.0(12) |
+| DevEco Studio | 6.1.1（HarmonyOS 6.0） |
+| HarmonyOS SDK | compileSdkVersion 6.1.1(24)，compatible / target 6.0.0(20) |
 | 开发语言 | ArkTS / ArkUI 声明式 UI |
 | 模型 | Stage 模型 |
 | 模块 | entry（HAP） |
@@ -77,47 +77,39 @@
   - 本工程会持久化用户名/密码，并在请求头中尽力附加 `Proxy-Authorization: Basic ...`。这只对部分 HTTP 代理有效；HTTPS 的 CONNECT 隧道认证不保证成功。README 与设置页均已明示。
 - 代理连通性测试：向默认国内订阅地址发 `HEAD` 请求，返回 2xx / 3xx 时提示 HTTP 状态码；失败时展示可读错误码（2300005 / 2300006 / 2300007 / 2300028 等）。
 
-### 3.3 视频播放代理：为何退化
+### 3.3 视频播放：双内核设计
 
-AVPlayer（API 12）公开接口核对结果：
+工程提供两种播放内核：
 
-- 可用：`url`、`fdSrc`、`dataSrc`、`surfaceId`、`videoScaleType`、`loop`、`PlaybackStrategy`、`media.createMediaSourceWithUrl(url, headers)` 等；
-- **没有** `proxy` / `setProxy` / `httpProxy` 一类属性或方法；
-- `MediaSource` 仅支持自定义 HTTP 请求头，不能指定代理服务器。
+| 内核 | 实现 | 播放是否走 App 内代理 |
+| --- | --- | --- |
+| 网页内核 | ArkWeb + 本地 hls.js + `webview.ProxyController` | **是**（API 15+） |
+| 原生内核 | AVPlayer + XComponent | 否，依赖系统 VPN/全局代理 |
 
-因此“给 AVPlayer 直接配置代理”不可行。
+播放页底部点击「播放代理：未走 App 内代理」即可打开网页代理内核。
 
-本地 HTTP 转发代理方案（应用内 `TCPSocketServer` 监听 `127.0.0.1`，再用上游 HTTP 代理拉流并重写 m3u8）本次**未实现**，原因：
+### 3.4 网页内核实现
 
-1. 需要实现完整的 HTTP/1.1 代理，而非简单 GET 转发；
-2. HLS 需要处理 master playlist → media playlist 两级重写，还要重写 `EXT-X-KEY`、`EXT-X-MAP`、相对/绝对 URL；
-3. 需要正确处理 TS/fMP4 二进制分片、Range、chunked、keep-alive、重定向和代理认证；
-4. 当前环境没有 HarmonyOS SDK / 真机，无法对 `TCPSocketServer` + AVPlayer 做端到端验证，交付“看起来支持、实际不可用”的代理比明确退化风险更大。
+- `entry/src/main/resources/rawfile/player.html`：本地播放页，引用同目录 `hls.min.js`（v1.5.20，已内置，不走 CDN）。
+- `entry/src/main/ets/pages/WebPlayerPage.ets`：ArkWeb 组件加载本地播放页，`javaScriptProxy` 接收 ready/playing/error，`runJavaScript` 下发播放 URL。
+- `entry/src/main/ets/services/ProxyManager.ets`：调用 `webview.ProxyController.applyProxyOverride`，把 App 内 HTTP/HTTPS 代理应用到所有 Web 组件请求，因此 m3u8 与分片都会走代理；退出时 `removeProxyOverride`。
+- 多线路：hls.js error 回调经桥接通知 ArkTS，自动切下一条线路。
 
-最终按需求允许的退化方案交付：
+依据：ArkWeb `ProxyController` 首批接口 API 15，作用于应用中所有 Web 组件网络请求。
 
-- 订阅刷新走 App 内代理；
-- 视频播放由 AVPlayer 原生直连，需要系统级 VPN / 全局 HTTP 代理才能让播放流量走代理（系统级 HTTP 代理是否被 AVPlayer 使用取决于设备网络栈，最稳妥是 VPN）；
-- 播放页底部固定显示「播放代理：未走 App 内代理」；
-- 设置页「播放代理能力边界」卡片明确说明；
-- README 本节与「已知未验证项」同步说明。
+### 3.5 原生内核与限制
 
-### 3.4 为什么不用 ArkWeb
+- AVPlayer 没有公开代理接口，原生内核只能依赖系统 VPN/全局代理。
+- 网页内核使用 `<video>` + hls.js，不支持 DRM，部分站点防盗链/Referer 限制仍可能失败。
+- API 12 的 `HttpProxy` 不支持 username/password（API 22 才有），订阅代理认证可能受限；网页内核的 `ProxyConfig` 是否支持认证字段需以当前 SDK 为准。
 
-需求要求 AVPlayer + XComponent（Surface）播放 HLS。核对 ArkWeb 官方接口后：
-
-- ArkWeb 的代理能力由 `webview.ProxyController.applyProxyOverride` 提供，**首批接口从 API 15 开始支持**，不满足本工程 API 12 的目标；
-- 即使升级到 API 15+，`ProxyController` 也只作用于应用中的 Web 组件请求，不能作用于 AVPlayer/XComponent 的原生播放链路；
-- 引入 ArkWeb 会改变播放架构（Web 播放 HLS 与 AVPlayer 的能力/兼容性不同），不符合需求指定的 AVPlayer + Surface 路线。
-
-因此未采用 ArkWeb，播放代理按 3.3 退化处理。
-
-### 3.5 官方文档依据
+### 3.6 官方文档依据
 
 - AVPlayer 接口：<https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer>
 - 使用 AVPlayer 设置播放 URL：<https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/playback-url-setting-method>
 - @ohos.net.http（usingProxy / HttpProxy）：<https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http>
 - ArkWeb ProxyController（API 15+，仅 Web 组件）：<https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-proxycontroller>
+- hls.js：<https://github.com/video-dev/hls.js>
 
 ---
 
@@ -280,10 +272,10 @@ harmony/
 
 ## 8. 已知未验证项与风险
 
-1. **本仓库所在环境没有 HarmonyOS SDK / hvigor / DevEco Studio，未执行真实编译和真机运行。** 所有代码按 API 12 官方接口书写，但仍需首次导入后在 DevEco Studio 中执行 Build 验证；若出现 API 小版本差异，以 IDE 编译错误为准修正。
-2. **代理认证**：API 12 的 `http.HttpProxy` 不支持 username/password；`Proxy-Authorization` 头对 HTTP 代理可能有效，对 HTTPS CONNECT 隧道不保证。推荐使用免认证代理或系统级 VPN。
-3. **播放代理**：AVPlayer 无 App 内代理接口，视频播放依赖系统级 VPN/代理。UI 与 README 已明确提示，不假装支持。
-4. **本地转发代理未实现**：HLS 代理重写涉及 master/media playlist、key、fMP4 init、二进制分片、Range、chunked 等，风险高，当前版本不包含。
+1. **本环境没有 HarmonyOS SDK / hvigor，未执行真实编译和真机运行。** 工程按 DevEco 6.1.1 / API 20 编写，需首次 Build 验证；若出现 API 差异，以 IDE 编译错误为准修正，**优先检查 `webview.ProxyConfig` 的构造方式与 `insertProxyRule/insertBypassRule` 的参数顺序**。
+2. **代理认证**：API 12/20 的 `http.HttpProxy` 不支持 username/password（API 22 起才支持）；`Proxy-Authorization` 头对 HTTP 代理可能有效，对 HTTPS CONNECT 隧道不保证。网页内核 `ProxyConfig` 是否支持认证字段需以当前 SDK 为准。
+3. **播放代理**：网页内核通过 `ProxyController` 让 m3u8/分片走 App 内代理（API 15+）；原生 AVPlayer 内核仍依赖系统 VPN/代理。
+4. **本地转发代理未实现**：当前用 ArkWeb 网页内核实现代理播放，未实现 `TCPSocketServer` 本地转发；HLS key/fMP4 等特殊流的兼容性有限。
 5. **明文 HTTP**：部分频道为 `http://`，API 12 默认通常允许，但不同设备/版本可能限制明文流量；错误码 5411012 / 2300997 已在 UI 中给出可读提示。
 6. **防盗链 / Referer / User-Agent / DRM**：部分源需要额外请求头、Cookie、Referer 或 DRM，本工程未做逐源适配；这类频道会播放失败并显示错误。
 7. **频道合并策略**：按“地区 + 标准化名称”合并，同名不同源可能被识别为同一频道的不同线路；如需严格按 `tvg-id`，可调整 `M3uParser`。
@@ -302,7 +294,7 @@ harmony/
 4. 点击频道 → 确认 XComponent 出现画面/声音 → 暂停/播放 → 切换线路 → 横屏 → 返回。
 5. 收藏频道 → 收藏页确认 → 重启 App 确认收藏仍在。
 6. 订阅页添加一个聚合 m3u，确认地区标签与频道数、刷新时间更新。
-7. 播放页底部应始终显示「播放代理：未走 App 内代理」。
+7. 播放页底部显示「播放代理：未走 App 内代理」，点击它进入网页代理内核；确认 Web 画面出现、hls.js 正常加载，并验证 m3u8/分片确实经由所配代理。
 
 ---
 

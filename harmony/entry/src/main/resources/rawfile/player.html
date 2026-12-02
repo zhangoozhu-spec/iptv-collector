@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+    #video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+    #tip { position: absolute; left: 0; right: 0; top: 45%; text-align: center;
+      color: rgba(255,255,255,0.7); font: 13px sans-serif; display: none; }
+  </style>
+</head>
+<body>
+  <video id="video" playsinline autoplay controls></video>
+  <div id="tip">正在连接线路…</div>
+  <script src="./hls.min.js"></script>
+  <script>
+    (function () {
+      var video = document.getElementById('video');
+      var tip = document.getElementById('tip');
+      var hls = null;
+
+      function post(state) {
+        try {
+          if (window.arkBridge && typeof window.arkBridge.postState === 'function') {
+            window.arkBridge.postState(String(state));
+          }
+        } catch (e) {}
+      }
+
+      function showTip(text) {
+        tip.innerText = text;
+        tip.style.display = 'block';
+      }
+
+      function hideTip() {
+        tip.style.display = 'none';
+      }
+
+      window.startPlay = function (url) {
+        try {
+          if (hls) { hls.destroy(); hls = null; }
+          video.removeAttribute('src');
+          video.load();
+          showTip('正在连接线路…');
+          if (window.Hls && window.Hls.isSupported()) {
+            hls = new window.Hls({ lowLatencyMode: true, enableWorker: true });
+            hls.on(window.Hls.Events.ERROR, function (event, data) {
+              if (data && data.fatal) {
+                post('error:' + (data.details || data.type || 'fatal'));
+              }
+            });
+            hls.on(window.Hls.Events.MANIFEST_PARSED, function () {
+              hideTip();
+              video.play().catch(function () {});
+              post('playing');
+            });
+            hls.loadSource(url);
+            hls.attachMedia(video);
+          } else {
+            video.src = url;
+            video.addEventListener('loadeddata', function () {
+              hideTip();
+              video.play().catch(function () {});
+              post('playing');
+            }, { once: true });
+            video.load();
+          }
+        } catch (err) {
+          post('error:' + (err && err.message ? err.message : 'web-error'));
+        }
+      };
+
+      window.stopPlay = function () {
+        try {
+          if (hls) { hls.destroy(); hls = null; }
+          video.pause();
+          video.removeAttribute('src');
+        } catch (e) {}
+      };
+
+      video.addEventListener('error', function () {
+        post('error:video');
+      });
+
+      post('ready');
+    })();
+  </script>
+</body>
+</html>

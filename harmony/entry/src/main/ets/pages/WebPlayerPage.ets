@@ -1,0 +1,498 @@
+import { webview } from '@kit.ArkWeb';
+import { promptAction } from '@kit.ArkUI';
+import { BusinessError } from '@kit.BasicServicesKit';
+import { Theme } from '../common/Theme';
+import { AppStore } from '../model/AppStore';
+import { Channel, ChannelSource, RegionUtil } from '../model/Models';
+import { AppIcon } from '../components/AppIcon';
+import { ProxyManager } from '../services/ProxyManager';
+
+class WebBridge {
+  onState: (state: string) => void = (state: string): void => {};
+
+  postState(state: string): void {
+    this.onState(state);
+  }
+}
+
+@Component
+export struct WebPlayerPage {
+  @Consume('pathStack') pathStack: NavPathStack;
+  @State channel: Channel = new Channel();
+  @State initialSourceIndex: number = 0;
+  @State sourceIndex: number = 0;
+  @State phase: string = 'loading';
+  @State errorText: string = '';
+  @State showSources: boolean = false;
+  @State proxyReady: boolean = false;
+
+  private controller: webview.WebviewController = new webview.WebviewController();
+  private bridge: WebBridge = new WebBridge();
+  private store: AppStore = AppStore.getInstance();
+  private pageReady: boolean = false;
+  private autoFail: number = 0;
+  private disposed: boolean = false;
+
+  aboutToAppear(): void {
+    this.disposed = false;
+    if (this.channel.sources.length > 0) {
+      this.sourceIndex = Math.min(Math.max(this.initialSourceIndex, 0), this.channel.sources.length - 1);
+    } else {
+      this.sourceIndex = 0;
+    }
+    this.bridge.onState = (state: string): void => {
+      this.handleState(state);
+    };
+    ProxyManager.apply(this.store.proxy)
+      .then(() => {
+        this.proxyReady = true;
+        if (this.pageReady && this.phase === 'loading') {
+          this.startPlay();
+        }
+      })
+      .catch((err: Error) => {
+        this.proxyReady = true;
+        promptAction.showToast({ message: err.message });
+        if (this.pageReady && this.phase === 'loading') {
+          this.startPlay();
+        }
+      });
+  }
+
+  aboutToDisappear(): void {
+    this.disposed = true;
+    this.controller.runJavaScript('window.stopPlay && window.stopPlay()').catch((err: BusinessError) => {
+      console.info('stop web player ignored');
+    });
+    ProxyManager.clear().catch((err: Error) => {
+      console.info('clear proxy ignored');
+    });
+  }
+
+  private leave(): void {
+    this.pathStack.pop();
+  }
+
+  private handleState(state: string): void {
+    if (this.disposed) {
+      return;
+    }
+    if (state === 'playing') {
+      this.phase = 'playing';
+      this.errorText = '';
+      this.autoFail = 0;
+      AppStore.getInstance().addRecent(this.channel);
+      return;
+    }
+    if (state.indexOf('error:') === 0) {
+      this.handlePlayError(state.substring(6));
+    }
+  }
+
+  private handlePlayError(detail: string): void {
+    const hasNext: boolean = this.sourceIndex + 1 < this.channel.sources.length;
+    if (hasNext && this.autoFail < this.channel.sources.length - 1) {
+      this.autoFail++;
+      this.sourceIndex++;
+      this.phase = 'loading';
+      this.errorText = '';
+      promptAction.showToast({ message: `网页播放异常，切换至线路 ${this.sourceIndex + 1}` });
+      this.startPlay();
+      return;
+    }
+    this.phase = 'error';
+    this.errorText = detail.length > 0 ? detail : '网页播放失败，请切换线路';
+  }
+
+  private startPlay(): void {
+    if (this.channel.sources.length === 0) {
+      this.phase = 'error';
+      this.errorText = '当前频道没有可播放地址';
+      return;
+    }
+    if (this.sourceIndex < 0 || this.sourceIndex >= this.channel.sources.length) {
+      this.sourceIndex = 0;
+    }
+    const url: string = this.channel.sources[this.sourceIndex].url;
+    this.phase = 'loading';
+    this.errorText = '';
+    const script: string = `window.startPlay(${JSON.stringify(url)})`;
+    this.controller.runJavaScript(script).catch((err: BusinessError) => {
+      this.phase = 'error';
+      this.errorText = `下发播放地址失败：${err.message}`;
+    });
+  }
+
+  private retry(): void {
+    this.autoFail = 0;
+    this.startPlay();
+  }
+
+  private switchSource(index: number): void {
+    if (index < 0 || index >= this.channel.sources.length) {
+      return;
+    }
+    this.autoFail = 0;
+    this.sourceIndex = index;
+    this.showSources = false;
+    this.startPlay();
+  }
+
+  private currentSourceLabel(): string {
+    if (this.channel.sources.length === 0) {
+      return '无可用线路';
+    }
+    if (this.sourceIndex < 0 || this.sourceIndex >= this.channel.sources.length) {
+      return '线路异常';
+    }
+    return this.channel.sources[this.sourceIndex].label;
+  }
+
+  private proxyLabel(): string {
+    if (!this.store.proxy.enabled) {
+      return '网页内核 · 未启用代理';
+    }
+    if (this.store.proxy.host.length === 0 || this.store.proxy.port <= 0) {
+      return '网页内核 · 代理配置不完整';
+    }
+    return `网页内核 · 代理 ${this.store.proxy.host}:${this.store.proxy.port}`;
+  }
+
+  @Builder
+  topBar() {
+    Row() {
+      Row() {
+        AppIcon({ icon: $r('app.media.ic_back'), size: 20, color: '#FFFFFF' })
+      }
+      .width(40)
+      .height(40)
+      .borderRadius(20)
+      .justifyContent(FlexAlign.Center)
+      .backgroundColor('#4D000000')
+      .onClick(() => {
+        this.leave();
+      })
+
+      Column() {
+        Text(this.channel.name)
+          .fontSize(16)
+          .fontWeight(FontWeight.Medium)
+          .fontColor('#FFFFFF')
+          .maxLines(1)
+          .textOverflow({ overflow: TextOverflow.Ellipsis })
+        Row() {
+          Text(RegionUtil.label(this.channel.region))
+            .fontSize(9)
+            .fontColor(RegionUtil.color(this.channel.region))
+          Text(` · 网页内核 · ${this.sourceIndex + 1}/${this.channel.sources.length} 线路`)
+            .fontSize(9)
+            .fontColor('#B3FFFFFF')
+        }
+        .margin({ top: 3 })
+      }
+      .layoutWeight(1)
+      .alignItems(HorizontalAlign.Start)
+      .margin({ left: 10 })
+
+      Row() {
+        Row()
+          .width(6)
+          .height(6)
+          .borderRadius(3)
+          .backgroundColor('#33D6C4')
+        Text('PROXY')
+          .fontSize(10)
+          .fontWeight(FontWeight.Bold)
+          .fontColor('#FFFFFF')
+          .margin({ left: 5 })
+      }
+      .padding({ left: 9, right: 9, top: 5, bottom: 5 })
+      .backgroundColor('#4D000000')
+      .borderRadius(8)
+    }
+    .width('100%')
+    .height(96)
+    .padding({ left: 16, right: 16, top: 28 })
+    .linearGradient({
+      angle: 180,
+      colors: [['#D9000000', 0.0], ['#00000000', 1.0]]
+    })
+  }
+
+  @Builder
+  bottomBar() {
+    Column() {
+      Row() {
+        Text(this.currentSourceLabel())
+          .fontSize(11)
+          .fontColor('#FFFFFF')
+          .maxLines(1)
+          .textOverflow({ overflow: TextOverflow.Ellipsis })
+          .layoutWeight(1)
+
+        Row() {
+          AppIcon({ icon: $r('app.media.ic_source'), size: 16, color: '#FFFFFF' })
+          Text('换线')
+            .fontSize(10)
+            .fontColor('#FFFFFF')
+            .margin({ left: 4 })
+        }
+        .padding({ left: 10, right: 10, top: 7, bottom: 7 })
+        .backgroundColor('#4D000000')
+        .borderRadius(9)
+        .onClick(() => {
+          this.showSources = true;
+        })
+
+        Row() {
+          AppIcon({ icon: $r('app.media.ic_back'), size: 14, color: '#FFFFFF' })
+          Text('原生')
+            .fontSize(10)
+            .fontColor('#FFFFFF')
+            .margin({ left: 4 })
+        }
+        .padding({ left: 10, right: 10, top: 7, bottom: 7 })
+        .backgroundColor('#4D000000')
+        .borderRadius(9)
+        .margin({ left: 8 })
+        .onClick(() => {
+          this.leave();
+        })
+      }
+      .width('100%')
+
+      Row() {
+        Text(this.proxyLabel())
+          .fontSize(9)
+          .fontColor(this.store.proxy.enabled ? Theme.ACCENT_2 : Theme.WARN)
+        Blank()
+        Text('hls.js · 自动容灾')
+          .fontSize(9)
+          .fontColor('#99FFFFFF')
+      }
+      .width('100%')
+      .margin({ top: 10 })
+    }
+    .width('100%')
+    .padding({ left: 16, right: 16, top: 24, bottom: 24 })
+    .linearGradient({
+      angle: 180,
+      colors: [['#00000000', 0.0], ['#D9000000', 1.0]]
+    })
+  }
+
+  @Builder
+  loadingOverlay() {
+    Column() {
+      LoadingProgress()
+        .width(44)
+        .height(44)
+        .color(Theme.ACCENT_2)
+      Text('正在连接线路...')
+        .fontSize(12)
+        .fontColor('#FFFFFF')
+        .margin({ top: 10 })
+    }
+    .width(200)
+    .height(110)
+    .justifyContent(FlexAlign.Center)
+    .backgroundColor('#CC0B1222')
+    .borderRadius(18)
+    .border({ width: 1, color: Theme.BORDER })
+  }
+
+  @Builder
+  errorOverlay() {
+    Column() {
+      AppIcon({ icon: $r('app.media.ic_warning'), size: 30, color: Theme.DANGER })
+      Text('网页播放失败')
+        .fontSize(16)
+        .fontWeight(FontWeight.Medium)
+        .fontColor('#FFFFFF')
+        .margin({ top: 10 })
+      Text(this.errorText)
+        .fontSize(10)
+        .fontColor('#B3FFFFFF')
+        .textAlign(TextAlign.Center)
+        .maxLines(4)
+        .margin({ top: 7, left: 18, right: 18 })
+
+      Row({ space: 8 }) {
+        Text('重试')
+          .fontSize(11)
+          .fontColor('#FFFFFF')
+          .padding({ left: 16, right: 16, top: 8, bottom: 8 })
+          .backgroundColor(Theme.ACCENT)
+          .borderRadius(9)
+          .onClick(() => {
+            this.retry();
+          })
+        Text('选择线路')
+          .fontSize(11)
+          .fontColor(Theme.ACCENT)
+          .padding({ left: 16, right: 16, top: 8, bottom: 8 })
+          .backgroundColor('#1A5B7CFA')
+          .borderRadius(9)
+          .onClick(() => {
+            this.showSources = true;
+          })
+        Text('返回')
+          .fontSize(11)
+          .fontColor('#FFFFFF')
+          .padding({ left: 16, right: 16, top: 8, bottom: 8 })
+          .backgroundColor('#26FFFFFF')
+          .borderRadius(9)
+          .onClick(() => {
+            this.leave();
+          })
+      }
+      .margin({ top: 14 })
+    }
+    .width(300)
+    .padding({ left: 12, right: 12, top: 18, bottom: 18 })
+    .backgroundColor('#F20B1222')
+    .borderRadius(18)
+    .border({ width: 1, color: Theme.BORDER })
+  }
+
+  @Builder
+  sourceOverlay() {
+    Stack({ alignContent: Alignment.Center }) {
+      Column()
+        .width('100%')
+        .height('100%')
+        .backgroundColor('#B3000000')
+        .onClick(() => {
+          this.showSources = false;
+        })
+
+      Column() {
+        Row() {
+          Text('选择线路')
+            .fontSize(16)
+            .fontWeight(FontWeight.Medium)
+            .fontColor(Theme.TEXT)
+          Blank()
+          Text('关闭')
+            .fontSize(11)
+            .fontColor(Theme.TEXT_SUB)
+            .onClick(() => {
+              this.showSources = false;
+            })
+        }
+        .width('100%')
+
+        List({ space: 8 }) {
+          ForEach(this.channel.sources, (source: ChannelSource, index: number) => {
+            ListItem() {
+              Row() {
+                Column() {
+                  Text(source.label)
+                    .fontSize(12)
+                    .fontColor(this.sourceIndex === index ? Theme.ACCENT : Theme.TEXT)
+                    .maxLines(1)
+                    .textOverflow({ overflow: TextOverflow.Ellipsis })
+                  Text(source.url)
+                    .fontSize(9)
+                    .fontColor(Theme.TEXT_DIM)
+                    .maxLines(1)
+                    .textOverflow({ overflow: TextOverflow.Ellipsis })
+                    .margin({ top: 3 })
+                }
+                .layoutWeight(1)
+                .alignItems(HorizontalAlign.Start)
+
+                if (this.sourceIndex === index) {
+                  Text('播放中')
+                    .fontSize(9)
+                    .fontColor(Theme.ACCENT_2)
+                } else {
+                  Text(`${index + 1}`)
+                    .fontSize(10)
+                    .fontColor(Theme.TEXT_SUB)
+                }
+              }
+              .width('100%')
+              .padding(11)
+              .backgroundColor(this.sourceIndex === index ? '#1A5B7CFA' : Theme.BG_2)
+              .borderRadius(10)
+              .onClick(() => {
+                this.switchSource(index);
+              })
+            }
+          }, (source: ChannelSource) => source.url)
+        }
+        .height(300)
+        .width('100%')
+        .scrollBar(BarState.Off)
+        .margin({ top: 12 })
+      }
+      .width('88%')
+      .constraintSize({ maxHeight: '76%' })
+      .padding(16)
+      .backgroundColor(Theme.SURFACE)
+      .borderRadius(20)
+      .border({ width: 1, color: Theme.BORDER })
+    }
+    .width('100%')
+    .height('100%')
+  }
+
+  build() {
+    NavDestination() {
+      Stack({ alignContent: Alignment.Center }) {
+        Web({ src: $rawfile('player.html'), controller: this.controller })
+          .javaScriptAccess(true)
+          .domStorageAccess(true)
+          .mediaPlayGestureAccess(false)
+          .javaScriptProxy({
+            object: this.bridge,
+            name: 'arkBridge',
+            methodList: ['postState'],
+            controller: this.controller
+          })
+          .onPageEnd(() => {
+            this.pageReady = true;
+            if (this.proxyReady && this.phase === 'loading') {
+              this.startPlay();
+            }
+          })
+          .width('100%')
+          .height('100%')
+
+        Column() {
+          this.topBar()
+          Blank()
+          this.bottomBar()
+        }
+        .width('100%')
+        .height('100%')
+
+        if (this.phase === 'loading') {
+          this.loadingOverlay()
+        }
+
+        if (this.phase === 'error') {
+          this.errorOverlay()
+        }
+
+        if (this.showSources) {
+          this.sourceOverlay()
+        }
+      }
+      .width('100%')
+      .height('100%')
+      .backgroundColor(Color.Black)
+    }
+    .hideTitleBar(true)
+    .backgroundColor(Color.Black)
+    .onBackPressed(() => {
+      if (this.showSources) {
+        this.showSources = false;
+        return true;
+      }
+      this.leave();
+      return true;
+    })
+  }
+}
