@@ -649,44 +649,46 @@ export struct WebPlayerPage {
           .width('100%')
           .height('100%')
 
-        Row() {
-          Column()
-            .layoutWeight(1)
-            .height('100%')
-            .gesture(
-              GestureGroup(GestureMode.Exclusive,
-                TapGesture({ count: 1 })
-                  .onAction(() => {
-                    this.showChannels = true;
-                  }),
-                PanGesture({ direction: PanDirection.Vertical })
-                  .onActionStart(() => {
-                    this.startBrightness = this.screenBrightness;
-                  })
-                  .onActionUpdate((event: GestureEvent) => {
-                    this.setBrightness(this.startBrightness - event.offsetY / 400);
-                  })
-              )
-            )
-          Column()
-            .layoutWeight(1)
-            .height('100%')
-            .gesture(
-              PanGesture({ direction: PanDirection.Vertical })
-                .onActionStart(() => {
-                  this.startVolume = this.volume;
-                })
-                .onActionUpdate((event: GestureEvent) => {
-                  this.setVolume(this.startVolume - event.offsetY / 400);
-                })
-            )
-        }
-        .width('100%')
-        .height('100%')
-
         Column() {
           this.topBar()
-          Blank()
+          Stack({ alignContent: Alignment.Center }) {
+            Row() {
+              Column()
+                .layoutWeight(1)
+                .height('100%')
+                .gesture(
+                  GestureGroup(GestureMode.Exclusive,
+                    TapGesture({ count: 1 })
+                      .onAction(() => {
+                        this.showChannels = true;
+                      }),
+                    PanGesture({ direction: PanDirection.Vertical })
+                      .onActionStart(() => {
+                        this.startBrightness = this.screenBrightness;
+                      })
+                      .onActionUpdate((event: GestureEvent) => {
+                        this.setBrightness(this.startBrightness - event.offsetY / 400);
+                      })
+                  )
+                )
+              Column()
+                .layoutWeight(1)
+                .height('100%')
+                .gesture(
+                  PanGesture({ direction: PanDirection.Vertical })
+                    .onActionStart(() => {
+                      this.startVolume = this.volume;
+                    })
+                    .onActionUpdate((event: GestureEvent) => {
+                      this.setVolume(this.startVolume - event.offsetY / 400);
+                    })
+                )
+            }
+            .width('100%')
+            .height('100%')
+          }
+          .layoutWeight(1)
+          .width('100%')
           this.bottomBar()
         }
         .width('100%')
