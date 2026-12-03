@@ -71,6 +71,12 @@ export struct WebPlayerPage {
     const context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
     window.getLastWindow(context).then((win: window.Window) => {
       this.win = win;
+      win.setWindowLayoutFullScreen(true).then(() => {
+        win.setWindowSystemBarEnable([]);
+        win.setPreferredOrientation(window.Orientation.LANDSCAPE);
+      }).catch((err: BusinessError) => {
+        console.info('fullscreen ignored');
+      });
     }).catch((err: Error) => {
       console.error(`get window failed: ${err.message}`);
     });
@@ -84,6 +90,17 @@ export struct WebPlayerPage {
     ProxyManager.clear().catch((err: Error) => {
       console.info('clear proxy ignored');
     });
+    if (this.win !== null) {
+      this.win.setWindowLayoutFullScreen(false).catch((err: BusinessError) => {
+        console.info('restore fullscreen ignored');
+      });
+      this.win.setWindowSystemBarEnable(['status', 'navigation']).catch((err: BusinessError) => {
+        console.info('restore system bar ignored');
+      });
+      this.win.setPreferredOrientation(window.Orientation.UNSPECIFIED).catch((err: BusinessError) => {
+        console.info('restore orientation ignored');
+      });
+    }
   }
 
   private leave(): void {
@@ -610,18 +627,18 @@ export struct WebPlayerPage {
             }
           }, (item: Channel) => item.id)
         }
-        .height(380)
+        .layoutWeight(1)
         .width('100%')
         .scrollBar(BarState.Off)
-        .margin({ top: 12 })
+        .margin({ top: 10 })
       }
-      .width('88%')
-      .constraintSize({ maxHeight: '80%' })
-      .padding(16)
+      .width('62%')
+      .height('76%')
+      .padding(14)
       .backgroundColor(Theme.SURFACE)
-      .borderRadius(20)
+      .borderRadius(18)
       .border({ width: 1, color: Theme.BORDER })
-      .margin({ left: 16 })
+      .margin({ left: 10 })
     }
     .width('100%')
     .height('100%')

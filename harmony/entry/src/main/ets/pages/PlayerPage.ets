@@ -121,6 +121,7 @@ export struct PlayerPage {
       return;
     }
     await win.setWindowSystemBarEnable([]);
+    await win.setPreferredOrientation(window.Orientation.LANDSCAPE);
     if (this.disposed) {
       await this.restoreWindow();
     }
@@ -855,18 +856,18 @@ export struct PlayerPage {
             }
           }, (item: Channel) => item.id)
         }
-        .height(380)
+        .layoutWeight(1)
         .width('100%')
         .scrollBar(BarState.Off)
-        .margin({ top: 12 })
+        .margin({ top: 10 })
       }
-      .width('88%')
-      .constraintSize({ maxHeight: '80%' })
-      .padding(16)
+      .width('62%')
+      .height('76%')
+      .padding(14)
       .backgroundColor(Theme.SURFACE)
-      .borderRadius(20)
+      .borderRadius(18)
       .border({ width: 1, color: Theme.BORDER })
-      .margin({ left: 16 })
+      .margin({ left: 10 })
     }
     .width('100%')
     .height('100%')
