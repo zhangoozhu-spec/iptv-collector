@@ -1,9 +1,9 @@
 import { Theme } from '../common/Theme';
 import { AppStore } from '../model/AppStore';
 import { ChannelDataSource } from '../model/ChannelDataSource';
-import { Channel, ChannelUtil, REGION_FILTERS, RegionOption, RegionUtil } from '../model/Models';
+import { CATEGORY_FILTERS, CategoryOption, Channel, ChannelCategory, ChannelUtil, RegionUtil } from '../model/Models';
 import { AppIcon } from '../components/AppIcon';
-import { ChannelCard } from '../components/ChannelCard';
+import { ChannelRow } from '../components/ChannelRow';
 import { EmptyState } from '../components/EmptyState';
 
 
@@ -15,8 +15,7 @@ export struct LivePage {
   @StorageLink('refreshMessage') refreshMessage: string = '';
   @StorageLink('lastError') lastError: string = '';
   @State keyword: string = '';
-  @State activeRegion: string = 'all';
-  @State isWide: boolean = false;
+  @State activeCategory: string = 'all';
   @State filteredCount: number = 0;
   onOpenPlayer: (channel: Channel, index: number) => void = () => {};
   onGoSubscription: () => void = () => {};
@@ -35,11 +34,12 @@ export struct LivePage {
   private reload(): void {
     const keyword: string = this.keyword.trim().toLowerCase();
     const list: Channel[] = this.store.channels.filter((channel: Channel) => {
-      const regionMatched: boolean = this.activeRegion === 'all' || channel.region === this.activeRegion;
+      const categoryMatched: boolean = this.activeCategory === 'all' ||
+        ChannelCategory.key(channel) === this.activeCategory;
       const keywordMatched: boolean = keyword.length === 0 ||
         channel.name.toLowerCase().indexOf(keyword) >= 0 ||
         channel.group.toLowerCase().indexOf(keyword) >= 0;
-      return regionMatched && keywordMatched;
+      return categoryMatched && keywordMatched;
     });
     this.dataSource.setData(list);
     this.filteredCount = list.length;
@@ -97,26 +97,30 @@ export struct LivePage {
   }
 
   @Builder
-  regionFilters() {
-    Row({ space: 8 }) {
-      ForEach(REGION_FILTERS, (option: RegionOption) => {
-        Text(option.label)
-          .fontSize(12)
-          .fontWeight(this.activeRegion === option.key ? FontWeight.Medium : FontWeight.Regular)
-          .fontColor(this.activeRegion === option.key ? '#FFFFFF' : Theme.TEXT_SUB)
-          .padding({ left: 14, right: 14, top: 7, bottom: 7 })
-          .backgroundColor(this.activeRegion === option.key ? Theme.ACCENT : Theme.SURFACE)
-          .borderRadius(18)
-          .border({
-            width: 1,
-            color: this.activeRegion === option.key ? Theme.ACCENT : Theme.BORDER
-          })
-          .onClick(() => {
-            this.activeRegion = option.key;
-            this.reload();
-          })
-      }, (option: RegionOption) => option.key)
+  categoryFilters() {
+    Scroll() {
+      Row({ space: 8 }) {
+        ForEach(CATEGORY_FILTERS, (option: CategoryOption) => {
+          Text(option.label)
+            .fontSize(12)
+            .fontWeight(this.activeCategory === option.key ? FontWeight.Medium : FontWeight.Regular)
+            .fontColor(this.activeCategory === option.key ? '#FFFFFF' : Theme.TEXT_SUB)
+            .padding({ left: 14, right: 14, top: 7, bottom: 7 })
+            .backgroundColor(this.activeCategory === option.key ? Theme.ACCENT : Theme.SURFACE)
+            .borderRadius(18)
+            .border({
+              width: 1,
+              color: this.activeCategory === option.key ? Theme.ACCENT : Theme.BORDER
+            })
+            .onClick(() => {
+              this.activeCategory = option.key;
+              this.reload();
+            })
+        }, (option: CategoryOption) => option.key)
+      }
     }
+    .scrollable(ScrollDirection.Horizontal)
+    .scrollBar(BarState.Off)
     .width('100%')
   }
 
@@ -228,7 +232,7 @@ export struct LivePage {
         .borderRadius(12)
         .border({ width: 1, color: Theme.BORDER })
 
-        this.regionFilters()
+        this.categoryFilters()
       }
       .width('100%')
       .padding({ left: 16, right: 16, bottom: 8 })
@@ -307,31 +311,22 @@ export struct LivePage {
           }
         })
       } else {
-        Grid() {
+        List({ space: 8 }) {
           LazyForEach(this.dataSource, (item: Channel) => {
-            GridItem() {
-              ChannelCard({
+            ListItem() {
+              ChannelRow({
                 channel: item,
                 onPlay: (channel: Channel) => {
                   this.onOpenPlayer(channel, 0);
                 }
               })
             }
-            .height(108)
           }, (item: Channel) => item.id)
         }
-        .columnsTemplate(this.isWide ? '1fr 1fr 1fr' : '1fr 1fr')
-        .columnsGap(12)
-        .rowsGap(12)
-        .cachedCount(8)
+        .cachedCount(10)
         .layoutWeight(1)
         .padding({ left: 16, right: 16, bottom: 8 })
-        .onAreaChange((oldArea: Area, newArea: Area) => {
-          const width: number = Number(newArea.width);
-          if (!isNaN(width)) {
-            this.isWide = width >= 720;
-          }
-        })
+        .scrollBar(BarState.Off)
       }
     }
     .width('100%')

@@ -22,6 +22,26 @@ export const REGION_FILTERS: RegionOption[] = [
   new RegionOption(Region.OVERSEAS, '国外')
 ];
 
+export class CategoryOption {
+  key: string;
+  label: string;
+
+  constructor(key: string = '', label: string = '') {
+    this.key = key;
+    this.label = label;
+  }
+}
+
+export const CATEGORY_FILTERS: CategoryOption[] = [
+  new CategoryOption('all', '全部'),
+  new CategoryOption('cctv', '央视'),
+  new CategoryOption('satellite', '卫视'),
+  new CategoryOption('local', '地方台'),
+  new CategoryOption('hkmo', '港澳台'),
+  new CategoryOption('overseas', '国外'),
+  new CategoryOption('other', '其他')
+];
+
 export const SUB_REGION_OPTIONS: RegionOption[] = [
   new RegionOption(Region.DOMESTIC, '国内'),
   new RegionOption(Region.HKMO, '港澳台'),
@@ -189,6 +209,46 @@ export class RegionUtil {
       }
     }
     return Region.DOMESTIC;
+  }
+}
+
+export class ChannelCategory {
+  static key(channel: Channel): string {
+    if (channel.region === Region.HKMO) {
+      return 'hkmo';
+    }
+    if (channel.region === Region.OVERSEAS) {
+      return 'overseas';
+    }
+    const text: string = `${channel.name} ${channel.group}`.toLowerCase();
+    if (text.indexOf('cctv') >= 0 || text.indexOf('cgtn') >= 0 || text.indexOf('央视') >= 0 ||
+      text.indexOf('中央') >= 0 || text.indexOf('cetv') >= 0) {
+      return 'cctv';
+    }
+    if (text.indexOf('卫视') >= 0) {
+      return 'satellite';
+    }
+    if (channel.region === Region.DOMESTIC) {
+      return 'local';
+    }
+    return 'other';
+  }
+
+  static label(key: string): string {
+    switch (key) {
+      case 'cctv':
+        return '央视';
+      case 'satellite':
+        return '卫视';
+      case 'local':
+        return '地方台';
+      case 'hkmo':
+        return '港澳台';
+      case 'overseas':
+        return '国外';
+      default:
+        return '其他';
+    }
   }
 }
 
