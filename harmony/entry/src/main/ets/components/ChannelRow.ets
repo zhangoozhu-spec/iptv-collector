@@ -6,6 +6,7 @@ import { AppIcon } from './AppIcon';
 @Component
 export struct ChannelRow {
   @ObjectLink channel: Channel;
+  @StorageLink('favoritesVersion') favoritesVersion: number = 0;
   @State logoFailed: boolean = false;
   private suppressPlay: boolean = false;
   onPlay: (channel: Channel) => void = () => {};
