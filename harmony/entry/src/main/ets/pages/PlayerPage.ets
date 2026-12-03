@@ -94,6 +94,17 @@ export struct PlayerPage {
     }, 1200);
   }
 
+  private overlayChannels(): Channel[] {
+    const store: AppStore = AppStore.getInstance();
+    const favored: Channel[] = store.favorites.slice();
+    const ids: Set<string> = new Set<string>();
+    favored.forEach((item: Channel) => {
+      ids.add(item.id);
+    });
+    const rest: Channel[] = store.channels.filter((item: Channel) => !ids.has(item.id));
+    return favored.concat(rest);
+  }
+
   private switchToChannel(target: Channel): void {
     if (target.id === this.channel.id) {
       this.showChannels = false;
@@ -823,7 +834,7 @@ export struct PlayerPage {
         .width('100%')
 
         List({ space: 6 }) {
-          ForEach(AppStore.getInstance().channels, (item: Channel) => {
+          ForEach(this.overlayChannels(), (item: Channel) => {
             ListItem() {
               Row() {
                 Column() {
