@@ -315,3 +315,21 @@ export class FormatUtil {
 export function createDefaultSubscriptions(): Subscription[] {
   return [];
 }
+
+
+@Observed
+export class VodSource {
+  id: string;
+  name: string;
+  url: string;
+  type: string;
+  enabled: boolean;
+
+  constructor(id: string = '', name: string = '', url: string = '', type: string = 'tvbox', enabled: boolean = true) {
+    this.id = id;
+    this.name = name;
+    this.url = url;
+    this.type = type;
+    this.enabled = enabled;
+  }
+}

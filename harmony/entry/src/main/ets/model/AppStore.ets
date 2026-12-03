@@ -5,7 +5,8 @@ import {
   ChannelUtil,
   createDefaultSubscriptions,
   ProxySettings,
-  Subscription
+  Subscription,
+  VodSource
 } from './Models';
 import { PreferenceService } from '../services/PreferenceService';
 import { HttpService } from '../services/HttpService';
@@ -16,6 +17,7 @@ const KEY_SUBSCRIPTIONS: string = 'subscriptions';
 const KEY_PROXY: string = 'proxy';
 const KEY_FAVORITES: string = 'favorites';
 const KEY_RECENT: string = 'recent';
+const KEY_VOD: string = 'vod_sources';
 const TEST_PROXY_URL: string =
   'https://raw.githubusercontent.com/zhangoozhu-spec/iptv-collector/main/data/full/domestic.m3u';
 
@@ -31,6 +33,7 @@ export class AppStore {
   channels: Channel[] = [];
   favorites: Channel[] = [];
   recent: Channel[] = [];
+  vodSources: VodSource[] = [];
   proxy: ProxySettings = new ProxySettings();
   refreshing: boolean = false;
   refreshMessage: string = '准备就绪';
@@ -41,6 +44,7 @@ export class AppStore {
   private subscriptionVersion: number = 0;
   private favoriteVersion: number = 0;
   private recentVersion: number = 0;
+  private vodVersion: number = 0;
 
   async init(context: common.UIAbilityContext): Promise<void> {
     if (this.initialized) {
@@ -57,6 +61,8 @@ export class AppStore {
       this.favorites = this.parseFavorites(favoritesText);
       const recentText: string = await PreferenceService.getString(KEY_RECENT, '');
       this.recent = this.parseChannels(recentText);
+      const vodText: string = await PreferenceService.getString(KEY_VOD, '');
+      this.vodSources = this.parseVodSources(vodText);
       if (subsText.length === 0) {
         await this.persistSubscriptions();
       }
@@ -255,6 +261,35 @@ export class AppStore {
     });
   }
 
+  addVodSource(name: string, url: string, type: string): void {
+    const id: string = `vod_${Date.now()}_${Math.floor(Math.random() * 10000)}`;
+    this.vodSources.unshift(new VodSource(id, name, url, type, true));
+    this.bumpVod();
+    this.persistVodSources().catch((err: Error) => {
+      console.error(`persist vod failed: ${err.message}`);
+    });
+  }
+
+  removeVodSource(id: string): void {
+    this.vodSources = this.vodSources.filter((item: VodSource) => item.id !== id);
+    this.bumpVod();
+    this.persistVodSources().catch((err: Error) => {
+      console.error(`persist vod failed: ${err.message}`);
+    });
+  }
+
+  toggleVodSource(id: string): void {
+    this.vodSources.forEach((item: VodSource) => {
+      if (item.id === id) {
+        item.enabled = !item.enabled;
+      }
+    });
+    this.bumpVod();
+    this.persistVodSources().catch((err: Error) => {
+      console.error(`persist vod failed: ${err.message}`);
+    });
+  }
+
   saveProxy(proxy: ProxySettings): void {
     this.proxy = proxy.clone();
     PreferenceService.putString(KEY_PROXY, JSON.stringify(this.proxy)).catch((err: Error) => {
@@ -307,6 +342,7 @@ export class AppStore {
     AppStorage.setOrCreate('subscriptionsVersion', this.subscriptionVersion);
     AppStorage.setOrCreate('favoritesVersion', this.favoriteVersion);
     AppStorage.setOrCreate('recentVersion', this.recentVersion);
+    AppStorage.setOrCreate('vodVersion', this.vodVersion);
   }
 
   private syncRefreshFlags(): void {
@@ -334,6 +370,28 @@ export class AppStore {
   private bumpRecent(): void {
     this.recentVersion++;
     AppStorage.setOrCreate('recentVersion', this.recentVersion);
+  }
+
+  private bumpVod(): void {
+    this.vodVersion++;
+    AppStorage.setOrCreate('vodVersion', this.vodVersion);
+  }
+
+  private parseVodSources(text: string): VodSource[] {
+    if (text.length === 0) {
+      return [];
+    }
+    try {
+      const raw: VodSource[] = JSON.parse(text) as VodSource[];
+      const list: VodSource[] = [];
+      raw.forEach((item: VodSource) => {
+        list.push(new VodSource(item.id, item.name, item.url, item.type,
+          item.enabled !== undefined ? item.enabled : true));
+      });
+      return list;
+    } catch (err) {
+      return [];
+    }
   }
 
   private parseSubscriptions(text: string): Subscription[] {
@@ -417,5 +475,9 @@ export class AppStore {
 
   private async persistRecent(): Promise<void> {
     await PreferenceService.putString(KEY_RECENT, JSON.stringify(this.recent));
+  }
+
+  private async persistVodSources(): Promise<void> {
+    await PreferenceService.putString(KEY_VOD, JSON.stringify(this.vodSources));
   }
 }

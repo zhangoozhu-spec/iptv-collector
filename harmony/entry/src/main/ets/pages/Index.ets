@@ -7,6 +7,7 @@ import { TopBar } from '../components/TopBar';
 import { LivePage } from '../views/LivePage';
 import { SettingsPage } from '../views/SettingsPage';
 import { SubscriptionsPage } from '../views/SubscriptionsPage';
+import { VodPage } from '../views/VodPage';
 import { PlayerPage } from './PlayerPage';
 import { WebPlayerPage } from './WebPlayerPage';
 
@@ -64,6 +65,9 @@ struct Index {
       return '直播';
     }
     if (this.currentTab === 2) {
+      return '点播';
+    }
+    if (this.currentTab === 3) {
       return '订阅';
     }
     return '设置';
@@ -80,6 +84,9 @@ struct Index {
       return `${this.store.channels.length} 个直播频道 · 按地区浏览`;
     }
     if (this.currentTab === 2) {
+      return `${this.store.vodSources.length} 个点播源 · 自行导入`;
+    }
+    if (this.currentTab === 3) {
       return `${this.store.subscriptions.length} 个订阅源 · 手动导入`;
     }
     return '数据管理与应用信息';
@@ -121,7 +128,7 @@ struct Index {
                 this.openPlayer(channel, index);
               },
               onGoSubscription: () => {
-                this.currentTab = 2;
+                this.currentTab = 3;
               },
               onGoLive: () => {
                 this.currentTab = 1;
@@ -134,10 +141,12 @@ struct Index {
                 this.openPlayer(channel, index);
               },
               onGoSubscription: () => {
-                this.currentTab = 2;
+                this.currentTab = 3;
               }
             })
           } else if (this.currentTab === 2) {
+            VodPage()
+          } else if (this.currentTab === 3) {
             SubscriptionsPage()
           } else {
             SettingsPage()
