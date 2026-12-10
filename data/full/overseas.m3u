@@ -50,9 +50,9 @@ http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch/master.m3u8
 #EXTINF:-1 tvg-name="Страна FM" group-title="广播电台",Страна FM
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="韩国-BBS佛教广播" group-title="广播电台",韩国-BBS佛教广播
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="韩国-BBS佛教广播" group-title="广播电台",韩国-BBS佛教广播
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8
+#EXTINF:-1 tvg-name="韩国-BBS佛教广播" group-title="广播电台",韩国-BBS佛教广播
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="韩国-BBS佛教广播" group-title="广播电台",韩国-BBS佛教广播
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1216149699.m3u8
 #EXTINF:-1 tvg-name="韩国NBS农业广播" group-title="广播电台",韩国NBS农业广播
@@ -105,8 +105,6 @@ http://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.
 http://live.livestreamtv.ca/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Beach TV Key West & Florida Keys (720p)" group-title="未分类",Beach TV Key West & Florida Keys (720p)
 https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/playlist.m3u8
-#EXTINF:-1 tvg-name="Bibel TV Musik (720p)" group-title="未分类",Bibel TV Musik (720p)
-http://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV Australia (720p)" group-title="未分类",Bloomberg TV Australia (720p)
 https://liveprodapnortheast.akamaized.net/oz1/Channel-OZTVqvs-AWS-tokyo-1/Source-OZTVqvs-440-1_live.m3u8
 #EXTINF:-1 tvg-name="C31 Melbourne (480p)" group-title="未分类",C31 Melbourne (480p)
@@ -234,9 +232,9 @@ https://yahoofinance-localnow.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Арис 24" group-title="未分类",Арис 24
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-name="Астрахань 24 HD" group-title="未分类",Астрахань 24 HD
-https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Астрахань 24 HD" group-title="未分类",Астрахань 24 HD
 https://streaming.astrakhan.ru/astrakhan24/tracks-v3a1/index.m3u8
+#EXTINF:-1 tvg-name="Астрахань 24 HD" group-title="未分类",Астрахань 24 HD
+https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Астрахань 24 HD" group-title="未分类",Астрахань 24 HD
 https://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/index.m3u8
 #EXTINF:-1 tvg-name="Астрахань 24 +1 [FHD]" group-title="未分类",Астрахань 24 +1 [FHD]
@@ -261,6 +259,8 @@ https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Дагестан" group-title="未分类",Дагестан
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
+#EXTINF:-1 tvg-name="Дом кино Премиум" group-title="未分类",Дом кино Премиум
+http://msk3.peers.tv/streaming/dom_kino_premium/16/gvh1w/playlist.m3u8
 #EXTINF:-1 tvg-name="Енисей" group-title="未分类",Енисей
 http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 tvg-name="Звезда" group-title="未分类",Звезда
@@ -290,9 +290,9 @@ http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3
 #EXTINF:-1 tvg-name="Муз союз" group-title="未分类",Муз союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-name="Надежда" group-title="未分类",Надежда
-https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:-1 tvg-name="Надежда" group-title="未分类",Надежда
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-name="Надежда" group-title="未分类",Надежда
+https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 #EXTINF:-1 tvg-name="НВК Саха" group-title="未分类",НВК Саха
 http://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 #EXTINF:-1 tvg-name="Ника ТВ" group-title="未分类",Ника ТВ
@@ -305,18 +305,16 @@ http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-name="НТМ (Народное телевидение Мордовии)" group-title="未分类",НТМ (Народное телевидение Мордовии)
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Общественное Независимое Телевидение" group-title="未分类",Общественное Независимое Телевидение
-http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
-#EXTINF:-1 tvg-name="Первый городской (Одесса)" group-title="未分类",Первый городской (Одесса)
-http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 #EXTINF:-1 tvg-name="Первый городской (Одесса)" group-title="未分类",Первый городской (Одесса)
 http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
+#EXTINF:-1 tvg-name="Первый городской (Одесса)" group-title="未分类",Первый городской (Одесса)
+http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 #EXTINF:-1 tvg-name="Первый Музыкальный BY" group-title="未分类",Первый Музыкальный BY
 http://rtmp.one.by:1300
 #EXTINF:-1 tvg-name="Первый Музыкальный RU" group-title="未分类",Первый Музыкальный RU
-http://rtmp.one.by:2300
-#EXTINF:-1 tvg-name="Первый Музыкальный RU" group-title="未分类",Первый Музыкальный RU
 http://rtmp.one.by:2200
+#EXTINF:-1 tvg-name="Первый Музыкальный RU" group-title="未分类",Первый Музыкальный RU
+http://rtmp.one.by:2300
 #EXTINF:-1 tvg-name="Первый Тульский" group-title="未分类",Первый Тульский
 http://5.164.24.83/tula/1tv_low/index.m3u8
 #EXTINF:-1 tvg-name="Прима" group-title="未分类",Прима
@@ -328,9 +326,9 @@ https://online-video.rbc.ru/online/rbctv.m3u8
 #EXTINF:-1 tvg-name="РБК" group-title="未分类",РБК
 http://online-video.rbc.ru/online/rbctv_480p/index.m3u8?e=e8&t=IbzcGc
 #EXTINF:-1 tvg-name="РБК" group-title="未分类",РБК
-http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
+http://e3.online.video.rbc.ru/online2/rbctv_576p/index.m3u8
 #EXTINF:-1 tvg-name="РБК" group-title="未分类",РБК
-http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
+http://e2.online.video.rbc.ru/online2/rbctv_576p/index.m3u8
 #EXTINF:-1 tvg-name="С1 (Сургут)" group-title="未分类",С1 (Сургут)
 https://sitv.ru/hls/stv1024.m3u8
 #EXTINF:-1 tvg-name="Салям" group-title="未分类",Салям
@@ -338,9 +336,9 @@ https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 #EXTINF:-1 tvg-name="СК1" group-title="未分类",СК1
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Союз" group-title="未分类",Союз
-http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-name="Союз" group-title="未分类",Союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8?version=2
+#EXTINF:-1 tvg-name="Союз" group-title="未分类",Союз
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-name="ТВА (Чернiвцi)" group-title="未分类",ТВА (Чернiвцi)
 http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="ТВА (Чернiвцi)" group-title="未分类",ТВА (Чернiвцi)
@@ -436,13 +434,13 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3
 #EXTINF:-1 tvg-name="德国 OK Salzwedel" group-title="未分类",德国 OK Salzwedel
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8
 #EXTINF:-1 tvg-name="德国 OK Stendal" group-title="未分类",德国 OK Stendal
-http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8
-#EXTINF:-1 tvg-name="德国 OK Stendal" group-title="未分类",德国 OK Stendal
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
-#EXTINF:-1 tvg-name="德国 OK Wernigerode" group-title="未分类",德国 OK Wernigerode
-http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-wernigerode_high/playlist.m3u8
+#EXTINF:-1 tvg-name="德国 OK Stendal" group-title="未分类",德国 OK Stendal
+http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8
 #EXTINF:-1 tvg-name="德国 OK Wernigerode" group-title="未分类",德国 OK Wernigerode
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8
+#EXTINF:-1 tvg-name="德国 OK Wernigerode" group-title="未分类",德国 OK Wernigerode
+http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-wernigerode_high/playlist.m3u8
 #EXTINF:-1 tvg-name="德国 PunktUM" group-title="未分类",德国 PunktUM
 http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8
 #EXTINF:-1 tvg-name="德国 Ran 1" group-title="未分类",德国 Ran 1
@@ -497,8 +495,6 @@ http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
 http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
 #EXTINF:-1 tvg-name="智利 Thema Televisión (La Serena)" group-title="未分类",智利 Thema Televisión (La Serena)
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="智利 Universidad Autónoma Temuco (UATV)" group-title="未分类",智利 Universidad Autónoma Temuco (UATV)
-https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="波兰TV Kujawy (Opt-1)" group-title="未分类",波兰TV Kujawy (Opt-1)
 http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
 #EXTINF:-1 tvg-name="波兰TV Torun" group-title="未分类",波兰TV Torun
