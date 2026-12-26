@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T18:38:17",
-  "channel_count": 326,
-  "stream_count": 462,
+  "generated_at": "2026-12-26T00:44:39",
+  "channel_count": 331,
+  "stream_count": 466,
   "channels": [
     {
       "name": "CCTV-4K HD (1080p)",
@@ -11,14 +11,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://192.151.150.154/live/cctv8k.m3u8",
-          "latency_ms": 143,
+          "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
+          "latency_ms": 126,
           "resolution": "",
           "source": "iptv-org-cn"
         },
         {
-          "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
-          "latency_ms": 151,
+          "url": "http://192.151.150.154/live/cctv8k.m3u8",
+          "latency_ms": 128,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -33,7 +33,7 @@
       "streams": [
         {
           "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
-          "latency_ms": 374,
+          "latency_ms": 353,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -48,7 +48,7 @@
       "streams": [
         {
           "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
-          "latency_ms": 438,
+          "latency_ms": 613,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -63,19 +63,19 @@
       "streams": [
         {
           "url": "http://69.30.245.50/live/cctv1.m3u8",
-          "latency_ms": 71,
+          "latency_ms": 65,
           "resolution": "",
           "source": "iptv-org-cn"
         },
         {
           "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-          "latency_ms": 146,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://192.151.150.154/live/cctv1hd.m3u8",
-          "latency_ms": 146,
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd",
+          "latency_ms": 197,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -89,20 +89,20 @@
       "tvg_name": "CCTV10",
       "streams": [
         {
-          "url": "http://173.208.234.146/live/cctv10.m3u8",
-          "latency_ms": 142,
-          "resolution": "",
-          "source": "best-fan-cn-cctv"
-        },
-        {
           "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-          "latency_ms": 150,
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 416,
+          "url": "http://101.66.194.149:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 483,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://101.66.194.243:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 488,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -117,19 +117,19 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-          "latency_ms": 142,
-          "resolution": "",
-          "source": "iptv-org-cn"
-        },
-        {
-          "url": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 490,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 495,
+          "url": "http://101.66.194.149:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 484,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://101.66.198.154:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 486,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -143,19 +143,19 @@
       "tvg_name": "CCTV12",
       "streams": [
         {
-          "url": "http://173.208.234.146/live/cctv12.m3u8",
-          "latency_ms": 151,
+          "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+          "latency_ms": 126,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 414,
+          "url": "http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 479,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00011.m3u8",
+          "url": "http://101.66.198.154:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
           "latency_ms": 486,
           "resolution": "",
           "source": "best-fan-cn-cctv"
@@ -171,26 +171,26 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
-          "latency_ms": 142,
+          "latency_ms": 129,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://107.150.60.122/live/cctv13hd.m3u8",
-          "latency_ms": 142,
+          "url": "http://101.66.195.168:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 485,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub",
-          "latency_ms": 190,
+          "url": "http://101.66.194.149:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 498,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
       ]
     },
     {
-      "name": "CCTV-14 (1080p)",
+      "name": "CCTV14",
       "category": "央视频道",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png",
       "tvg_id": "CCTV14.cn@HD",
@@ -198,26 +198,26 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-          "latency_ms": 156,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 477,
+          "url": "http://104.152.209.49:8181/720p/cctv14.m3u8",
+          "latency_ms": 285,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://58.57.40.22:9901/tsfile/live/1014_1.m3u8",
-          "latency_ms": 515,
+          "url": "http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 480,
           "resolution": "",
-          "source": "imdazui-cn"
+          "source": "best-fan-cn-cctv"
         }
       ]
     },
     {
-      "name": "CCTV15",
+      "name": "CCTV-15 (720p)",
       "category": "央视频道",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
       "tvg_id": "CCTV15.cn@SD",
@@ -225,26 +225,26 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
-          "latency_ms": 145,
+          "latency_ms": 127,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
-          "latency_ms": 221,
+          "url": "http://101.66.194.243:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 477,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 499,
+          "url": "http://101.66.198.56:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 489,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
       ]
     },
     {
-      "name": "CCTV16",
+      "name": "CCTV-16",
       "category": "央视频道",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png",
       "tvg_id": "CCTV16.cn@HD",
@@ -252,21 +252,21 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
-          "latency_ms": 73,
+          "latency_ms": 66,
           "resolution": "",
           "source": "iptv-org-cn"
         },
         {
-          "url": "http://107.150.60.122/live/cctv16hd.m3u8",
-          "latency_ms": 145,
+          "url": "http://183.11.239.36:808/hls/169/index.m3u8",
+          "latency_ms": 478,
           "resolution": "",
-          "source": "best-fan-cn-cctv"
+          "source": "imdazui-cn"
         },
         {
-          "url": "http://122.136.195.178:8085/hls/16/index.m3u8",
-          "latency_ms": 546,
+          "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
+          "latency_ms": 490,
           "resolution": "",
-          "source": "best-fan-cn-cctv"
+          "source": "imdazui-cn"
         }
       ]
     },
@@ -278,20 +278,20 @@
       "tvg_name": "CCTV17",
       "streams": [
         {
-          "url": "http://173.208.234.146/live/cctv17.m3u8",
-          "latency_ms": 140,
-          "resolution": "",
-          "source": "best-fan-cn-cctv"
-        },
-        {
-          "url": "http://192.151.150.154/live/cctv17hd.m3u8",
-          "latency_ms": 141,
+          "url": "http://107.150.60.122/live/cctv17hd.m3u8",
+          "latency_ms": 126,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
           "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-          "latency_ms": 142,
+          "latency_ms": 128,
+          "resolution": "",
+          "source": "best-fan-cn-cctv"
+        },
+        {
+          "url": "http://122.136.195.178:8085/hls/17/index.m3u8",
+          "latency_ms": 556,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -306,19 +306,19 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
-          "latency_ms": 151,
+          "latency_ms": 129,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8",
-          "latency_ms": 482,
+          "url": "http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 478,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 496,
+          "url": "http://101.66.198.104:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 483,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -333,19 +333,19 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-          "latency_ms": 144,
+          "latency_ms": 133,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
           "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009",
-          "latency_ms": 192,
+          "latency_ms": 187,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 405,
+          "url": "http://101.66.199.59:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 490,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -359,22 +359,22 @@
       "tvg_name": "CCTV4",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/cctv4hd.m3u8",
-          "latency_ms": 145,
+          "url": "http://192.151.150.154/live/cctv4k.m3u8",
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 186,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 496,
+          "url": "http://120.76.248.139/live/bfgd/4200000063.m3u8",
+          "latency_ms": 492,
           "resolution": "",
-          "source": "best-fan-cn-cctv"
+          "source": "imdazui-cn"
         }
       ]
     },
@@ -386,20 +386,14 @@
       "tvg_name": "CCTV4",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/cctv4k.m3u8",
-          "latency_ms": 146,
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009",
+          "latency_ms": 183,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
           "url": "http://198.204.228.26/live/cctv4k.m3u8",
-          "latency_ms": 150,
-          "resolution": "",
-          "source": "best-fan-cn-cctv"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009",
-          "latency_ms": 188,
+          "latency_ms": 897,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -413,22 +407,22 @@
       "tvg_name": "CCTV5",
       "streams": [
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 479,
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009",
+          "latency_ms": 181,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8",
+          "url": "http://183.11.239.36:808/hls/93/index.m3u8",
+          "latency_ms": 475,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
           "latency_ms": 487,
           "resolution": "",
           "source": "best-fan-cn-cctv"
-        },
-        {
-          "url": "http://120.76.248.139/live/bfgd/4200000064.m3u8",
-          "latency_ms": 616,
-          "resolution": "",
-          "source": "imdazui-cn"
         }
       ]
     },
@@ -440,22 +434,22 @@
       "tvg_name": "CCTV5",
       "streams": [
         {
-          "url": "http://173.208.234.146/live/cctv5p.m3u8",
-          "latency_ms": 151,
+          "url": "http://107.150.60.122/live/cctv5p.m3u8",
+          "latency_ms": 131,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
           "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
-          "latency_ms": 188,
+          "latency_ms": 182,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8",
-          "latency_ms": 388,
+          "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+          "latency_ms": 493,
           "resolution": "",
-          "source": "best-fan-cn-cctv"
+          "source": "imdazui-cn"
         }
       ]
     },
@@ -468,19 +462,19 @@
       "streams": [
         {
           "url": "http://69.30.245.50/live/cctv6.m3u8",
-          "latency_ms": 144,
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd",
-          "latency_ms": 225,
+          "url": "http://101.66.198.56:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 490,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://104.152.209.49:8181/720p/cctv6.m3u8",
-          "latency_ms": 317,
+          "url": "http://101.66.195.168:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 495,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         }
@@ -495,21 +489,21 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
-          "latency_ms": 151,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://173.208.234.146/live/cctv7.m3u8",
-          "latency_ms": 157,
+          "url": "http://101.66.198.56:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 479,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 419,
+          "url": "http://183.11.239.36:808/hls/25/index.m3u8",
+          "latency_ms": 479,
           "resolution": "",
-          "source": "best-fan-cn-cctv"
+          "source": "imdazui-cn"
         }
       ]
     },
@@ -522,21 +516,21 @@
       "streams": [
         {
           "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
-          "latency_ms": 149,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8",
-          "latency_ms": 468,
+          "url": "http://101.66.195.168:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 490,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://183.11.239.36:808/hls/96/index.m3u8",
-          "latency_ms": 497,
+          "url": "http://101.66.198.56:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 491,
           "resolution": "",
-          "source": "imdazui-cn"
+          "source": "best-fan-cn-cctv"
         }
       ]
     },
@@ -548,16 +542,22 @@
       "tvg_name": "CCTV9",
       "streams": [
         {
-          "url": "http://173.208.234.146/live/cctv9.m3u8",
-          "latency_ms": 147,
+          "url": "http://183.11.239.36:808/hls/27/index.m3u8",
+          "latency_ms": 480,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://101.66.194.243:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 491,
           "resolution": "",
           "source": "best-fan-cn-cctv"
         },
         {
-          "url": "http://183.11.239.36:808/hls/27/index.m3u8",
-          "latency_ms": 628,
+          "url": "http://101.66.194.149:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 494,
           "resolution": "",
-          "source": "imdazui-cn"
+          "source": "best-fan-cn-cctv"
         }
       ]
     },
@@ -570,7 +570,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
-          "latency_ms": 188,
+          "latency_ms": 687,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -585,7 +585,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 685,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -600,7 +600,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
-          "latency_ms": 194,
+          "latency_ms": 185,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -615,7 +615,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
-          "latency_ms": 190,
+          "latency_ms": 687,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -630,7 +630,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 689,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -645,7 +645,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
-          "latency_ms": 191,
+          "latency_ms": 715,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -660,7 +660,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 693,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -675,7 +675,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 683,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -705,7 +705,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
-          "latency_ms": 190,
+          "latency_ms": 683,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -720,7 +720,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 683,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -735,7 +735,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
-          "latency_ms": 188,
+          "latency_ms": 692,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -750,7 +750,7 @@
       "streams": [
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
-          "latency_ms": 119,
+          "latency_ms": 682,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -765,13 +765,13 @@
       "streams": [
         {
           "url": "http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8",
-          "latency_ms": 1420,
+          "latency_ms": 1403,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8",
-          "latency_ms": 1714,
+          "latency_ms": 1701,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -785,20 +785,20 @@
       "tvg_name": "东南卫视",
       "streams": [
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 483,
+          "url": "http://101.66.198.154:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 488,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.194.243:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 488,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://61.138.99.166:10080/hls/88/index.m3u8",
-          "latency_ms": 524,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://124.228.160.201:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 551,
+          "latency_ms": 525,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -812,20 +812,20 @@
       "tvg_name": "东方卫视",
       "streams": [
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 480,
+          "url": "http://173.208.212.130:8181/1080p/dfwshd.m3u8",
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 495,
+          "url": "http://173.208.212.130:8181/1080p/dfws4k.m3u8",
+          "latency_ms": 134,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.228.160.201:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 531,
+          "url": "http://101.66.194.243:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 491,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -839,20 +839,20 @@
       "tvg_name": "云南卫视",
       "streams": [
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 472,
+          "url": "http://192.151.150.154/live/ynwshd.m3u8",
+          "latency_ms": 127,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 501,
+          "url": "http://198.204.228.26/live/ynwshd.m3u8",
+          "latency_ms": 131,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 522,
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
+          "latency_ms": 201,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -867,19 +867,19 @@
       "streams": [
         {
           "url": "http://192.151.150.154/live/btws.m3u8",
-          "latency_ms": 140,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://107.150.60.122/live/btws.m3u8",
-          "latency_ms": 155,
+          "latency_ms": 127,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "latency_ms": 188,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws",
+          "latency_ms": 201,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -893,20 +893,20 @@
       "tvg_name": "内蒙古卫视",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/nmgws.m3u8",
-          "latency_ms": 143,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://198.204.228.26/live/nmgws.m3u8",
-          "latency_ms": 147,
+          "url": "http://192.151.150.154/live/nmgws.m3u8",
+          "latency_ms": 132,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009",
-          "latency_ms": 192,
+          "latency_ms": 187,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 514,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -920,20 +920,20 @@
       "tvg_name": "北京卫视",
       "streams": [
         {
-          "url": "http://198.204.228.26/live/bjwshd.m3u8",
-          "latency_ms": 142,
+          "url": "http://101.66.198.56:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 491,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://173.208.212.130:8181/720p/bjwshd.m3u8",
-          "latency_ms": 151,
+          "url": "http://101.66.198.104:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 493,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/faacts/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 408,
+          "url": "http://101.66.194.243:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 498,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -947,20 +947,20 @@
       "tvg_name": "吉林卫视",
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
-          "latency_ms": 188,
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
+          "latency_ms": 195,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 474,
+          "url": "http://101.66.198.56:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 484,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 494,
+          "url": "http://101.66.195.168:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 486,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -974,20 +974,20 @@
       "tvg_name": "四川卫视",
       "streams": [
         {
-          "url": "http://173.208.212.130:8181/720p/scws4k.m3u8",
-          "latency_ms": 142,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
           "url": "http://107.150.60.122/live/scwshd.m3u8",
-          "latency_ms": 144,
+          "latency_ms": 133,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://107.150.60.122/live/scws4k.m3u8",
-          "latency_ms": 144,
+          "url": "http://173.208.212.130:8181/720p/scws4k.m3u8",
+          "latency_ms": 134,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://198.204.228.26/live/scws4k.m3u8",
+          "latency_ms": 134,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1001,20 +1001,20 @@
       "tvg_name": "天津卫视",
       "streams": [
         {
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd",
-          "latency_ms": 230,
+          "url": "http://45.192.97.170:8880/play/265900.m3u8",
+          "latency_ms": 1118,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 471,
+          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8",
+          "latency_ms": 1119,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 522,
+          "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8",
+          "latency_ms": 1355,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1029,19 +1029,19 @@
       "streams": [
         {
           "url": "http://107.150.60.122/live/nxws.m3u8",
-          "latency_ms": 143,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws",
-          "latency_ms": 215,
+          "latency_ms": 194,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://111.61.236.247:9081/hls/51/index.m3u8",
-          "latency_ms": 422,
+          "url": "http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 491,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1056,19 +1056,19 @@
       "streams": [
         {
           "url": "http://198.204.228.26/live/ahwshd.m3u8",
-          "latency_ms": 143,
+          "latency_ms": 127,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqbv/ahwshd.m3u8?auth=test20251009",
-          "latency_ms": 188,
+          "url": "http://107.150.60.122/live/ahwshd.m3u8",
+          "latency_ms": 127,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://36.136.38.87:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 501,
+          "url": "http://101.66.194.149:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 484,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1082,20 +1082,20 @@
       "tvg_name": "山东卫视",
       "streams": [
         {
-          "url": "http://36.136.38.87:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 517,
+          "url": "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 478,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
-          "latency_ms": 939,
+          "url": "http://101.66.194.243:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 494,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://45.192.97.170:8880/play/265897.m3u8",
-          "latency_ms": 1108,
+          "url": "http://101.66.199.59:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 496,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1109,20 +1109,20 @@
       "tvg_name": "山西卫视",
       "streams": [
         {
-          "url": "http://192.151.150.154/live/sxwshd.m3u8",
-          "latency_ms": 145,
+          "url": "http://107.150.60.122/live/sxwshd.m3u8",
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://198.204.228.26/live/sxwshd.m3u8",
-          "latency_ms": 148,
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
+          "latency_ms": 193,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 484,
+          "url": "http://101.66.198.154:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 485,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1136,20 +1136,20 @@
       "tvg_name": "广东卫视",
       "streams": [
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 482,
+          "url": "http://198.204.228.26/live/gdwshd.m3u8",
+          "latency_ms": 132,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.228.160.201:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 507,
+          "url": "http://101.66.198.56:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 495,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://112.99.193.34:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 616,
+          "url": "http://101.66.194.243:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 537,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1163,14 +1163,20 @@
       "tvg_name": "广西卫视",
       "streams": [
         {
-          "url": "http://119.39.9.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 485,
+          "url": "http://173.208.212.130:8181/720p/gxwshd.m3u8",
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 491,
+          "url": "http://101.66.195.168:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 475,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://101.66.198.104:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 493,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1185,55 +1191,19 @@
       "streams": [
         {
           "url": "http://stream2.jlntv.cn/jlyb/sd/live.m3u8",
-          "latency_ms": 1506,
+          "latency_ms": 1150,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
-          "latency_ms": 1927,
+          "latency_ms": 2274,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://srs.iyb983.cn/video/CYS/index.m3u8",
-          "latency_ms": 1960,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        }
-      ]
-    },
-    {
-      "name": "新疆卫视",
-      "category": "卫视频道",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/新疆卫视.png",
-      "tvg_id": "",
-      "tvg_name": "新疆卫视",
-      "streams": [
-        {
-          "url": "http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 509,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8",
-          "latency_ms": 1117,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        }
-      ]
-    },
-    {
-      "name": "星空卫视",
-      "category": "卫视频道",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/星空卫视.png",
-      "tvg_id": "",
-      "tvg_name": "星空卫视",
-      "streams": [
-        {
-          "url": "http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 682,
+          "latency_ms": 2292,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1247,20 +1217,14 @@
       "tvg_name": "江苏卫视",
       "streams": [
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 488,
+          "url": "http://101.66.198.56:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 491,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 505,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://36.136.38.87:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 508,
+          "url": "http://101.66.198.104:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 495,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1274,20 +1238,8 @@
       "tvg_name": "江西卫视",
       "streams": [
         {
-          "url": "http://173.208.212.130:8181/1080p/jxwshd.m3u8",
-          "latency_ms": 144,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://124.90.45.52:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 484,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 494,
+          "url": "http://101.66.199.59:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 517,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1301,20 +1253,20 @@
       "tvg_name": "河北卫视",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/hewshd.m3u8",
-          "latency_ms": 146,
+          "url": "http://gd.109926.xyz:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 493,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 488,
+          "url": "http://101.66.194.243:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 494,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://219.147.245.238:25480/newlive/live/hls/93/live.m3u8",
-          "latency_ms": 613,
+          "url": "http://101.66.195.168:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 502,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1328,20 +1280,20 @@
       "tvg_name": "河南卫视",
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
-          "latency_ms": 190,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 494,
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009",
+          "latency_ms": 181,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 503,
+          "latency_ms": 492,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1",
+          "latency_ms": 510,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1355,20 +1307,20 @@
       "tvg_name": "浙江卫视",
       "streams": [
         {
-          "url": "http://173.208.212.130:8181/720p/zjwshd.m3u8",
-          "latency_ms": 149,
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/zjws4k.m3u8?auth=test20251009",
+          "latency_ms": 190,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 486,
+          "url": "https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8",
+          "latency_ms": 398,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://36.136.38.87:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 503,
+          "url": "http://101.66.195.168:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 482,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1383,19 +1335,19 @@
       "streams": [
         {
           "url": "http://61.138.99.166:10080/hls/99/index.m3u8",
-          "latency_ms": 509,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
-          "latency_ms": 548,
+          "latency_ms": 515,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://45.192.97.170:8880/play/265889.m3u8",
-          "latency_ms": 2194,
+          "latency_ms": 1226,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
+          "latency_ms": 1295,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1409,20 +1361,20 @@
       "tvg_name": "深圳卫视",
       "streams": [
         {
-          "url": "http://198.204.228.26/live/szwshd.m3u8",
-          "latency_ms": 143,
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
+          "latency_ms": 197,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://107.150.60.122/live/szwshd.m3u8",
-          "latency_ms": 143,
+          "url": "http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 482,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "url": "http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 492,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1436,20 +1388,20 @@
       "tvg_name": "湖北卫视",
       "streams": [
         {
-          "url": "http://173.208.212.130:8181/1080p/hbwshd.m3u8",
-          "latency_ms": 144,
+          "url": "http://101.66.195.168:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 483,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "latency_ms": 481,
+          "url": "http://101.66.198.56:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 484,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 501,
+          "url": "http://101.66.198.154:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 497,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1463,20 +1415,20 @@
       "tvg_name": "湖南卫视",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/hnwshd.m3u8",
-          "latency_ms": 142,
+          "url": "http://173.208.212.130:8181/1080p/hnws.m3u8",
+          "latency_ms": 131,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://173.208.212.130:8181/1080p/hnwshd.m3u8",
-          "latency_ms": 142,
+          "url": "http://192.151.150.154/live/hnws4k.m3u8",
+          "latency_ms": 136,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://198.204.228.26/live/hnwshd.m3u8",
-          "latency_ms": 144,
+          "url": "http://101.66.198.56:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 480,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1490,20 +1442,20 @@
       "tvg_name": "甘肃卫视",
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
-          "latency_ms": 192,
+          "url": "http://192.151.150.154/live/gswshd.m3u8",
+          "latency_ms": 128,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://173.208.212.130:8181/720p/gswshd.m3u8",
+          "latency_ms": 128,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
           "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
-          "latency_ms": 215,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 496,
+          "latency_ms": 195,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1517,20 +1469,20 @@
       "tvg_name": "西藏卫视",
       "streams": [
         {
-          "url": "http://192.151.150.154/live/xzws.m3u8",
-          "latency_ms": 142,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
           "url": "http://107.150.60.122/live/xzws.m3u8",
-          "latency_ms": 143,
+          "latency_ms": 127,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub",
-          "latency_ms": 187,
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws",
+          "latency_ms": 193,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8",
+          "latency_ms": 1447,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1544,20 +1496,20 @@
       "tvg_name": "贵州卫视",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/gzwshd.m3u8",
-          "latency_ms": 146,
+          "url": "http://101.66.194.243:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 490,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub",
-          "latency_ms": 195,
+          "url": "http://101.66.198.154:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 492,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 500,
+          "url": "http://198.204.228.26/live/gzwshd.m3u8",
+          "latency_ms": 866,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1571,20 +1523,20 @@
       "tvg_name": "辽宁卫视",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/lnwshd.m3u8",
-          "latency_ms": 143,
+          "url": "http://101.66.194.243:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 496,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://198.204.228.26/live/lnwshd.m3u8",
-          "latency_ms": 144,
+          "url": "http://101.66.195.168:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 501,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 403,
+          "url": "http://101.66.199.59:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 503,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1598,14 +1550,20 @@
       "tvg_name": "重庆卫视",
       "streams": [
         {
-          "url": "http://124.90.45.52:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 477,
+          "url": "http://107.150.60.122/live/cqwshd.m3u8",
+          "latency_ms": 129,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://112.99.193.34:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 611,
+          "url": "http://173.208.212.130:8181/1080p/cqwshd.m3u8",
+          "latency_ms": 129,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cqwshd.m3u8?auth=test20251009",
+          "latency_ms": 183,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1619,20 +1577,20 @@
       "tvg_name": "陕西卫视",
       "streams": [
         {
+          "url": "http://173.208.212.130:8181/1080p/snwshd.m3u8",
+          "latency_ms": 128,
+          "resolution": "",
+          "source": "best-fan-cn-province"
+        },
+        {
           "url": "http://192.151.150.154/live/snwshd.m3u8",
-          "latency_ms": 143,
+          "latency_ms": 130,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://107.150.60.122/live/snwshd.m3u8",
-          "latency_ms": 147,
-          "resolution": "",
-          "source": "best-fan-cn-province"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub",
-          "latency_ms": 189,
+          "url": "http://198.204.228.26/live/snwshd.m3u8",
+          "latency_ms": 136,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1647,19 +1605,19 @@
       "streams": [
         {
           "url": "http://192.151.150.154/live/qhws.m3u8",
-          "latency_ms": 142,
+          "latency_ms": 129,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://198.204.228.26/live/qhws.m3u8",
-          "latency_ms": 143,
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009",
+          "latency_ms": 184,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://107.150.60.122/live/qhws.m3u8",
-          "latency_ms": 145,
+          "url": "http://112.27.5.218:9901/tsfile/live/faacts/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "latency_ms": 429,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1673,20 +1631,20 @@
       "tvg_name": "黑龙江卫视",
       "streams": [
         {
-          "url": "http://107.150.60.122/live/hljwshd.m3u8",
-          "latency_ms": 142,
+          "url": "http://101.66.198.104:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 488,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
-          "latency_ms": 156,
+          "url": "http://101.66.194.243:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 489,
           "resolution": "",
           "source": "best-fan-cn-province"
         },
         {
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
-          "latency_ms": 220,
+          "url": "http://101.66.194.149:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "latency_ms": 494,
           "resolution": "",
           "source": "best-fan-cn-province"
         }
@@ -1701,7 +1659,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=352&token=20230326xflvzc",
-          "latency_ms": 1099,
+          "latency_ms": 1081,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1716,7 +1674,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=354&token=20230326xflvzc",
-          "latency_ms": 1122,
+          "latency_ms": 1103,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1731,7 +1689,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/df/sd/live.m3u8",
-          "latency_ms": 1777,
+          "latency_ms": 932,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1746,7 +1704,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/dl/sd/live.m3u8",
-          "latency_ms": 713,
+          "latency_ms": 909,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1761,7 +1719,7 @@
       "streams": [
         {
           "url": "http://stream10.jlntv.cn/huadian/sd/live.m3u8",
-          "latency_ms": 953,
+          "latency_ms": 864,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1776,7 +1734,7 @@
       "streams": [
         {
           "url": "http://stream10.jlntv.cn/yongji/sd/live.m3u8",
-          "latency_ms": 666,
+          "latency_ms": 1021,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1791,7 +1749,7 @@
       "streams": [
         {
           "url": "http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8",
-          "latency_ms": 790,
+          "latency_ms": 822,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1806,7 +1764,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
-          "latency_ms": 697,
+          "latency_ms": 1114,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1821,7 +1779,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/baishan2/playlist.m3u8",
-          "latency_ms": 849,
+          "latency_ms": 960,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1836,7 +1794,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8",
-          "latency_ms": 681,
+          "latency_ms": 862,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1851,7 +1809,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8",
-          "latency_ms": 889,
+          "latency_ms": 1206,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1866,7 +1824,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/cbstv/sd/live.m3u8",
-          "latency_ms": 1012,
+          "latency_ms": 1100,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1881,7 +1839,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/jytv/sd/live.m3u8",
-          "latency_ms": 2045,
+          "latency_ms": 1264,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1896,7 +1854,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/ljtv/sd/live.m3u8",
-          "latency_ms": 993,
+          "latency_ms": 1209,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1911,7 +1869,7 @@
       "streams": [
         {
           "url": "http://ocj2.kksmg.com/ocj1/ocj1.m3u8",
-          "latency_ms": 1175,
+          "latency_ms": 3864,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1926,7 +1884,7 @@
       "streams": [
         {
           "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
-          "latency_ms": 881,
+          "latency_ms": 1054,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1941,7 +1899,7 @@
       "streams": [
         {
           "url": "http://live2.gatv.com.cn:86/live/WS.m3u8",
-          "latency_ms": 1249,
+          "latency_ms": 1223,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1963,6 +1921,21 @@
       ]
     },
     {
+      "name": "四川科教",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
+          "latency_ms": 805,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
       "name": "四川营山电视台",
       "category": "地方频道",
       "logo": "",
@@ -1971,7 +1944,7 @@
       "streams": [
         {
           "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
-          "latency_ms": 1322,
+          "latency_ms": 1189,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -1986,7 +1959,7 @@
       "streams": [
         {
           "url": "http://live.schstv.com:90/live/xwzh.m3u8",
-          "latency_ms": 914,
+          "latency_ms": 1086,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2001,7 +1974,7 @@
       "streams": [
         {
           "url": "http://www.guzhenm.com:7004/hls/hd-live.m3u8",
-          "latency_ms": 870,
+          "latency_ms": 613,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2016,7 +1989,7 @@
       "streams": [
         {
           "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
-          "latency_ms": 859,
+          "latency_ms": 705,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2031,7 +2004,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=582&token=20230218htjgzi",
-          "latency_ms": 1393,
+          "latency_ms": 1149,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2046,7 +2019,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=583&token=20230218htjgzi",
-          "latency_ms": 1171,
+          "latency_ms": 1156,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2061,7 +2034,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=586&token=20230218htjgzi",
-          "latency_ms": 1346,
+          "latency_ms": 1156,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2076,7 +2049,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=584&token=20230218htjgzi",
-          "latency_ms": 1162,
+          "latency_ms": 1105,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2091,7 +2064,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=581&token=20230218htjgzi",
-          "latency_ms": 1150,
+          "latency_ms": 1160,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2106,7 +2079,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=585&token=20230218htjgzi",
-          "latency_ms": 1144,
+          "latency_ms": 1086,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2121,7 +2094,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=588&token=20230218htjgzi",
-          "latency_ms": 1197,
+          "latency_ms": 1156,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2136,22 +2109,7 @@
       "streams": [
         {
           "url": "http://api2.52tb.xyz/info?id=587&token=20230218htjgzi",
-          "latency_ms": 1206,
-          "resolution": "",
-          "source": "imdazui-cn"
-        }
-      ]
-    },
-    {
-      "name": "山西 怀仁综合",
-      "category": "地方频道",
-      "logo": "",
-      "tvg_id": "",
-      "tvg_name": "",
-      "streams": [
-        {
-          "url": "http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8",
-          "latency_ms": 2279,
+          "latency_ms": 1141,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2166,7 +2124,7 @@
       "streams": [
         {
           "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7",
-          "latency_ms": 1103,
+          "latency_ms": 1018,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2181,7 +2139,7 @@
       "streams": [
         {
           "url": "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230",
-          "latency_ms": 1224,
+          "latency_ms": 1077,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2196,7 +2154,7 @@
       "streams": [
         {
           "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86",
-          "latency_ms": 1149,
+          "latency_ms": 977,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2211,7 +2169,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8",
-          "latency_ms": 1175,
+          "latency_ms": 1639,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2226,7 +2184,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8",
-          "latency_ms": 1125,
+          "latency_ms": 1632,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2241,7 +2199,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8",
-          "latency_ms": 1165,
+          "latency_ms": 1644,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2256,7 +2214,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8",
-          "latency_ms": 1117,
+          "latency_ms": 1696,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2271,7 +2229,7 @@
       "streams": [
         {
           "url": "http://live.xysrmt.cn/xwzh/sd/live.m3u8",
-          "latency_ms": 1048,
+          "latency_ms": 667,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2286,7 +2244,7 @@
       "streams": [
         {
           "url": "http://live.xysrmt.cn/shpd/sd/live.m3u8",
-          "latency_ms": 997,
+          "latency_ms": 765,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2301,7 +2259,7 @@
       "streams": [
         {
           "url": "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8",
-          "latency_ms": 1004,
+          "latency_ms": 984,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2316,7 +2274,7 @@
       "streams": [
         {
           "url": "http://stream.jmtv.com.cn/ngpd/sd/live.m3u8",
-          "latency_ms": 536,
+          "latency_ms": 521,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2331,7 +2289,7 @@
       "streams": [
         {
           "url": "http://stream.jmtv.com.cn/ggsh/sd/live.m3u8",
-          "latency_ms": 510,
+          "latency_ms": 536,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2346,7 +2304,37 @@
       "streams": [
         {
           "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
-          "latency_ms": 1339,
+          "latency_ms": 533,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河北衡山",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8",
+          "latency_ms": 852,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "河南鹤岗新闻综合",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8",
+          "latency_ms": 1738,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2361,7 +2349,7 @@
       "streams": [
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
-          "latency_ms": 485,
+          "latency_ms": 689,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2376,7 +2364,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-          "latency_ms": 849,
+          "latency_ms": 862,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2391,7 +2379,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
-          "latency_ms": 1083,
+          "latency_ms": 1134,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2406,7 +2394,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-          "latency_ms": 956,
+          "latency_ms": 684,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2421,7 +2409,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-          "latency_ms": 726,
+          "latency_ms": 831,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2436,7 +2424,7 @@
       "streams": [
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-          "latency_ms": 639,
+          "latency_ms": 605,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2451,7 +2439,7 @@
       "streams": [
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-          "latency_ms": 710,
+          "latency_ms": 445,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2466,7 +2454,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8",
-          "latency_ms": 710,
+          "latency_ms": 641,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2481,7 +2469,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-          "latency_ms": 705,
+          "latency_ms": 867,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2496,7 +2484,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8",
-          "latency_ms": 1826,
+          "latency_ms": 1198,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2511,7 +2499,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8",
-          "latency_ms": 1956,
+          "latency_ms": 1233,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2526,13 +2514,13 @@
       "streams": [
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
-          "latency_ms": 630,
+          "latency_ms": 652,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-          "latency_ms": 850,
+          "latency_ms": 792,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2547,7 +2535,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-          "latency_ms": 707,
+          "latency_ms": 910,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2562,7 +2550,7 @@
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1099.m3u8",
-          "latency_ms": 1419,
+          "latency_ms": 1372,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2577,7 +2565,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
-          "latency_ms": 1262,
+          "latency_ms": 693,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2592,7 +2580,7 @@
       "streams": [
         {
           "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
-          "latency_ms": 1332,
+          "latency_ms": 1326,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2607,7 +2595,7 @@
       "streams": [
         {
           "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
-          "latency_ms": 1287,
+          "latency_ms": 1303,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2622,7 +2610,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
-          "latency_ms": 1151,
+          "latency_ms": 2946,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2637,7 +2625,7 @@
       "streams": [
         {
           "url": "http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8",
-          "latency_ms": 73,
+          "latency_ms": 88,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2652,7 +2640,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8",
-          "latency_ms": 1624,
+          "latency_ms": 1231,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2667,13 +2655,13 @@
       "streams": [
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
-          "latency_ms": 691,
+          "latency_ms": 505,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
-          "latency_ms": 826,
+          "latency_ms": 738,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2688,7 +2676,7 @@
       "streams": [
         {
           "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8",
-          "latency_ms": 811,
+          "latency_ms": 755,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2703,7 +2691,52 @@
       "streams": [
         {
           "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
-          "latency_ms": 852,
+          "latency_ms": 863,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州少儿",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "latency_ms": 2179,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州新闻",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "latency_ms": 1025,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "福建福州生活",
+      "category": "地方频道",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+          "latency_ms": 1127,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2718,7 +2751,7 @@
       "streams": [
         {
           "url": "https://satellitepull.cnr.cn/live/wxlnzhgb/playlist.m3u8",
-          "latency_ms": 1695,
+          "latency_ms": 2073,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2733,7 +2766,7 @@
       "streams": [
         {
           "url": "https://satellitepull.cnr.cn/live/wxlnxcgb/playlist.m3u8",
-          "latency_ms": 1237,
+          "latency_ms": 1080,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2748,7 +2781,7 @@
       "streams": [
         {
           "url": "https://satellitepull.cnr.cn/live/wxlnjtgb/playlist.m3u8",
-          "latency_ms": 1347,
+          "latency_ms": 1619,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2763,7 +2796,7 @@
       "streams": [
         {
           "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8",
-          "latency_ms": 632,
+          "latency_ms": 609,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2778,7 +2811,7 @@
       "streams": [
         {
           "url": "https://satellitepull.cnr.cn/live/wxlnwygb/playlist.m3u8",
-          "latency_ms": 1824,
+          "latency_ms": 1603,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2793,7 +2826,7 @@
       "streams": [
         {
           "url": "https://satellitepull.cnr.cn/live/wxlnjjtb/playlist.m3u8",
-          "latency_ms": 1332,
+          "latency_ms": 1615,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2808,7 +2841,7 @@
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/273.m3u8",
-          "latency_ms": 1566,
+          "latency_ms": 341,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2823,24 +2856,9 @@
       "streams": [
         {
           "url": "http://120.76.248.139/live/bfgd/4200000168.m3u8",
-          "latency_ms": 611,
+          "latency_ms": 620,
           "resolution": "",
           "source": "imdazui-cn"
-        }
-      ]
-    },
-    {
-      "name": "Changsha News Channel",
-      "category": "国际频道",
-      "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
-      "tvg_id": "ChangshaNewsChannel.cn@SD",
-      "tvg_name": "",
-      "streams": [
-        {
-          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
-          "latency_ms": 3144,
-          "resolution": "",
-          "source": "iptv-org-cn"
         }
       ]
     },
@@ -2853,7 +2871,7 @@
       "streams": [
         {
           "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
-          "latency_ms": 674,
+          "latency_ms": 1223,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2868,7 +2886,7 @@
       "streams": [
         {
           "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
-          "latency_ms": 666,
+          "latency_ms": 1389,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2883,7 +2901,7 @@
       "streams": [
         {
           "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
-          "latency_ms": 1429,
+          "latency_ms": 2265,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2898,7 +2916,22 @@
       "streams": [
         {
           "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
-          "latency_ms": 734,
+          "latency_ms": 729,
+          "resolution": "",
+          "source": "iptv-org-cn"
+        }
+      ]
+    },
+    {
+      "name": "Harbin Comprehensive News Channel",
+      "category": "国际频道",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "tvg_id": "HarbinComprehensiveNewsChannel.cn@SD",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
+          "latency_ms": 688,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2913,7 +2946,7 @@
       "streams": [
         {
           "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
-          "latency_ms": 1626,
+          "latency_ms": 1616,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2928,7 +2961,7 @@
       "streams": [
         {
           "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-          "latency_ms": 1207,
+          "latency_ms": 1464,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2943,7 +2976,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-          "latency_ms": 1357,
+          "latency_ms": 1334,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -2958,7 +2991,7 @@
       "streams": [
         {
           "url": "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
-          "latency_ms": 1140,
+          "latency_ms": 1420,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2973,7 +3006,7 @@
       "streams": [
         {
           "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
-          "latency_ms": 2241,
+          "latency_ms": 2684,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -2988,7 +3021,7 @@
       "streams": [
         {
           "url": "http://60.222.246.220:19433/hls1.m3u8",
-          "latency_ms": 793,
+          "latency_ms": 835,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3003,7 +3036,7 @@
       "streams": [
         {
           "url": "http://125.65.94.91:12351/live",
-          "latency_ms": 563,
+          "latency_ms": 557,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3018,7 +3051,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?",
-          "latency_ms": 528,
+          "latency_ms": 596,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3033,13 +3066,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
-          "latency_ms": 523,
+          "latency_ms": 3636,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
-          "latency_ms": 1223,
+          "latency_ms": 3655,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3054,13 +3087,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed",
-          "latency_ms": 1133,
+          "latency_ms": 3654,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
-          "latency_ms": 1155,
+          "latency_ms": 4434,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3075,13 +3108,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
-          "latency_ms": 1058,
+          "latency_ms": 3648,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
-          "latency_ms": 1126,
+          "latency_ms": 3656,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3096,7 +3129,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?",
-          "latency_ms": 1099,
+          "latency_ms": 3640,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3111,7 +3144,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/df/sd/live.m3u8?zjild",
-          "latency_ms": 1514,
+          "latency_ms": 1543,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3126,7 +3159,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
-          "latency_ms": 939,
+          "latency_ms": 1006,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3141,7 +3174,7 @@
       "streams": [
         {
           "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
-          "latency_ms": 1820,
+          "latency_ms": 1540,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3156,7 +3189,7 @@
       "streams": [
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-          "latency_ms": 855,
+          "latency_ms": 863,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3170,14 +3203,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://175.155.106.72:89/live1/live1.m3u8?zsicd",
-          "latency_ms": 520,
+          "url": "http://175.155.106.72:89/live1/live1.m3u8",
+          "latency_ms": 523,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://175.155.106.72:89/live1/live1.m3u8",
-          "latency_ms": 521,
+          "url": "http://175.155.106.72:89/live1/live1.m3u8?zsicd",
+          "latency_ms": 535,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3191,14 +3224,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8",
-          "latency_ms": 1047,
+          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild",
+          "latency_ms": 1065,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild",
-          "latency_ms": 1063,
+          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8",
+          "latency_ms": 1080,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3213,7 +3246,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
-          "latency_ms": 3621,
+          "latency_ms": 1139,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3228,7 +3261,7 @@
       "streams": [
         {
           "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
-          "latency_ms": 740,
+          "latency_ms": 764,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3243,7 +3276,7 @@
       "streams": [
         {
           "url": "http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8",
-          "latency_ms": 1048,
+          "latency_ms": 1262,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3258,7 +3291,7 @@
       "streams": [
         {
           "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
-          "latency_ms": 883,
+          "latency_ms": 929,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3273,7 +3306,7 @@
       "streams": [
         {
           "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
-          "latency_ms": 1578,
+          "latency_ms": 1731,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3288,7 +3321,7 @@
       "streams": [
         {
           "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
-          "latency_ms": 1517,
+          "latency_ms": 2231,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3303,7 +3336,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed",
-          "latency_ms": 3601,
+          "latency_ms": 1287,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3317,20 +3350,20 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
-          "latency_ms": 3635,
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "latency_ms": 1346,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
-          "latency_ms": 3686,
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+          "latency_ms": 1358,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
-          "latency_ms": 3855,
+          "latency_ms": 1510,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3345,7 +3378,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
-          "latency_ms": 3794,
+          "latency_ms": 1459,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3360,7 +3393,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8",
-          "latency_ms": 3790,
+          "latency_ms": 1456,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3375,7 +3408,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
-          "latency_ms": 3838,
+          "latency_ms": 1441,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3390,7 +3423,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
-          "latency_ms": 3744,
+          "latency_ms": 1425,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3405,7 +3438,7 @@
       "streams": [
         {
           "url": "https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8",
-          "latency_ms": 1186,
+          "latency_ms": 2312,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3420,7 +3453,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?",
-          "latency_ms": 850,
+          "latency_ms": 779,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3435,13 +3468,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
-          "latency_ms": 781,
+          "latency_ms": 691,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
-          "latency_ms": 863,
+          "latency_ms": 786,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3456,7 +3489,7 @@
       "streams": [
         {
           "url": "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
-          "latency_ms": 1603,
+          "latency_ms": 3281,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3470,14 +3503,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://file.yizu.tv/nmip-media/channellive/channel106606/playlist.m3u8",
-          "latency_ms": 811,
+          "url": "http://file.yizu.tv/nmip-media/channellive/channel106606/playlist.m3u8?zsicd",
+          "latency_ms": 798,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://file.yizu.tv/nmip-media/channellive/channel106606/playlist.m3u8?zsicd",
-          "latency_ms": 833,
+          "url": "http://file.yizu.tv/nmip-media/channellive/channel106606/playlist.m3u8",
+          "latency_ms": 813,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3492,13 +3525,13 @@
       "streams": [
         {
           "url": "http://file.yizu.tv/nmip-media/channellive/channel107323/playlist.m3u8?zsicd",
-          "latency_ms": 754,
+          "latency_ms": 706,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://file.yizu.tv/nmip-media/channellive/channel107323/playlist.m3u8",
-          "latency_ms": 757,
+          "latency_ms": 789,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3513,7 +3546,7 @@
       "streams": [
         {
           "url": "http://hls.nntv.cn/nnlive/WLSH_24.m3u8",
-          "latency_ms": 1089,
+          "latency_ms": 1198,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3527,14 +3560,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
-          "latency_ms": 1763,
+          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8",
+          "latency_ms": 1017,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8",
-          "latency_ms": 1783,
+          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
+          "latency_ms": 1045,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3548,14 +3581,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild",
-          "latency_ms": 1912,
+          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8",
+          "latency_ms": 1048,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8",
-          "latency_ms": 1967,
+          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild",
+          "latency_ms": 1070,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3570,13 +3603,13 @@
       "streams": [
         {
           "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
-          "latency_ms": 1539,
+          "latency_ms": 1822,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8",
-          "latency_ms": 1612,
+          "latency_ms": 1838,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3591,7 +3624,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?zjiangsd",
-          "latency_ms": 814,
+          "latency_ms": 2910,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3606,7 +3639,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8?zjiangsd",
-          "latency_ms": 884,
+          "latency_ms": 2995,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3621,7 +3654,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8?zjiangsd",
-          "latency_ms": 897,
+          "latency_ms": 3076,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3636,7 +3669,7 @@
       "streams": [
         {
           "url": "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?zjiangsd",
-          "latency_ms": 894,
+          "latency_ms": 3016,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3651,7 +3684,7 @@
       "streams": [
         {
           "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd",
-          "latency_ms": 695,
+          "latency_ms": 575,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3666,7 +3699,7 @@
       "streams": [
         {
           "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8",
-          "latency_ms": 647,
+          "latency_ms": 646,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3681,7 +3714,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?",
-          "latency_ms": 543,
+          "latency_ms": 2831,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3696,7 +3729,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
-          "latency_ms": 550,
+          "latency_ms": 2805,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3711,7 +3744,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?",
-          "latency_ms": 966,
+          "latency_ms": 2718,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3725,14 +3758,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed",
-          "latency_ms": 835,
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
+          "latency_ms": 2712,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
-          "latency_ms": 1017,
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed",
+          "latency_ms": 2712,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3747,7 +3780,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?",
-          "latency_ms": 1946,
+          "latency_ms": 537,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3762,13 +3795,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed",
-          "latency_ms": 968,
+          "latency_ms": 2745,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
-          "latency_ms": 1729,
+          "latency_ms": 2771,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3783,7 +3816,7 @@
       "streams": [
         {
           "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
-          "latency_ms": 987,
+          "latency_ms": 1324,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3798,7 +3831,7 @@
       "streams": [
         {
           "url": "http://live1.gatv.com.cn:85/live/XWZH.m3u8",
-          "latency_ms": 1784,
+          "latency_ms": 1288,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3813,7 +3846,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
-          "latency_ms": 990,
+          "latency_ms": 2121,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3828,7 +3861,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?",
-          "latency_ms": 1160,
+          "latency_ms": 999,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3843,7 +3876,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
-          "latency_ms": 1164,
+          "latency_ms": 995,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3858,7 +3891,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?",
-          "latency_ms": 1120,
+          "latency_ms": 1012,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3873,7 +3906,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8",
-          "latency_ms": 1145,
+          "latency_ms": 896,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3888,7 +3921,7 @@
       "streams": [
         {
           "url": "http://stream3.huaihai.tv/xz4t/sd/live.m3u8",
-          "latency_ms": 718,
+          "latency_ms": 661,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3903,7 +3936,7 @@
       "streams": [
         {
           "url": "http://stream3.huaihai.tv/xz3t/sd/live.m3u8",
-          "latency_ms": 657,
+          "latency_ms": 589,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3918,7 +3951,7 @@
       "streams": [
         {
           "url": "http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8",
-          "latency_ms": 650,
+          "latency_ms": 579,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3933,7 +3966,7 @@
       "streams": [
         {
           "url": "http://stream3.huaihai.tv/xz2t/sd/live.m3u8",
-          "latency_ms": 665,
+          "latency_ms": 648,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3948,13 +3981,28 @@
       "streams": [
         {
           "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8?zjild",
-          "latency_ms": 1312,
+          "latency_ms": 1305,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
-          "latency_ms": 1327,
+          "latency_ms": 1347,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "怀仁综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8?zshanxd",
+          "latency_ms": 1986,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3969,13 +4017,13 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild",
-          "latency_ms": 904,
+          "latency_ms": 983,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8",
-          "latency_ms": 958,
+          "latency_ms": 1038,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -3990,7 +4038,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
-          "latency_ms": 3663,
+          "latency_ms": 1087,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4005,7 +4053,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-          "latency_ms": 1822,
+          "latency_ms": 3120,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4020,7 +4068,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
-          "latency_ms": 2120,
+          "latency_ms": 3128,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4035,7 +4083,7 @@
       "streams": [
         {
           "url": "http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8",
-          "latency_ms": 1103,
+          "latency_ms": 1069,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4050,7 +4098,7 @@
       "streams": [
         {
           "url": "http://live.jinnews.com.cn/ggpd/sd/live.m3u8",
-          "latency_ms": 978,
+          "latency_ms": 999,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4065,7 +4113,7 @@
       "streams": [
         {
           "url": "http://live.jinnews.com.cn/xwzh/sd/live.m3u8",
-          "latency_ms": 988,
+          "latency_ms": 895,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4080,7 +4128,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?",
-          "latency_ms": 737,
+          "latency_ms": 2715,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4095,13 +4143,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed",
-          "latency_ms": 663,
+          "latency_ms": 2601,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
-          "latency_ms": 733,
+          "latency_ms": 2671,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4116,7 +4164,7 @@
       "streams": [
         {
           "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8",
-          "latency_ms": 597,
+          "latency_ms": 486,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4131,7 +4179,7 @@
       "streams": [
         {
           "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
-          "latency_ms": 1050,
+          "latency_ms": 1197,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4146,7 +4194,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/sytv2/sd/live.m3u8",
-          "latency_ms": 1562,
+          "latency_ms": 933,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4161,7 +4209,7 @@
       "streams": [
         {
           "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
-          "latency_ms": 1179,
+          "latency_ms": 854,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4176,7 +4224,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
-          "latency_ms": 529,
+          "latency_ms": 2004,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4191,7 +4239,7 @@
       "streams": [
         {
           "url": "http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8",
-          "latency_ms": 1091,
+          "latency_ms": 1084,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4205,14 +4253,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8",
-          "latency_ms": 990,
+          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild",
+          "latency_ms": 991,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild",
-          "latency_ms": 991,
+          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8",
+          "latency_ms": 1049,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4227,7 +4275,7 @@
       "streams": [
         {
           "url": "http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild",
-          "latency_ms": 1206,
+          "latency_ms": 1221,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4241,14 +4289,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
-          "latency_ms": 2581,
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
+          "latency_ms": 524,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
-          "latency_ms": 2598,
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
+          "latency_ms": 3539,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4263,7 +4311,7 @@
       "streams": [
         {
           "url": "http://live2.gatv.com.cn:86/live/WS.m3u8?zsicd",
-          "latency_ms": 817,
+          "latency_ms": 813,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4278,7 +4326,22 @@
       "streams": [
         {
           "url": "https://live.wjyanghu.com/live/CH1.m3u8",
-          "latency_ms": 1343,
+          "latency_ms": 1381,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "武进新闻频道",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd",
+          "latency_ms": 1366,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4293,7 +4356,7 @@
       "streams": [
         {
           "url": "https://live.wjyanghu.com/live/CH2.m3u8",
-          "latency_ms": 1555,
+          "latency_ms": 1395,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4308,7 +4371,7 @@
       "streams": [
         {
           "url": "https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd",
-          "latency_ms": 1457,
+          "latency_ms": 1409,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4323,7 +4386,7 @@
       "streams": [
         {
           "url": "https://live.us.sinaimg.cn/001LSU8Gjx07KMe2Cb6L070d010007wB0k01.m3u8",
-          "latency_ms": 958,
+          "latency_ms": 1140,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4338,7 +4401,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
-          "latency_ms": 545,
+          "latency_ms": 632,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4353,7 +4416,7 @@
       "streams": [
         {
           "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubdhttp://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8",
-          "latency_ms": 749,
+          "latency_ms": 821,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4368,7 +4431,7 @@
       "streams": [
         {
           "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd",
-          "latency_ms": 799,
+          "latency_ms": 770,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4383,7 +4446,7 @@
       "streams": [
         {
           "url": "http://222.179.155.21:1935/ch1.m3u8",
-          "latency_ms": 571,
+          "latency_ms": 531,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4398,7 +4461,7 @@
       "streams": [
         {
           "url": "http://222.179.155.21:1935/ch1.m3u8?zzhongqd",
-          "latency_ms": 536,
+          "latency_ms": 526,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4413,7 +4476,7 @@
       "streams": [
         {
           "url": "http://222.179.155.21:1935/ch0.m3u8",
-          "latency_ms": 548,
+          "latency_ms": 543,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4428,7 +4491,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild",
-          "latency_ms": 1009,
+          "latency_ms": 662,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4443,7 +4506,7 @@
       "streams": [
         {
           "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
-          "latency_ms": 730,
+          "latency_ms": 739,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4458,7 +4521,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
-          "latency_ms": 1501,
+          "latency_ms": 747,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4473,7 +4536,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
-          "latency_ms": 1487,
+          "latency_ms": 707,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4488,7 +4551,7 @@
       "streams": [
         {
           "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
-          "latency_ms": 1893,
+          "latency_ms": 3305,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4503,7 +4566,7 @@
       "streams": [
         {
           "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv01/index.m3u8",
-          "latency_ms": 1321,
+          "latency_ms": 1188,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4518,7 +4581,7 @@
       "streams": [
         {
           "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv02/index.m3u8",
-          "latency_ms": 1285,
+          "latency_ms": 1187,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4533,7 +4596,7 @@
       "streams": [
         {
           "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv03/index.m3u8",
-          "latency_ms": 1363,
+          "latency_ms": 1205,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4548,7 +4611,7 @@
       "streams": [
         {
           "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv04/index.m3u8",
-          "latency_ms": 1303,
+          "latency_ms": 1220,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4563,7 +4626,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXchangxing1/720p.m3u8",
-          "latency_ms": 780,
+          "latency_ms": 1477,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4578,7 +4641,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild",
-          "latency_ms": 1006,
+          "latency_ms": 1241,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4593,7 +4656,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/hctv/sd/live.m3u8",
-          "latency_ms": 1011,
+          "latency_ms": 1215,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4608,7 +4671,7 @@
       "streams": [
         {
           "url": "http://222.179.42.129:8181/hls1.m3u8",
-          "latency_ms": 831,
+          "latency_ms": 805,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4623,7 +4686,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8",
-          "latency_ms": 1113,
+          "latency_ms": 1566,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4638,7 +4701,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild",
-          "latency_ms": 1343,
+          "latency_ms": 1158,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4652,14 +4715,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8",
-          "latency_ms": 855,
+          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild",
+          "latency_ms": 753,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild",
-          "latency_ms": 864,
+          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8",
+          "latency_ms": 903,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4674,7 +4737,7 @@
       "streams": [
         {
           "url": "http://222.81.86.42:8060/hls/ch3/ch3.m3u8",
-          "latency_ms": 603,
+          "latency_ms": 629,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4689,7 +4752,7 @@
       "streams": [
         {
           "url": "http://222.81.86.42:8060/hls/ch4/ch4.m3u8",
-          "latency_ms": 617,
+          "latency_ms": 648,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4704,7 +4767,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
-          "latency_ms": 1270,
+          "latency_ms": 1188,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4719,13 +4782,13 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild",
-          "latency_ms": 808,
+          "latency_ms": 873,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8",
-          "latency_ms": 950,
+          "latency_ms": 925,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4740,7 +4803,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?",
-          "latency_ms": 1254,
+          "latency_ms": 1413,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4755,7 +4818,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
-          "latency_ms": 1244,
+          "latency_ms": 1405,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4770,7 +4833,7 @@
       "streams": [
         {
           "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd",
-          "latency_ms": 539,
+          "latency_ms": 534,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4784,14 +4847,50 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd",
-          "latency_ms": 814,
+          "url": "http://183.64.181.25:40023/rongchang01.m3u8",
+          "latency_ms": 763,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://183.64.181.25:40023/rongchang01.m3u8",
-          "latency_ms": 816,
+          "url": "http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd",
+          "latency_ms": 840,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "菏泽新闻综合",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500k/tzwj_video.m3u8",
+          "latency_ms": 709,
+          "resolution": "",
+          "source": "imdazui-cn"
+        },
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8?shandd",
+          "latency_ms": 766,
+          "resolution": "",
+          "source": "imdazui-cn"
+        }
+      ]
+    },
+    {
+      "name": "菏泽经济生活",
+      "category": "未分类",
+      "logo": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "streams": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd",
+          "latency_ms": 803,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4806,7 +4905,7 @@
       "streams": [
         {
           "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
-          "latency_ms": 540,
+          "latency_ms": 537,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4821,7 +4920,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?",
-          "latency_ms": 2280,
+          "latency_ms": 3238,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4836,13 +4935,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
-          "latency_ms": 2209,
+          "latency_ms": 3194,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
-          "latency_ms": 2263,
+          "latency_ms": 3237,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4857,13 +4956,13 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
-          "latency_ms": 2272,
+          "latency_ms": 3260,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-          "latency_ms": 2445,
+          "latency_ms": 3298,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4878,7 +4977,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?",
-          "latency_ms": 1002,
+          "latency_ms": 2049,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4893,7 +4992,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8",
-          "latency_ms": 1862,
+          "latency_ms": 1994,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4908,7 +5007,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
-          "latency_ms": 542,
+          "latency_ms": 1952,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4923,7 +5022,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?",
-          "latency_ms": 2537,
+          "latency_ms": 3365,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4938,7 +5037,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
-          "latency_ms": 2465,
+          "latency_ms": 3346,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4953,7 +5052,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild",
-          "latency_ms": 902,
+          "latency_ms": 1207,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4968,7 +5067,7 @@
       "streams": [
         {
           "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild",
-          "latency_ms": 937,
+          "latency_ms": 1011,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4983,7 +5082,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
-          "latency_ms": 1971,
+          "latency_ms": 1790,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -4998,13 +5097,13 @@
       "streams": [
         {
           "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd",
-          "latency_ms": 878,
+          "latency_ms": 1053,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8",
-          "latency_ms": 892,
+          "latency_ms": 1055,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5019,19 +5118,19 @@
       "streams": [
         {
           "url": "http://139.203.180.9:90/live/zhxw.m3u8",
-          "latency_ms": 821,
+          "latency_ms": 812,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8",
-          "latency_ms": 932,
+          "latency_ms": 1087,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
-          "latency_ms": 967,
+          "latency_ms": 1100,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5046,7 +5145,7 @@
       "streams": [
         {
           "url": "http://58.57.40.22:9901/tsfile/live/1070_1.m3u8",
-          "latency_ms": 513,
+          "latency_ms": 540,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5061,7 +5160,7 @@
       "streams": [
         {
           "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
-          "latency_ms": 1160,
+          "latency_ms": 1225,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5075,14 +5174,14 @@
       "tvg_name": "",
       "streams": [
         {
-          "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
-          "latency_ms": 1482,
+          "url": "http://zjtv-wshls.homecdn.com/live/2aa50.m3u8",
+          "latency_ms": 1106,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
-          "url": "http://zjtv-wshls.homecdn.com/live/2aa50.m3u8",
-          "latency_ms": 2766,
+          "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+          "latency_ms": 1429,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5097,7 +5196,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild",
-          "latency_ms": 995,
+          "latency_ms": 1729,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5112,13 +5211,13 @@
       "streams": [
         {
           "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
-          "latency_ms": 1064,
+          "latency_ms": 977,
           "resolution": "",
           "source": "imdazui-cn"
         },
         {
           "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8",
-          "latency_ms": 1124,
+          "latency_ms": 1225,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5133,7 +5232,7 @@
       "streams": [
         {
           "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.flv",
-          "latency_ms": 1368,
+          "latency_ms": 1254,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5148,7 +5247,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed",
-          "latency_ms": 1179,
+          "latency_ms": 2227,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5163,7 +5262,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild",
-          "latency_ms": 1069,
+          "latency_ms": 1253,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5178,7 +5277,7 @@
       "streams": [
         {
           "url": "http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild",
-          "latency_ms": 995,
+          "latency_ms": 1060,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5193,7 +5292,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?",
-          "latency_ms": 597,
+          "latency_ms": 602,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5208,7 +5307,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8",
-          "latency_ms": 510,
+          "latency_ms": 737,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5223,7 +5322,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
-          "latency_ms": 1349,
+          "latency_ms": 669,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5238,7 +5337,7 @@
       "streams": [
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
-          "latency_ms": 1389,
+          "latency_ms": 646,
           "resolution": "",
           "source": "imdazui-cn"
         }
@@ -5253,7 +5352,7 @@
       "streams": [
         {
           "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
-          "latency_ms": 96,
+          "latency_ms": 78,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5268,7 +5367,7 @@
       "streams": [
         {
           "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
-          "latency_ms": 2202,
+          "latency_ms": 773,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5283,7 +5382,7 @@
       "streams": [
         {
           "url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8",
-          "latency_ms": 1159,
+          "latency_ms": 1818,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5298,7 +5397,7 @@
       "streams": [
         {
           "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
-          "latency_ms": 1804,
+          "latency_ms": 736,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5313,7 +5412,7 @@
       "streams": [
         {
           "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
-          "latency_ms": 1728,
+          "latency_ms": 1438,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5328,7 +5427,7 @@
       "streams": [
         {
           "url": "http://221.120.140.115:8000/play/a01f",
-          "latency_ms": 785,
+          "latency_ms": 766,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5343,7 +5442,7 @@
       "streams": [
         {
           "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
-          "latency_ms": 495,
+          "latency_ms": 479,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5358,7 +5457,7 @@
       "streams": [
         {
           "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
-          "latency_ms": 718,
+          "latency_ms": 568,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5373,7 +5472,7 @@
       "streams": [
         {
           "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
-          "latency_ms": 730,
+          "latency_ms": 566,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5388,7 +5487,7 @@
       "streams": [
         {
           "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
-          "latency_ms": 1535,
+          "latency_ms": 1231,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5403,7 +5502,7 @@
       "streams": [
         {
           "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
-          "latency_ms": 1633,
+          "latency_ms": 1742,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5418,22 +5517,22 @@
       "streams": [
         {
           "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
-          "latency_ms": 900,
+          "latency_ms": 687,
           "resolution": "",
           "source": "iptv-org-cn"
         }
       ]
     },
     {
-      "name": "Hebei TV (540p)",
+      "name": "Hunan Economy Channel",
       "category": "General",
-      "logo": "https://i.imgur.com/Z5Ppzbi.png",
-      "tvg_id": "HebeiTV.cn@SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
+      "tvg_id": "HunanEconomyChannel.cn@SD",
       "tvg_name": "",
       "streams": [
         {
-          "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
-          "latency_ms": 2477,
+          "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+          "latency_ms": 1081,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5448,22 +5547,7 @@
       "streams": [
         {
           "url": "http://192.151.150.154/live/hnyl.m3u8",
-          "latency_ms": 146,
-          "resolution": "",
-          "source": "iptv-org-cn"
-        }
-      ]
-    },
-    {
-      "name": "Hunan Politics & Law Channel",
-      "category": "Legislative",
-      "logo": "https://www.tvchinese.net/uploads/tv/cszfpd.jpg",
-      "tvg_id": "HunanPoliticsLawChannel.cn@SD",
-      "tvg_name": "",
-      "streams": [
-        {
-          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
-          "latency_ms": 2642,
+          "latency_ms": 127,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5478,7 +5562,7 @@
       "streams": [
         {
           "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-          "latency_ms": 1025,
+          "latency_ms": 1023,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5493,7 +5577,7 @@
       "streams": [
         {
           "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-          "latency_ms": 546,
+          "latency_ms": 527,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5508,7 +5592,7 @@
       "streams": [
         {
           "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-          "latency_ms": 1195,
+          "latency_ms": 1469,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5523,7 +5607,7 @@
       "streams": [
         {
           "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
-          "latency_ms": 1306,
+          "latency_ms": 1088,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5538,7 +5622,7 @@
       "streams": [
         {
           "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
-          "latency_ms": 1101,
+          "latency_ms": 1089,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5553,7 +5637,7 @@
       "streams": [
         {
           "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
-          "latency_ms": 1058,
+          "latency_ms": 914,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5568,7 +5652,7 @@
       "streams": [
         {
           "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
-          "latency_ms": 1423,
+          "latency_ms": 1049,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5583,7 +5667,7 @@
       "streams": [
         {
           "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
-          "latency_ms": 1293,
+          "latency_ms": 1107,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5598,7 +5682,7 @@
       "streams": [
         {
           "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
-          "latency_ms": 166,
+          "latency_ms": 438,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5613,22 +5697,7 @@
       "streams": [
         {
           "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
-          "latency_ms": 848,
-          "resolution": "",
-          "source": "iptv-org-cn"
-        }
-      ]
-    },
-    {
-      "name": "Xinjiang TV 5",
-      "category": "Undefined",
-      "logo": "https://i.imgur.com/PARupWK.png",
-      "tvg_id": "XinjiangTV5.cn@SD",
-      "tvg_name": "",
-      "streams": [
-        {
-          "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "latency_ms": 645,
+          "latency_ms": 574,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5643,7 +5712,7 @@
       "streams": [
         {
           "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
-          "latency_ms": 658,
+          "latency_ms": 681,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5658,7 +5727,7 @@
       "streams": [
         {
           "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
-          "latency_ms": 558,
+          "latency_ms": 1093,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5673,7 +5742,7 @@
       "streams": [
         {
           "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
-          "latency_ms": 2069,
+          "latency_ms": 2383,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5688,7 +5757,7 @@
       "streams": [
         {
           "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
-          "latency_ms": 1532,
+          "latency_ms": 1349,
           "resolution": "",
           "source": "iptv-org-cn"
         }
@@ -5703,7 +5772,7 @@
       "streams": [
         {
           "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
-          "latency_ms": 1413,
+          "latency_ms": 1418,
           "resolution": "",
           "source": "iptv-org-cn"
         }
