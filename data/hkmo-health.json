@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:18:16",
+  "generated_at": "2027-01-01T16:11:03",
   "meta": {
     "ok": true,
     "safeToPatch": true,
@@ -7,18 +7,18 @@
     "floor": 24.0,
     "previousBest": 48,
     "candidateCount": 241,
-    "aliveCount": 52,
+    "aliveCount": 55,
     "channelCount": 40,
     "lineCount": 54,
     "sharedHit": 0,
     "speedHit": 0,
     "explained": false,
-    "elapsedMs": 31458,
+    "elapsedMs": 28684,
     "discoveredCount": 90,
     "cachedCount": 56,
     "library": {
       "total": 259,
-      "healthy": 52,
+      "healthy": 55,
       "retired": 189
     },
     "sources": [
@@ -34,47 +34,14 @@
   },
   "channels": [
     {
-      "name": "ViuTV (1080i)",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "http://r.jdshipin.com/vSJvl",
-          "status": "ok",
-          "ms": 80,
-          "kbps": 4132.0,
-          "reason": "",
-          "cors": true,
-          "source": "guovin"
-        },
-        {
-          "url": "http://r.jdshipin.com/TcKr2",
-          "status": "ok",
-          "ms": 91,
-          "kbps": 3799.9,
-          "reason": "",
-          "cors": true,
-          "source": "guovin"
-        },
-        {
-          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
-          "status": "ok",
-          "ms": 224,
-          "kbps": 3522.6,
-          "reason": "",
-          "cors": true,
-          "source": "guovin"
-        }
-      ]
-    },
-    {
       "name": "翡翠台",
       "category": "港澳台",
       "lines": [
         {
           "url": "http://r.jdshipin.com/qrfbg",
           "status": "ok",
-          "ms": 148,
-          "kbps": 4010.9,
+          "ms": 127,
+          "kbps": 4639.4,
           "reason": "",
           "cors": true,
           "source": "guovin"
@@ -82,8 +49,8 @@
         {
           "url": "http://r.jdshipin.com/n90gt",
           "status": "ok",
-          "ms": 85,
-          "kbps": 4005.8,
+          "ms": 125,
+          "kbps": 3785.9,
           "reason": "",
           "cors": true,
           "source": "guovin"
@@ -91,8 +58,8 @@
         {
           "url": "http://r.jdshipin.com/GeWKr",
           "status": "ok",
-          "ms": 127,
-          "kbps": 3537.1,
+          "ms": 118,
+          "kbps": 3667.7,
           "reason": "",
           "cors": false,
           "source": "guovin"
@@ -100,91 +67,34 @@
       ]
     },
     {
-      "name": "凤凰资讯",
+      "name": "ViuTV (1080i)",
       "category": "港澳台",
       "lines": [
         {
-          "url": "http://r.jdshipin.com/0Rp07",
+          "url": "http://r.jdshipin.com/vSJvl",
           "status": "ok",
-          "ms": 79,
-          "kbps": 3941.3,
-          "reason": "",
-          "cors": false,
-          "source": "guovin"
-        },
-        {
-          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
-          "status": "ok",
-          "ms": 552,
-          "kbps": 2192.9,
-          "reason": "",
-          "cors": false,
-          "source": "dazui-hk"
-        },
-        {
-          "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
-          "status": "ok",
-          "ms": 464,
-          "kbps": 79.7,
-          "reason": "",
-          "cors": false,
-          "source": "guovin"
-        }
-      ]
-    },
-    {
-      "name": "翡翠",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct2",
-          "status": "ok",
-          "ms": 654,
-          "kbps": 3755.2,
+          "ms": 259,
+          "kbps": 4197.7,
           "reason": "",
           "cors": true,
-          "source": "dazui-hk"
+          "source": "guovin"
         },
         {
-          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct3",
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
           "status": "ok",
-          "ms": 660,
-          "kbps": 3566.6,
+          "ms": 206,
+          "kbps": 4031.3,
           "reason": "",
           "cors": true,
-          "source": "dazui-hk"
-        }
-      ]
-    },
-    {
-      "name": "凤凰香港",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "http://r.jdshipin.com/NfC0f",
-          "status": "ok",
-          "ms": 80,
-          "kbps": 3637.3,
-          "reason": "",
-          "cors": false,
           "source": "guovin"
         },
         {
-          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhhk",
+          "url": "http://r.jdshipin.com/TcKr2",
           "status": "ok",
-          "ms": 188,
-          "kbps": 3517.6,
+          "ms": 135,
+          "kbps": 3560.5,
           "reason": "",
-          "cors": false,
-          "source": "guovin"
-        },
-        {
-          "url": "http://r.jdshipin.com/yDoTN",
-          "status": "ok",
-          "ms": 89,
-          "kbps": 2871.0,
-          "reason": "",
-          "cors": false,
+          "cors": true,
           "source": "guovin"
         }
       ]
@@ -196,8 +106,8 @@
         {
           "url": "http://php.jdshipin.com/TVOD/iptv.php?id=wxxw",
           "status": "ok",
-          "ms": 215,
-          "kbps": 3050.9,
+          "ms": 213,
+          "kbps": 4197.1,
           "reason": "",
           "cors": false,
           "source": "guovin"
@@ -205,8 +115,8 @@
         {
           "url": "http://r.jdshipin.com/CkuBd",
           "status": "ok",
-          "ms": 91,
-          "kbps": 2893.9,
+          "ms": 98,
+          "kbps": 2861.0,
           "reason": "",
           "cors": false,
           "source": "guovin"
@@ -214,11 +124,146 @@
         {
           "url": "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
           "status": "ok",
-          "ms": 259,
-          "kbps": 1152.5,
+          "ms": 370,
+          "kbps": 1090.3,
           "reason": "",
           "cors": true,
           "source": "guovin"
+        }
+      ]
+    },
+    {
+      "name": "翡翠",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct3",
+          "status": "ok",
+          "ms": 694,
+          "kbps": 3973.8,
+          "reason": "",
+          "cors": true,
+          "source": "dazui-hk"
+        },
+        {
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct2",
+          "status": "ok",
+          "ms": 691,
+          "kbps": 3822.0,
+          "reason": "",
+          "cors": true,
+          "source": "dazui-hk"
+        }
+      ]
+    },
+    {
+      "name": "无线星河",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "http://r.jdshipin.com/Voac4",
+          "status": "ok",
+          "ms": 132,
+          "kbps": 3918.3,
+          "reason": "",
+          "cors": true,
+          "source": "guovin"
+        }
+      ]
+    },
+    {
+      "name": "Taiwan Indigenous TV",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
+          "status": "ok",
+          "ms": 1118,
+          "kbps": 3784.6,
+          "reason": "",
+          "cors": true,
+          "source": "iptv-org-api"
+        }
+      ]
+    },
+    {
+      "name": "凤凰资讯",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "http://r.jdshipin.com/0Rp07",
+          "status": "ok",
+          "ms": 132,
+          "kbps": 3682.5,
+          "reason": "",
+          "cors": false,
+          "source": "guovin"
+        },
+        {
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
+          "status": "ok",
+          "ms": 598,
+          "kbps": 2179.0,
+          "reason": "",
+          "cors": false,
+          "source": "dazui-hk"
+        },
+        {
+          "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
+          "status": "ok",
+          "ms": 470,
+          "kbps": 183.4,
+          "reason": "",
+          "cors": false,
+          "source": "guovin"
+        }
+      ]
+    },
+    {
+      "name": "凤凰香港",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "http://r.jdshipin.com/NfC0f",
+          "status": "ok",
+          "ms": 132,
+          "kbps": 3308.4,
+          "reason": "",
+          "cors": false,
+          "source": "guovin"
+        },
+        {
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhhk",
+          "status": "ok",
+          "ms": 220,
+          "kbps": 3256.8,
+          "reason": "",
+          "cors": false,
+          "source": "guovin"
+        },
+        {
+          "url": "http://r.jdshipin.com/yDoTN",
+          "status": "ok",
+          "ms": 129,
+          "kbps": 3057.3,
+          "reason": "",
+          "cors": false,
+          "source": "guovin"
+        }
+      ]
+    },
+    {
+      "name": "CGNTV Chinese",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+          "status": "ok",
+          "ms": 336,
+          "kbps": 1445.4,
+          "reason": "",
+          "cors": true,
+          "source": "iptv-org-api"
         }
       ]
     },
@@ -229,8 +274,8 @@
         {
           "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
           "status": "ok",
-          "ms": 172,
-          "kbps": 1109.5,
+          "ms": 181,
+          "kbps": 1244.0,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -244,8 +289,8 @@
         {
           "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8",
           "status": "ok",
-          "ms": 341,
-          "kbps": 1018.7,
+          "ms": 334,
+          "kbps": 1101.9,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -259,8 +304,8 @@
         {
           "url": "https://lbs-us1.suprememastertv.com/720p.m3u8",
           "status": "ok",
-          "ms": 221,
-          "kbps": 939.6,
+          "ms": 220,
+          "kbps": 949.1,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -274,8 +319,8 @@
         {
           "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
           "status": "ok",
-          "ms": 296,
-          "kbps": 387.4,
+          "ms": 294,
+          "kbps": 390.1,
           "reason": "",
           "cors": false,
           "source": "dazui-hk"
@@ -283,40 +328,16 @@
       ]
     },
     {
-      "name": "CGNTV Chinese",
+      "name": "Good TV",
       "category": "港澳台",
       "lines": [
         {
-          "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+          "url": "https://live.streamingfast.net/osmflivech1.m3u8",
           "status": "ok",
-          "ms": 384,
-          "kbps": 345.4,
+          "ms": 527,
+          "kbps": 342.9,
           "reason": "",
           "cors": true,
-          "source": "iptv-org-api"
-        }
-      ]
-    },
-    {
-      "name": "Pet Club TV",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8",
-          "status": "ok",
-          "ms": 700,
-          "kbps": 341.4,
-          "reason": "",
-          "cors": true,
-          "source": "iptv-org-api"
-        },
-        {
-          "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
-          "status": "ok",
-          "ms": 799,
-          "kbps": 274.6,
-          "reason": "",
-          "cors": false,
           "source": "iptv-org-api"
         }
       ]
@@ -328,23 +349,8 @@
         {
           "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
           "status": "ok",
-          "ms": 269,
-          "kbps": 319.6,
-          "reason": "",
-          "cors": true,
-          "source": "iptv-org-api"
-        }
-      ]
-    },
-    {
-      "name": "Good TV",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "https://live.streamingfast.net/osmflivech1.m3u8",
-          "status": "ok",
-          "ms": 524,
-          "kbps": 300.3,
+          "ms": 173,
+          "kbps": 321.2,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -358,8 +364,47 @@
         {
           "url": "https://live.streamingfast.net/osmflivech2.m3u8",
           "status": "ok",
-          "ms": 541,
-          "kbps": 299.8,
+          "ms": 558,
+          "kbps": 304.8,
+          "reason": "",
+          "cors": true,
+          "source": "iptv-org-api"
+        }
+      ]
+    },
+    {
+      "name": "香港佛陀",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8",
+          "status": "ok",
+          "ms": 631,
+          "kbps": 275.5,
+          "reason": "",
+          "cors": true,
+          "source": "dazui-hk"
+        }
+      ]
+    },
+    {
+      "name": "Pet Club TV",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
+          "status": "ok",
+          "ms": 245,
+          "kbps": 272.4,
+          "reason": "",
+          "cors": false,
+          "source": "iptv-org-api"
+        },
+        {
+          "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8",
+          "status": "ok",
+          "ms": 1079,
+          "kbps": 257.5,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -374,7 +419,7 @@
           "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
           "status": "ok",
           "ms": 324,
-          "kbps": 245.9,
+          "kbps": 243.7,
           "reason": "",
           "cors": false,
           "source": "dazui-hk"
@@ -382,32 +427,17 @@
       ]
     },
     {
-      "name": "香港佛陀",
+      "name": "RTHK TV 31 (1080p) [Geo-blocked]",
       "category": "港澳台",
       "lines": [
         {
-          "url": "http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8",
+          "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
           "status": "ok",
-          "ms": 588,
-          "kbps": 244.4,
+          "ms": 390,
+          "kbps": 232.3,
           "reason": "",
           "cors": true,
-          "source": "dazui-hk"
-        }
-      ]
-    },
-    {
-      "name": "Beautiful Life TV",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
-          "status": "ok",
-          "ms": 684,
-          "kbps": 201.8,
-          "reason": "",
-          "cors": true,
-          "source": "iptv-org-api"
+          "source": "hk"
         }
       ]
     },
@@ -418,8 +448,8 @@
         {
           "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
           "status": "ok",
-          "ms": 960,
-          "kbps": 187.5,
+          "ms": 972,
+          "kbps": 222.5,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -427,14 +457,14 @@
       ]
     },
     {
-      "name": "Taiwan Indigenous TV",
+      "name": "Beautiful Life TV",
       "category": "港澳台",
       "lines": [
         {
-          "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
+          "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
           "status": "ok",
-          "ms": 1192,
-          "kbps": 170.3,
+          "ms": 743,
+          "kbps": 204.2,
           "reason": "",
           "cors": true,
           "source": "iptv-org-api"
@@ -448,10 +478,25 @@
         {
           "url": "http://61.221.215.25:8800/hls/41/index.m3u8",
           "status": "ok",
-          "ms": 329,
-          "kbps": 154.2,
+          "ms": 328,
+          "kbps": 151.0,
           "reason": "",
           "cors": false,
+          "source": "dazui-hk"
+        }
+      ]
+    },
+    {
+      "name": "香港卫视",
+      "category": "港澳台",
+      "lines": [
+        {
+          "url": "https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8",
+          "status": "ok",
+          "ms": 161,
+          "kbps": 116.1,
+          "reason": "",
+          "cors": true,
           "source": "dazui-hk"
         }
       ]
@@ -463,7 +508,7 @@
         {
           "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
           "status": "ok",
-          "ms": 977,
+          "ms": 1042,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -478,7 +523,7 @@
         {
           "url": "http://61.221.215.25:8800/hls/39/index.m3u8",
           "status": "ok",
-          "ms": 323,
+          "ms": 328,
           "kbps": 0.0,
           "reason": "",
           "cors": false,
@@ -508,7 +553,7 @@
         {
           "url": "http://61.221.215.25:8800/hls/56/index.m3u8",
           "status": "ok",
-          "ms": 324,
+          "ms": 325,
           "kbps": 0.0,
           "reason": "",
           "cors": false,
@@ -523,7 +568,7 @@
         {
           "url": "http://27.41.251.17:1080/hls/541/index.m3u8",
           "status": "ok",
-          "ms": 431,
+          "ms": 461,
           "kbps": 0.0,
           "reason": "",
           "cors": false,
@@ -538,7 +583,7 @@
         {
           "url": "https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8",
           "status": "ok",
-          "ms": 1613,
+          "ms": 1582,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -568,26 +613,11 @@
         {
           "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
           "status": "ok",
-          "ms": 446,
+          "ms": 464,
           "kbps": 0.0,
           "reason": "",
           "cors": false,
           "source": "iptv-org-api"
-        }
-      ]
-    },
-    {
-      "name": "RTHK TV 31 (1080p) [Geo-blocked]",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-          "status": "ok",
-          "ms": 208,
-          "kbps": 0.0,
-          "reason": "HTTP 403",
-          "cors": false,
-          "source": "hk"
         }
       ]
     },
@@ -598,7 +628,7 @@
         {
           "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
           "status": "ok",
-          "ms": 76,
+          "ms": 72,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -613,7 +643,7 @@
         {
           "url": "http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8",
           "status": "ok",
-          "ms": 74,
+          "ms": 70,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -622,7 +652,7 @@
         {
           "url": "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8",
           "status": "ok",
-          "ms": 75,
+          "ms": 72,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -631,7 +661,7 @@
         {
           "url": "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8",
           "status": "ok",
-          "ms": 75,
+          "ms": 74,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -646,7 +676,7 @@
         {
           "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
           "status": "ok",
-          "ms": 73,
+          "ms": 69,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -661,7 +691,7 @@
         {
           "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
           "status": "ok",
-          "ms": 69,
+          "ms": 73,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -676,7 +706,7 @@
         {
           "url": "http://61.221.215.25:8800/hls/47/index.m3u8",
           "status": "ok",
-          "ms": 325,
+          "ms": 330,
           "kbps": 0.0,
           "reason": "",
           "cors": false,
@@ -691,26 +721,11 @@
         {
           "url": "http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8",
           "status": "ok",
-          "ms": 78,
+          "ms": 80,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
           "source": "dazui-hk"
-        }
-      ]
-    },
-    {
-      "name": "无线星河",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "http://r.jdshipin.com/Voac4",
-          "status": "ok",
-          "ms": 98,
-          "kbps": 0.0,
-          "reason": "HTTP 404",
-          "cors": false,
-          "source": "guovin"
         }
       ]
     },
@@ -721,7 +736,7 @@
         {
           "url": "http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8",
           "status": "ok",
-          "ms": 75,
+          "ms": 72,
           "kbps": 0.0,
           "reason": "",
           "cors": true,
@@ -736,24 +751,9 @@
         {
           "url": "http://php.jdshipin.com:8880/amlh.php",
           "status": "ok",
-          "ms": 118,
+          "ms": 98,
           "kbps": 0.0,
           "reason": "",
-          "cors": false,
-          "source": "dazui-hk"
-        }
-      ]
-    },
-    {
-      "name": "香港卫视",
-      "category": "港澳台",
-      "lines": [
-        {
-          "url": "https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8",
-          "status": "ok",
-          "ms": -1,
-          "kbps": 0.0,
-          "reason": "超时",
           "cors": false,
           "source": "dazui-hk"
         }
@@ -765,138 +765,138 @@
       "name": "HOY 76",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76",
       "status": "dead",
-      "ms": 381,
+      "ms": 363,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 18,
+      "failStreak": 19,
       "retired": true
     },
     {
       "name": "HOY 77",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77",
       "status": "dead",
-      "ms": 381,
+      "ms": 370,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 18,
+      "failStreak": 19,
       "retired": true
     },
     {
       "name": "HOY 78",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78",
       "status": "dead",
-      "ms": 381,
+      "ms": 367,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 18,
+      "failStreak": 19,
       "retired": true
     },
     {
       "name": "HOY Infotainment (1080p) [Geo-blocked]",
       "url": "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
       "status": "dead",
-      "ms": 138,
+      "ms": 281,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "HOY TV (1080p) [Geo-blocked]",
       "url": "https://hoytv-live-stream.hoy.tv/ch77/index.m3u8",
       "status": "dead",
-      "ms": 143,
+      "ms": 291,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "RTHK TV 31 (1080p) [Geo-blocked]",
       "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-      "status": "dead",
-      "ms": 208,
-      "kbps": 0.0,
-      "reason": "HTTP 403",
-      "cors": false,
+      "status": "ok",
+      "ms": 390,
+      "kbps": 232.3,
+      "reason": "",
+      "cors": true,
       "source": "hk",
-      "media": "",
-      "failStreak": 1,
+      "media": "https://rthktv31-live.akamaized.net/hls/live/2036818/rthktv31/stream02/streamplaylist.m3u8",
+      "failStreak": 0,
       "retired": false
     },
     {
       "name": "RTHK TV 32 (1080p) [Geo-blocked]",
       "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
       "status": "dead",
-      "ms": 188,
+      "ms": 234,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "RTHK TV 33 (1080p) [Geo-blocked]",
       "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
       "status": "dead",
-      "ms": 250,
+      "ms": 269,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "RTHK TV 34 (1080p) [Geo-blocked]",
       "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
       "status": "dead",
-      "ms": 239,
+      "ms": 153,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "RTHK TV 35 (1080p) [Geo-blocked]",
       "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
       "status": "dead",
-      "ms": 196,
+      "ms": 182,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "ViuTV (1080i)",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
       "status": "ok",
-      "ms": 735,
-      "kbps": 3470.4,
+      "ms": 781,
+      "kbps": 3557.6,
       "reason": "",
       "cors": true,
       "source": "hk",
@@ -908,13 +908,13 @@
       "name": "ViuTVsix",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
       "status": "dead",
-      "ms": 374,
+      "ms": 371,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "hk",
       "media": "",
-      "failStreak": 18,
+      "failStreak": 19,
       "retired": true
     },
     {
@@ -927,14 +927,14 @@
       "cors": false,
       "source": "tw",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "TVBS-Asia (1080p)",
       "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
       "status": "ok",
-      "ms": 76,
+      "ms": 72,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -960,7 +960,7 @@
       "name": "GTV八大戲劇HD",
       "url": "http://61.221.215.25:8800/hls/39/index.m3u8",
       "status": "ok",
-      "ms": 323,
+      "ms": 328,
       "kbps": 0.0,
       "reason": "",
       "cors": false,
@@ -973,7 +973,7 @@
       "name": "GTV八大綜合台HD",
       "url": "http://61.221.215.25:8800/hls/56/index.m3u8",
       "status": "ok",
-      "ms": 324,
+      "ms": 325,
       "kbps": 0.0,
       "reason": "",
       "cors": false,
@@ -986,8 +986,8 @@
       "name": "SET三立戲劇",
       "url": "http://61.221.215.25:8800/hls/41/index.m3u8",
       "status": "ok",
-      "ms": 329,
-      "kbps": 154.2,
+      "ms": 328,
+      "kbps": 151.0,
       "reason": "",
       "cors": false,
       "source": "dazui-hk",
@@ -1005,20 +1005,20 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "tvbs閩南",
       "url": "http://aktv.top/AKTV/live/aktv/tvbs/AKTV.m3u8",
       "status": "dead",
-      "ms": 2259,
+      "ms": 1027,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1026,7 +1026,7 @@
       "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
       "status": "ok",
       "ms": 324,
-      "kbps": 245.9,
+      "kbps": 243.7,
       "reason": "",
       "cors": false,
       "source": "dazui-hk",
@@ -1038,33 +1038,33 @@
       "name": "tvbs新聞",
       "url": "http://aktv.top/AKTV/live/aktv/tvbs-1/AKTV.m3u8",
       "status": "dead",
-      "ms": 2208,
+      "ms": 1158,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "tvbs新聞",
       "url": "http://aktv.top/AKTV/live/aktv3/null-2/AKTV.m3u8",
       "status": "dead",
-      "ms": 2252,
+      "ms": 1143,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "TVBS亚洲",
       "url": "http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8",
       "status": "ok",
-      "ms": 74,
+      "ms": 70,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -1083,7 +1083,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1096,7 +1096,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1109,7 +1109,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1122,7 +1122,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1135,7 +1135,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1148,7 +1148,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1161,20 +1161,20 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "八大综合",
       "url": "https://epg.pw/stream/adb797f4658363759c5a408dfec1e091e7cfe712fe04afaa3b8d7670efef57e1.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 349,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1187,7 +1187,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1200,27 +1200,27 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森超视",
       "url": "https://epg.pw/stream/399d56f2f9e2d86aca7f158f518a9cdbe9b672cf3ad82813361922e06eaf4abe.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 351,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森超视34.5",
       "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
       "status": "ok",
-      "ms": 69,
+      "ms": 73,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -1239,14 +1239,14 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森美洲卫视",
       "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
       "status": "ok",
-      "ms": 73,
+      "ms": 69,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -1265,46 +1265,46 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森新闻",
       "url": "https://epg.pw/stream/d91376ed07fba14fec3772dd7bfcc266f213294ded9193f751afb3e7ca95f573.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 212,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森幼幼台",
       "url": "https://epg.pw/stream/de717f629316508933939cc9d90e62b3a86d6377aff1ca390e1717e68c960eb4.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 313,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森综合",
       "url": "https://epg.pw/stream/d8efe6bedc4a8852aafaf7f5e2c0f72096e12f314da5ce617922dd6802352486.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 315,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1317,15 +1317,15 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "翡翠",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct2",
       "status": "ok",
-      "ms": 654,
-      "kbps": 3755.2,
+      "ms": 691,
+      "kbps": 3822.0,
       "reason": "",
       "cors": true,
       "source": "dazui-hk",
@@ -1337,8 +1337,8 @@
       "name": "翡翠",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct3",
       "status": "ok",
-      "ms": 660,
-      "kbps": 3566.6,
+      "ms": 694,
+      "kbps": 3973.8,
       "reason": "",
       "cors": true,
       "source": "dazui-hk",
@@ -1356,7 +1356,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1369,7 +1369,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1382,7 +1382,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1395,28 +1395,28 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "凤凰香港台",
       "url": "https://epg.pw/stream/27b49ba568efc8dcc9af6a79ec06ffd4a2e354e3e2060143be83fca695edf46e.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 313,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "凤凰资讯",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
       "status": "ok",
-      "ms": 552,
-      "kbps": 2192.9,
+      "ms": 598,
+      "kbps": 2179.0,
       "reason": "",
       "cors": false,
       "source": "dazui-hk",
@@ -1434,46 +1434,46 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "华视",
       "url": "https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 300,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "寰宇新闻",
       "url": "https://epg.pw/stream/eed37c9d7d82dc884bdfa04703da80f8bdb4e9910fbd2b396c8f72fb66093c75.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 302,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "寰宇新聞",
       "url": "http://aktv.top/AKTV/live/aktv/null-9/AKTV.m3u8",
       "status": "dead",
-      "ms": 1965,
+      "ms": 1023,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1486,40 +1486,40 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天電影",
       "url": "http://aktv.top/AKTV/live/aktv/null-6/AKTV.m3u8",
       "status": "dead",
-      "ms": 1943,
+      "ms": 921,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天国际台",
       "url": "https://epg.pw/stream/d3d02fa9532f7534b585d54c1d5c9d2efd49a5e08858e1f16750eec4448f083a.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 313,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "莲花卫视",
       "url": "http://php.jdshipin.com:8880/amlh.php",
       "status": "ok",
-      "ms": 118,
+      "ms": 98,
       "kbps": 0.0,
       "reason": "",
       "cors": false,
@@ -1532,98 +1532,98 @@
       "name": "龙华电影",
       "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
       "status": "dead",
-      "ms": 605,
+      "ms": 627,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "龙华经典",
       "url": "https://cdn8.163189.xyz/live/lhjd/stream.m3u8",
       "status": "dead",
-      "ms": 611,
+      "ms": 630,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "龙华卡通",
       "url": "https://cdn8.163189.xyz/live/lhkt/stream.m3u8",
       "status": "dead",
-      "ms": 594,
+      "ms": 601,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "龙华偶像",
       "url": "https://cdn8.163189.xyz/live/lhox/stream.m3u8",
       "status": "dead",
-      "ms": 564,
+      "ms": 569,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "龙华日韩",
       "url": "https://cdn8.163189.xyz/live/lhrh/stream.m3u8",
       "status": "dead",
-      "ms": 571,
+      "ms": 570,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "龙华戏剧",
       "url": "https://epg.pw/stream/cf908cfdb24cc4a8297f6f7fd955ca7ef3579e892600280fde9cdcfcffb4e481.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 181,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "民视",
       "url": "https://epg.pw/stream/446ff2630964ca5ddcb9f9cb6d4e1a5f2ca1dca875b2a4e1c462b9e5cf83b77d.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 307,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "民视新闻台",
       "url": "http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8",
       "status": "ok",
-      "ms": 75,
+      "ms": 72,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -1636,13 +1636,13 @@
       "name": "年代much",
       "url": "https://epg.pw/stream/811e09d2c2770631c5621144d8e610cfa14a4b55154ca84556b5dab9b5c49317.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 179,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1655,20 +1655,20 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "三立台湾台",
       "url": "https://epg.pw/stream/79a263b6160e568f6d3cd91417334e5b08f1638bf5990da99c65d94589d35fb7.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 296,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1681,40 +1681,40 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "三立新聞",
       "url": "http://aktv.top/AKTV/live/aktv/null-14/AKTV.m3u8",
       "status": "dead",
-      "ms": 2397,
+      "ms": 960,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "三立綜合",
       "url": "http://aktv.top/AKTV/live/aktv/null-13/AKTV.m3u8",
       "status": "dead",
-      "ms": 2364,
+      "ms": 935,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "台视新闻 HD",
       "url": "http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8",
       "status": "ok",
-      "ms": 78,
+      "ms": 80,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -1727,60 +1727,60 @@
       "name": "台湾番薯台",
       "url": "http://61.216.67.119:1935/TWHG/E1/chunklist_w7058102.m3u8",
       "status": "dead",
-      "ms": 315,
+      "ms": 318,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来体育",
       "url": "https://epg.pw/stream/65161be2ecd7c7b2e054dbac30922b2673b4eff6497b77c71bb81215aa826cc4.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 302,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来综合",
       "url": "https://epg.pw/stream/03ebc1a8a33908af343e09da79d9d8d08246222c793931c98184be5818a788a1.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 187,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "香港電台普通話台",
       "url": "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8",
       "status": "dead",
-      "ms": 232,
+      "ms": 208,
       "kbps": 0.0,
       "reason": "主列表嵌套过深",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "香港佛陀",
       "url": "http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8",
       "status": "ok",
-      "ms": 588,
-      "kbps": 244.4,
+      "ms": 631,
+      "kbps": 275.5,
       "reason": "",
       "cors": true,
       "source": "dazui-hk",
@@ -1792,13 +1792,13 @@
       "name": "香港国际财经台",
       "url": "https://epg.pw/stream/d7d42738d28d82242956de378400f29c137bb4844173f1517b19bad0dd5c95d5.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 305,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1811,20 +1811,20 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "香港卫视",
       "url": "http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8",
       "status": "dead",
-      "ms": 1088,
+      "ms": 968,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1837,7 +1837,7 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1850,33 +1850,33 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "香港卫视",
       "url": "https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8",
-      "status": "dead",
-      "ms": -1,
-      "kbps": 0.0,
-      "reason": "超时",
-      "cors": false,
+      "status": "ok",
+      "ms": 161,
+      "kbps": 116.1,
+      "reason": "",
+      "cors": true,
       "source": "dazui-hk",
-      "media": "",
-      "failStreak": 2,
+      "media": "https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8",
+      "failStreak": 0,
       "retired": false
     },
     {
       "name": "香港卫视文旅",
       "url": "https://epg.pw/stream/092a08c73e2f252b5b864bbf21fc7753e7c59c706165977ab071e8b2216da0cb.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 177,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1889,15 +1889,15 @@
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 7,
+      "failStreak": 8,
       "retired": true
     },
     {
       "name": "中视",
       "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
       "status": "ok",
-      "ms": 296,
-      "kbps": 387.4,
+      "ms": 294,
+      "kbps": 390.1,
       "reason": "",
       "cors": false,
       "source": "dazui-hk",
@@ -1909,46 +1909,46 @@
       "name": "中视",
       "url": "https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dcf656bc.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 302,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "中天新聞",
       "url": "http://aktv.top/AKTV/live/aktv/null-8/AKTV.m3u8",
       "status": "dead",
-      "ms": 818,
+      "ms": 901,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "中天亞洲",
       "url": "http://aktv.top/AKTV/live/aktv/null-12/AKTV.m3u8",
       "status": "dead",
-      "ms": 717,
+      "ms": 893,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-hk",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "中天娱乐",
       "url": "http://61.221.215.25:8800/hls/47/index.m3u8",
       "status": "ok",
-      "ms": 325,
+      "ms": 330,
       "kbps": 0.0,
       "reason": "",
       "cors": false,
@@ -1967,7 +1967,7 @@
       "cors": false,
       "source": "dazui-cn",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -1980,20 +1980,20 @@
       "cors": false,
       "source": "dazui-cn",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "杭州明珠",
       "url": "http://api2.52tb.xyz/info?id=442&token=20230218htjgzi",
       "status": "dead",
-      "ms": 1267,
+      "ms": 1225,
       "kbps": 0.0,
       "reason": "返回了网页",
       "cors": false,
       "source": "dazui-cn",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2006,7 +2006,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2019,7 +2019,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2032,7 +2032,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2045,7 +2045,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2058,7 +2058,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2071,15 +2071,15 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "翡翠台",
       "url": "http://r.jdshipin.com/qClQf",
       "status": "ok",
-      "ms": 143,
-      "kbps": 2830.1,
+      "ms": 156,
+      "kbps": 2444.8,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2091,8 +2091,8 @@
       "name": "翡翠台",
       "url": "http://r.jdshipin.com/qrfbg",
       "status": "ok",
-      "ms": 148,
-      "kbps": 4010.9,
+      "ms": 127,
+      "kbps": 4639.4,
       "reason": "",
       "cors": true,
       "source": "guovin",
@@ -2104,21 +2104,21 @@
       "name": "翡翠台",
       "url": "http://r.jdshipin.com/62WM7",
       "status": "dead",
-      "ms": 83,
+      "ms": 211,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "翡翠台",
       "url": "http://r.jdshipin.com/n90gt",
       "status": "ok",
-      "ms": 85,
-      "kbps": 4005.8,
+      "ms": 125,
+      "kbps": 3785.9,
       "reason": "",
       "cors": true,
       "source": "guovin",
@@ -2130,8 +2130,8 @@
       "name": "翡翠台",
       "url": "http://r.jdshipin.com/GeWKr",
       "status": "ok",
-      "ms": 127,
-      "kbps": 3537.1,
+      "ms": 118,
+      "kbps": 3667.7,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2143,13 +2143,13 @@
       "name": "明珠台",
       "url": "https://hls-gateway.vpstv.net/streams/476936.m3u8",
       "status": "dead",
-      "ms": 114,
+      "ms": 128,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2162,15 +2162,15 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "凤凰资讯",
       "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
       "status": "ok",
-      "ms": 464,
-      "kbps": 79.7,
+      "ms": 470,
+      "kbps": 183.4,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2182,8 +2182,8 @@
       "name": "凤凰资讯",
       "url": "http://r.jdshipin.com/0Rp07",
       "status": "ok",
-      "ms": 79,
-      "kbps": 3941.3,
+      "ms": 132,
+      "kbps": 3682.5,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2201,7 +2201,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2214,15 +2214,15 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "凤凰香港",
       "url": "http://r.jdshipin.com/yDoTN",
       "status": "ok",
-      "ms": 89,
-      "kbps": 2871.0,
+      "ms": 129,
+      "kbps": 3057.3,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2234,8 +2234,8 @@
       "name": "凤凰香港",
       "url": "http://r.jdshipin.com/NfC0f",
       "status": "ok",
-      "ms": 80,
-      "kbps": 3637.3,
+      "ms": 132,
+      "kbps": 3308.4,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2247,8 +2247,8 @@
       "name": "凤凰香港",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhhk",
       "status": "ok",
-      "ms": 188,
-      "kbps": 3517.6,
+      "ms": 220,
+      "kbps": 3256.8,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2266,27 +2266,27 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "凤凰香港",
       "url": "https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 180,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "TVBS亚洲",
       "url": "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8",
       "status": "ok",
-      "ms": 75,
+      "ms": 72,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -2299,7 +2299,7 @@
       "name": "TVBS亚洲",
       "url": "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8",
       "status": "ok",
-      "ms": 75,
+      "ms": 74,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -2318,77 +2318,64 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来体育",
       "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 175,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来体育",
       "url": "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 175,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来体育",
       "url": "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8",
       "status": "dead",
-      "ms": -1,
+      "ms": 315,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "占位流（nosignal）",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来体育",
       "url": "https://hls-gateway.vpstv.net/streams/477026.m3u8",
       "status": "dead",
-      "ms": 58,
+      "ms": 66,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来育乐",
       "url": "https://hls-gateway.vpstv.net/streams/477081.m3u8",
-      "status": "dead",
-      "ms": 64,
-      "kbps": 0.0,
-      "reason": "HTTP 403",
-      "cors": false,
-      "source": "guovin",
-      "media": "",
-      "failStreak": 91,
-      "retired": true
-    },
-    {
-      "name": "J2",
-      "url": "https://hls-gateway.vpstv.net/streams/476932.m3u8",
       "status": "dead",
       "ms": 65,
       "kbps": 0.0,
@@ -2396,15 +2383,28 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
+      "retired": true
+    },
+    {
+      "name": "J2",
+      "url": "https://hls-gateway.vpstv.net/streams/476932.m3u8",
+      "status": "dead",
+      "ms": 66,
+      "kbps": 0.0,
+      "reason": "HTTP 403",
+      "cors": false,
+      "source": "guovin",
+      "media": "",
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "Viutv",
       "url": "http://r.jdshipin.com/vSJvl",
       "status": "ok",
-      "ms": 80,
-      "kbps": 4132.0,
+      "ms": 259,
+      "kbps": 4197.7,
       "reason": "",
       "cors": true,
       "source": "guovin",
@@ -2416,8 +2416,8 @@
       "name": "Viutv",
       "url": "http://r.jdshipin.com/TcKr2",
       "status": "ok",
-      "ms": 91,
-      "kbps": 3799.9,
+      "ms": 135,
+      "kbps": 3560.5,
       "reason": "",
       "cors": true,
       "source": "guovin",
@@ -2429,8 +2429,8 @@
       "name": "Viutv",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
       "status": "ok",
-      "ms": 224,
-      "kbps": 3522.6,
+      "ms": 206,
+      "kbps": 4031.3,
       "reason": "",
       "cors": true,
       "source": "guovin",
@@ -2448,28 +2448,28 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "三立台湾",
       "url": "https://hls-gateway.vpstv.net/streams/477050.m3u8",
       "status": "dead",
-      "ms": 56,
+      "ms": 64,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "无线新闻",
       "url": "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
       "status": "ok",
-      "ms": 259,
-      "kbps": 1152.5,
+      "ms": 370,
+      "kbps": 1090.3,
       "reason": "",
       "cors": true,
       "source": "guovin",
@@ -2481,8 +2481,8 @@
       "name": "无线新闻",
       "url": "http://r.jdshipin.com/CkuBd",
       "status": "ok",
-      "ms": 91,
-      "kbps": 2893.9,
+      "ms": 98,
+      "kbps": 2861.0,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2494,13 +2494,13 @@
       "name": "无线新闻",
       "url": "http://cdn9.163189.xyz/smt1.1.php?id=inews_twn",
       "status": "dead",
-      "ms": 4081,
+      "ms": 1653,
       "kbps": 0.0,
       "reason": "HTTP 523",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2513,15 +2513,15 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "无线新闻",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=wxxw",
       "status": "ok",
-      "ms": 215,
-      "kbps": 3050.9,
+      "ms": 213,
+      "kbps": 4197.1,
       "reason": "",
       "cors": false,
       "source": "guovin",
@@ -2539,20 +2539,20 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "三立新闻",
       "url": "https://hls-gateway.vpstv.net/streams/492922.m3u8",
       "status": "dead",
-      "ms": 71,
+      "ms": 63,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2565,7 +2565,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2578,46 +2578,46 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "三立新闻",
       "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8",
       "status": "dead",
-      "ms": 102,
+      "ms": 222,
       "kbps": 0.0,
       "reason": "指向视频网站页面",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森综合",
       "url": "https://hls-gateway.vpstv.net/streams/476987.m3u8",
       "status": "dead",
-      "ms": 68,
+      "ms": 64,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森电影",
       "url": "https://hls-gateway.vpstv.net/streams/476995.m3u8",
       "status": "dead",
-      "ms": 73,
+      "ms": 61,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2630,20 +2630,20 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天资讯",
       "url": "https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv065&token=https://t.me/GPT_858",
       "status": "dead",
-      "ms": 310,
+      "ms": -1,
       "kbps": 0.0,
-      "reason": "HTTP 404",
+      "reason": "请求失败: Exceeded 30 redirects.",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2656,124 +2656,124 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "纬来电影",
       "url": "https://hls-gateway.vpstv.net/streams/477063.m3u8",
       "status": "dead",
-      "ms": 61,
+      "ms": 64,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天映画",
       "url": "http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34838",
       "status": "dead",
-      "ms": 274,
+      "ms": 277,
       "kbps": 0.0,
       "reason": "HTTP 406",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天映画",
       "url": "https://cdn12.178.indevs.in/163189/bd4752bd7828b2bf",
       "status": "dead",
-      "ms": 555,
+      "ms": 338,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天映画",
       "url": "https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv055&token=https://t.me/GPT_858",
       "status": "dead",
-      "ms": 243,
+      "ms": -1,
       "kbps": 0.0,
-      "reason": "HTTP 404",
+      "reason": "请求失败: Exceeded 30 redirects.",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天映画",
       "url": "https://hls-gateway.vpstv.net/streams/476302.m3u8",
       "status": "dead",
-      "ms": 69,
+      "ms": 53,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天戏剧",
       "url": "https://cdn12.178.indevs.in/163189/177d541552f78003",
       "status": "dead",
-      "ms": 564,
+      "ms": 327,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "靖天戏剧",
       "url": "https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv058&token=https://t.me/GPT_858",
       "status": "dead",
-      "ms": 233,
+      "ms": -1,
       "kbps": 0.0,
-      "reason": "HTTP 404",
+      "reason": "请求失败: Exceeded 30 redirects.",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "无线星河",
       "url": "http://r.jdshipin.com/sXuuD",
       "status": "dead",
-      "ms": 347,
+      "ms": 128,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "无线星河",
       "url": "http://r.jdshipin.com/Voac4",
-      "status": "dead",
-      "ms": 98,
-      "kbps": 0.0,
-      "reason": "HTTP 404",
-      "cors": false,
+      "status": "ok",
+      "ms": 132,
+      "kbps": 3918.3,
+      "reason": "",
+      "cors": true,
       "source": "guovin",
-      "media": "",
-      "failStreak": 1,
+      "media": "https://cdn3.indevs.in/stream/live/tvbxh/stream_0.php",
+      "failStreak": 0,
       "retired": false
     },
     {
@@ -2786,20 +2786,20 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "无线星河",
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=xinghe",
       "status": "dead",
-      "ms": 287,
+      "ms": 218,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2812,33 +2812,33 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森洋片",
       "url": "http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34904",
       "status": "dead",
-      "ms": 257,
+      "ms": 275,
       "kbps": 0.0,
       "reason": "HTTP 406",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
       "name": "东森洋片",
       "url": "https://hls-gateway.vpstv.net/streams/476997.m3u8",
       "status": "dead",
-      "ms": 57,
+      "ms": 61,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2851,7 +2851,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2864,7 +2864,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2877,7 +2877,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2890,7 +2890,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2903,7 +2903,7 @@
       "cors": false,
       "source": "guovin",
       "media": "",
-      "failStreak": 91,
+      "failStreak": 92,
       "retired": true
     },
     {
@@ -2916,19 +2916,19 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Beautiful Life TV",
       "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
       "status": "ok",
-      "ms": 684,
-      "kbps": 201.8,
+      "ms": 743,
+      "kbps": 204.2,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
-      "media": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w1770681995.m3u8",
+      "media": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w1577053775.m3u8",
       "failStreak": 0,
       "retired": false
     },
@@ -2942,7 +2942,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -2955,41 +2955,41 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Celestial Classic Movies",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
       "status": "dead",
-      "ms": 368,
+      "ms": 362,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 19,
+      "failStreak": 20,
       "retired": true
     },
     {
       "name": "Celestial Movies",
       "url": "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8",
       "status": "dead",
-      "ms": 5422,
+      "ms": 5416,
       "kbps": 0.0,
       "reason": "HTTP 401",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "CGNTV Chinese",
       "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
       "status": "ok",
-      "ms": 384,
-      "kbps": 345.4,
+      "ms": 336,
+      "kbps": 1445.4,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3001,13 +3001,13 @@
       "name": "CTi Entertainment",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule",
       "status": "dead",
-      "ms": 384,
+      "ms": 368,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 19,
+      "failStreak": 20,
       "retired": true
     },
     {
@@ -3020,7 +3020,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3033,7 +3033,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3046,40 +3046,40 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "DaAi 1",
       "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
       "status": "dead",
-      "ms": 664,
+      "ms": 813,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "DaAi 2",
       "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
       "status": "dead",
-      "ms": 637,
+      "ms": 511,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Dali TV",
       "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
       "status": "ok",
-      "ms": 977,
+      "ms": 1042,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -3098,7 +3098,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3111,7 +3111,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3124,20 +3124,20 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "EBC Movie",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie",
       "status": "dead",
-      "ms": 379,
+      "ms": 358,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 19,
+      "failStreak": 20,
       "retired": true
     },
     {
@@ -3150,20 +3150,20 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "EBC Variety",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro",
       "status": "dead",
-      "ms": 373,
+      "ms": 365,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 18,
+      "failStreak": 19,
       "retired": true
     },
     {
@@ -3176,7 +3176,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3189,7 +3189,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3202,7 +3202,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3215,15 +3215,15 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Good 2",
       "url": "https://live.streamingfast.net/osmflivech2.m3u8",
       "status": "ok",
-      "ms": 541,
-      "kbps": 299.8,
+      "ms": 558,
+      "kbps": 304.8,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3235,8 +3235,8 @@
       "name": "Good TV",
       "url": "https://live.streamingfast.net/osmflivech1.m3u8",
       "status": "ok",
-      "ms": 524,
-      "kbps": 300.3,
+      "ms": 527,
+      "kbps": 342.9,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3248,52 +3248,52 @@
       "name": "Hakka TV",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
       "status": "dead",
-      "ms": 161,
+      "ms": 179,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 55,
+      "failStreak": 56,
       "retired": true
     },
     {
       "name": "Hong Kong International Business Channel",
       "url": "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8",
       "status": "dead",
-      "ms": 47,
+      "ms": 44,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Hong Kong International Business Channel",
       "url": "https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8",
       "status": "dead",
-      "ms": 51,
+      "ms": 50,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Indigenous TV",
       "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
       "status": "dead",
-      "ms": 67,
+      "ms": 191,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3306,14 +3306,14 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Jade",
       "url": "http://27.41.251.17:1080/hls/541/index.m3u8",
       "status": "ok",
-      "ms": 431,
+      "ms": 461,
       "kbps": 0.0,
       "reason": "",
       "cors": false,
@@ -3326,20 +3326,20 @@
       "name": "KIX",
       "url": "http://136.239.159.20:6610/001/2/ch00000090990000001263/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqszdaNqmegxz2VkIuTd%2B31ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001583&contentid=ch00000000000000001583&videoid=ch00000090990000001263&recommendtype=0&userid=1319115127597&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=D4NMMH3RZQXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
       "status": "dead",
-      "ms": 623,
+      "ms": 560,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 1,
+      "failStreak": 2,
       "retired": false
     },
     {
       "name": "Lotus TV",
       "url": "https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8",
       "status": "ok",
-      "ms": 1613,
+      "ms": 1582,
       "kbps": 0.0,
       "reason": "",
       "cors": true,
@@ -3352,13 +3352,13 @@
       "name": "Lotus TV",
       "url": "https://play-sh.quklive.com/live/1780907795235397.m3u8",
       "status": "dead",
-      "ms": 687,
+      "ms": 680,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3371,7 +3371,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3384,7 +3384,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3397,7 +3397,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3410,19 +3410,19 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 1,
+      "failStreak": 2,
       "retired": false
     },
     {
       "name": "NewsWorld",
       "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
       "status": "ok",
-      "ms": 269,
-      "kbps": 319.6,
+      "ms": 173,
+      "kbps": 321.2,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
-      "media": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01076-lightning-newsworld-rakutenus/cb57381e657a61909bcf3678d1f94682847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258af704cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7fae10916da3ef7e20148902614fa83439fd601ead5dc5c8341d325f8179e9bf88cdb16d1e42c52937f8ab5a2c54007fbb54ad1a468b8d38e6c3ddc423c470a50f5d1eb942c12a7378ed8659db1d24bf001da8165a06d32a9099b4efe42e2b571c9c5932593acb59f634f2dabca526e65d08d5e603a5741df52c3d88ce9766498e55e1f2dac3a80707360c2b5a37ef54971c2c77589e94964170f654073628a23af51e800f304c7c2e6913e4301400c0b855ca595571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca37e090b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c829daad94ea9e8df045521ca90881227132f9dcfcf4dda53edbe/127/1920x1080_4716800/index.m3u8",
+      "media": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01076-lightning-newsworld-rakutenus/cb553d1e7f6c678f9ad43e65d4ef41a2dc243dfc087a8d6933fb4b926bc10f41e2e5af97b20cac7822fb0fdf61146d5a4d009247d8780ad7967cac48240d5734c6cdd52e8be24b4daddd0c2d34b07c0e49857671ad594f32d5e0110dc51ab07a0e1ca1494d5e2082b00cb27750c39e0a957f378bbdbe306f2c180680585ee2be5da5edf50841df3fa3b04a4f882f40b1d65fc8d54ab99d850f99449b76a01c9a91a48fda44878790011766884c61d989e0fbfa1ba6fa1fdbef94602d997568750a54f2a6808c3656e469622c357b56dd1f923dc19b31892016b6058a468731f019c2d77c212cd2c688de4c0118aad0546f2eafa7d0e205dff2df149996d1a716489cee156b0dae07bd75736ac8a5995dec4b72e73c47d1c53f1165e0e86a5469b76b10882d0a7d4080a8d59538504760054da555ab996cdc26e7b5c9a41c0c53574da196548bd3970e702a788f8e5adb0408f9f5bfc38e5e759a3b5b6de16e8f0f5e2cd4623835a50ce98a3069be2308ae3c29b40d66d70cafee6cbd8cf3d12b17f99ecb4bf46aaf920fd1fd0de02d1f5110bcff2910141e2b9ebe285d7e298376e5d5cbf37e4655bfa083ad96214d6d53205b028fedf063dbdf905b7a38f51377303a406dd56eb04ed00f4e0c2bb36ef0a41b7b88036160a69036535e6381dbf3e6a3d3d94fa170c3c59e68796bb9025ff3ba9f0842ba2e4351ecf920d10166014fc75708/160/1920x1080_4716800/index.m3u8",
       "failStreak": 0,
       "retired": false
     },
@@ -3430,20 +3430,7 @@
       "name": "now Baogu Movies",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
       "status": "dead",
-      "ms": 372,
-      "kbps": 0.0,
-      "reason": "HTTP 404",
-      "cors": false,
-      "source": "iptv-org-api",
-      "media": "",
-      "failStreak": 18,
-      "retired": true
-    },
-    {
-      "name": "now Baogu Superstars",
-      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y",
-      "status": "dead",
-      "ms": 367,
+      "ms": 364,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
@@ -3453,23 +3440,36 @@
       "retired": true
     },
     {
-      "name": "now Chinese Drama Channel",
-      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
+      "name": "now Baogu Superstars",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y",
       "status": "dead",
-      "ms": 381,
+      "ms": 373,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 18,
+      "failStreak": 20,
+      "retired": true
+    },
+    {
+      "name": "now Chinese Drama Channel",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
+      "status": "dead",
+      "ms": 373,
+      "kbps": 0.0,
+      "reason": "HTTP 404",
+      "cors": false,
+      "source": "iptv-org-api",
+      "media": "",
+      "failStreak": 19,
       "retired": true
     },
     {
       "name": "Pearl",
       "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
       "status": "ok",
-      "ms": 446,
+      "ms": 464,
       "kbps": 0.0,
       "reason": "",
       "cors": false,
@@ -3482,8 +3482,8 @@
       "name": "Pet Club TV",
       "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
       "status": "ok",
-      "ms": 799,
-      "kbps": 274.6,
+      "ms": 245,
+      "kbps": 272.4,
       "reason": "",
       "cors": false,
       "source": "iptv-org-api",
@@ -3495,12 +3495,12 @@
       "name": "Pet Club TV",
       "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8",
       "status": "ok",
-      "ms": 700,
-      "kbps": 341.4,
+      "ms": 1079,
+      "kbps": 257.5,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
-      "media": "https://amg01076-lightningintern-petclub-samsungnz-g6424.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-petclub-samsungnz/cb57381e657a61909bcf3678d1f94682847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258af704cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7fae05810df6ba9e40148902614fa83439fd601b383d252834bd377a5469e94f68ed14382e42c52937f8ab5a2c54007fbb54ad1a468b8d38e6c3ddc423c470a50f5d1eb942c12a7378ed8659db1d24bf001da8165a06d32a9099b4efe42e2b571c9c5932593acb59f634f2dabca526e65d08d5e603a5741df52c3d88ce9766498e55e1f2dac3a80707360c2b5a37ef54971c2c77589e94964170f654073628a23af51e800f304c7c2e6913e4301400c0b855ca595571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca37e090b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c8299aed94ea8e8df045569f103a37d27d2239f21b87b71be1b8d/163/640x360_1020800/index.m3u8",
+      "media": "https://amg01076-lightningintern-petclub-samsungnz-g6424.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-petclub-samsungnz/cb553d1e7f6c678f9ad43e65d4ef41a2dc243dfc087a8d6933fb4b926bc10f41e2e5af97b20cac7822fb0fdf61146d5a4d009247d8780ad7967cac48240d5734c6cdd52e8be24b4daddd0c2d34b07c0e49857671ad594f32d5e0110dc51ab07a0e1ca1494d5e2082b00cb27750c39e0a957f378bbdbe306f2c180680585ee2be5da5edf50840dd3ff3b01e1c882f40b1d65fc8d54ab99d860f9b4a9b7ff742ccc7f88fd4438184c3011766884c61d989e0fbfa1ba6fa1fdbef94602d997568750a54f2a6808c3656e469622c357b56dd1f923dc19b31892016b6058a468731f019c2d77c212cd2c688de4c0118aad0546f2eafa7d0e205dff2df149996d1a716489cee156b0dae07bd75736ac8a5995dec4b72e73c47d1c53f1165e0e86a5469b76b10882d0a7d4080a8d59538504760054da555ab996cdc26e7b5c9a41c0c53574da196548bd3970e702a788f8e5adb0408f9f5bfc38e5e759a3b5b6de16e8f0f5e2cd4623835a50ce98a3069be2308ae3c29b40d66d70cafee6cbd8cf3d12b17f99ecb4bf46aaf920fd1fd0de02d1f5110bcff2910141e2b9ebe285d7e298376e5d5cbf37e4655bfa083ad96214d6d53205b028fedf063dbdf905b7a38f51377303a406dd56eb04ed00f4e0c2bb36ef0a41b7b88036160a69036535e6381dbf3e6a3d3d94fa170c3c59e687e6ab9025ef3ba9f083231379785ae92f0aa9f639d0203ed3e/111/640x360_1020800/index.m3u8",
       "failStreak": 0,
       "retired": false
     },
@@ -3514,7 +3514,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3527,7 +3527,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3540,7 +3540,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3553,7 +3553,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3566,7 +3566,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3579,7 +3579,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3592,7 +3592,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3605,7 +3605,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3618,20 +3618,20 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "RTHK TV 31",
       "url": "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8",
       "status": "dead",
-      "ms": 293,
+      "ms": 184,
       "kbps": 0.0,
-      "reason": "HTTP 403",
+      "reason": "主列表嵌套过深",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3644,7 +3644,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3657,15 +3657,15 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Supreme Master TV",
       "url": "https://lbs-us1.suprememastertv.com/720p.m3u8",
       "status": "ok",
-      "ms": 221,
-      "kbps": 939.6,
+      "ms": 220,
+      "kbps": 949.1,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3677,8 +3677,8 @@
       "name": "Taiwan Indigenous TV",
       "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
       "status": "ok",
-      "ms": 1192,
-      "kbps": 170.3,
+      "ms": 1118,
+      "kbps": 3784.6,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3690,21 +3690,21 @@
       "name": "Taiwan Indigenous TV",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/titv.m3u8",
       "status": "dead",
-      "ms": 154,
+      "ms": 163,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Taiwan Plus TV",
       "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8",
       "status": "ok",
-      "ms": 341,
-      "kbps": 1018.7,
+      "ms": 334,
+      "kbps": 1101.9,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3722,7 +3722,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3731,11 +3731,11 @@
       "status": "dead",
       "ms": -1,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "探测超时",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3748,7 +3748,7 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3757,11 +3757,11 @@
       "status": "dead",
       "ms": -1,
       "kbps": 0.0,
-      "reason": "超时",
+      "reason": "探测超时",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3770,24 +3770,24 @@
       "status": "dead",
       "ms": -1,
       "kbps": 0.0,
-      "reason": "探测超时",
+      "reason": "超时",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "Thrill",
       "url": "https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd",
       "status": "dead",
-      "ms": 941,
+      "ms": 918,
       "kbps": 0.0,
       "reason": "HTTP 403",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
@@ -3800,15 +3800,15 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 90,
+      "failStreak": 91,
       "retired": true
     },
     {
       "name": "TTV News",
       "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
       "status": "ok",
-      "ms": 172,
-      "kbps": 1109.5,
+      "ms": 181,
+      "kbps": 1244.0,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
@@ -3820,33 +3820,46 @@
       "name": "Videoland Drama",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama",
       "status": "dead",
-      "ms": 375,
+      "ms": 367,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 19,
+      "failStreak": 20,
       "retired": true
     },
     {
       "name": "Videoland Max TV",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule",
       "status": "dead",
-      "ms": 365,
+      "ms": 367,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 19,
+      "failStreak": 20,
       "retired": true
     },
     {
       "name": "Videoland Movie",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie",
       "status": "dead",
-      "ms": 380,
+      "ms": 363,
+      "kbps": 0.0,
+      "reason": "HTTP 404",
+      "cors": false,
+      "source": "iptv-org-api",
+      "media": "",
+      "failStreak": 20,
+      "retired": true
+    },
+    {
+      "name": "Videoland Sports",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
+      "status": "dead",
+      "ms": 366,
       "kbps": 0.0,
       "reason": "HTTP 404",
       "cors": false,
@@ -3856,8 +3869,8 @@
       "retired": true
     },
     {
-      "name": "Videoland Sports",
-      "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
+      "name": "ViuTV",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv",
       "status": "dead",
       "ms": 373,
       "kbps": 0.0,
@@ -3865,28 +3878,15 @@
       "cors": false,
       "source": "iptv-org-api",
       "media": "",
-      "failStreak": 18,
-      "retired": true
-    },
-    {
-      "name": "ViuTV",
-      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv",
-      "status": "dead",
-      "ms": 372,
-      "kbps": 0.0,
-      "reason": "HTTP 404",
-      "cors": false,
-      "source": "iptv-org-api",
-      "media": "",
-      "failStreak": 18,
+      "failStreak": 19,
       "retired": true
     },
     {
       "name": "WXTV",
       "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
       "status": "ok",
-      "ms": 960,
-      "kbps": 187.5,
+      "ms": 972,
+      "kbps": 222.5,
       "reason": "",
       "cors": true,
       "source": "iptv-org-api",
